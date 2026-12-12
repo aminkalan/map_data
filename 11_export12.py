@@ -1,0 +1,567 @@
+"""Export District 12: Excel workbook, interactive map, Persian HTML/MD report."""
+import csv
+import json
+from collections import Counter, defaultdict
+from datetime import date
+
+from shapely import wkt
+from shapely.geometry import mapping
+from openpyxl import Workbook
+from openpyxl.styles import Alignment, Font, PatternFill
+from openpyxl.utils import get_column_letter
+
+SRC = "data/d12"
+OUT = "out"
+rows = list(csv.DictReader(open(f"{OUT}/region12_pois.csv", encoding="utf-8-sig")))
+streets = list(csv.DictReader(open(f"{OUT}/region12_streets.csv", encoding="utf-8-sig")))
+buildings = list(csv.DictReader(open(f"{OUT}/region12_buildings.csv", encoding="utf-8-sig")))
+addresses = list(csv.DictReader(open(f"{OUT}/region12_addresses.csv", encoding="utf-8-sig")))
+stats = json.load(open(f"{OUT}/stats12.json"))
+neigh = json.load(open(f"{SRC}/neighborhoods.json"))
+boundary = json.load(open(f"{SRC}/boundary.geojson"))
+
+GROUPS = list(stats["groups"])
+OSTAS = stats["official_neighborhoods"]
+NCATS = [(n["name"], n["top_cats"]) for n in OSTAS]
+
+HDR = {
+    "name": "نام", "name_en": "نام لاتین", "group": "گروه", "category": "نوع",
+    "category_raw": "کد نوع", "neighborhood": "محدوده OSM",
+    "neighborhood_official": "محله رسمی", "zone": "ناحیه",
+    "lat": "عرض جغرافیایی", "lon": "طول جغرافیایی", "has_name": "دارای نام",
+    "addr:street": "خیابان", "addr:housenumber": "پلاک", "addr:postcode": "کد پستی",
+    "phone": "تلفن", "mobile": "موبایل", "contact:phone": "تلفن تماس",
+    "website": "وبگاه", "contact:website": "وبگاه تماس", "email": "ایمیل",
+    "contact:email": "ایمیل تماس", "opening_hours": "ساعت کاری", "operator": "بهره‌بردار",
+    "brand": "برند", "cuisine": "نوع آشپزی", "capacity": "ظرفیت",
+    "wheelchair": "دسترسی ویلچر", "religion": "دین", "denomination": "شاخه",
+    "healthcare:speciality": "تخصص", "beds": "تعداد تخت", "description": "توضیح",
+    "wikipedia": "ویکی‌پدیا", "wikidata": "ویکی‌داده", "internet_access": "اینترنت",
+    "outdoor_seating": "فضای باز", "takeaway": "بیرون‌بر", "delivery": "ارسال",
+    "level": "طبقه", "building:levels": "تعداد طبقه", "area_m2": "مساحت (مترمربع)",
+    "osm_id": "شناسه OSM", "other_tags": "سایر برچسب‌ها", "type": "نوع معبر",
+    "highway": "کد معبر", "length_m": "طول (متر)", "lanes": "تعداد خط",
+    "surface": "روسازی", "oneway": "یک‌طرفه", "maxspeed": "سرعت مجاز", "bridge": "پل",
+    "tunnel": "تونل", "building": "نوع ساختمان",
+}
+COLS = ["name", "name_en", "group", "category", "category_raw", "neighborhood",
+        "neighborhood_official", "zone",
+        "lat", "lon", "addr:street", "addr:housenumber", "addr:postcode", "phone",
+        "mobile", "website", "email", "opening_hours", "operator", "brand", "cuisine",
+        "wheelchair", "area_m2", "description", "wikipedia", "wikidata", "osm_id",
+        "other_tags"]
+SCOLS = ["name", "name_en", "type", "highway", "neighborhood", "neighborhood_official",
+         "zone", "length_m",
+         "lanes", "surface", "oneway", "maxspeed", "bridge", "tunnel", "lat", "lon", "osm_id"]
+BCOLS = ["name", "building", "building:levels", "neighborhood", "neighborhood_official",
+         "zone", "addr:street",
+         "addr:housenumber", "addr:postcode", "amenity", "shop", "area_m2", "lat", "lon", "osm_id"]
+ACOLS = ["addr:street", "addr:housenumber", "addr:postcode", "neighborhood",
+         "neighborhood_official", "zone",
+         "lat", "lon", "osm_id"]
+
+HEAD_FILL = PatternFill("solid", fgColor="1F4E78")
+HEAD_FONT = Font(color="FFFFFF", bold=True, size=11)
+SUB_FILL = PatternFill("solid", fgColor="DCE6F1")
+
+# ---------------------------------------------------------------- Excel
+wb = Workbook()
+wb.remove(wb.active)
+
+
+def sheet(title, cols, data, widths=None):
+    ws = wb.create_sheet(title[:31])
+    ws.sheet_view.rightToLeft = True
+    ws.freeze_panes = "A2"
+    for i, c in enumerate(cols, 1):
+        cell = ws.cell(row=1, column=i, value=HDR.get(c, c))
+        cell.fill = HEAD_FILL
+        cell.font = HEAD_FONT
+        cell.alignment = Alignment(horizontal="center", vertical="center")
+        ws.column_dimensions[get_column_letter(i)].width = (widths or {}).get(
+            c, 28 if c in ("name", "other_tags", "description") else 15)
+    for ri, rec in enumerate(data, 2):
+        for ci, c in enumerate(cols, 1):
+            v = rec.get(c, "")
+            if c in ("lat", "lon", "area_m2", "length_m") and v not in ("", None):
+                try:
+                    v = float(v)
+                except ValueError:
+                    pass
+            ws.cell(row=ri, column=ci, value=v)
+    ws.auto_filter.ref = f"A1:{get_column_letter(len(cols))}{len(data) + 1}"
+    return ws
+
+
+ws = wb.create_sheet("خلاصه")
+ws.sheet_view.rightToLeft = True
+for col, w in (("A", 44), ("B", 20), ("C", 20), ("D", 20), ("E", 20)):
+    ws.column_dimensions[col].width = w
+ws["A1"] = "داده‌های منطقه ۱۲ شهرداری تهران"
+ws["A1"].font = Font(bold=True, size=16, color="1F4E78")
+ws.merge_cells("A1:E1")
+meta = [
+    ("مساحت محدوده (کیلومترمربع)", stats["district_area_km2"]),
+    ("مرز رسمی", "OSM relation/6729112 (admin_level 9)"),
+    ("تاریخ استخراج", stats["generated"]),
+    ("منبع داده", stats["source"]),
+    ("تعداد محله دارای محدوده", len(stats["neighborhoods"])),
+    ("تعداد محله رسمی", stats["official"]),
+    ("تعداد ناحیه شهرداری", len(stats["zones"])),
+    ("تعداد کل رکوردها", stats["total"]),
+    ("رکوردهای دارای نام", stats["named"]),
+    ("قطعه خیابان", stats["streets"]),
+    ("نام خیابان یکتا", stats["street_names"]),
+    ("طول کل معابر (کیلومتر)", stats["street_km"]),
+    ("ساختمان ثبت‌شده", stats["buildings"]),
+    ("ساختمان دارای پلاک", stats["buildings_with_addr"]),
+    ("نقطه آدرس مستقل", stats["addresses"]),
+    ("رکورد دارای تلفن", stats["with_phone"]),
+    ("رکورد دارای وبگاه", stats["with_web"]),
+    ("رکورد دارای ساعت کاری", stats["with_hours"]),
+    ("رکورد دارای آدرس", stats["with_addr"]),
+    ("رکورد دارای کد پستی", stats["with_postcode"]),
+]
+ws.cell(row=3, column=1, value="مشخصات کلی").font = Font(bold=True, size=12)
+for i, (k, v) in enumerate(meta, 4):
+    ws.cell(row=i, column=1, value=k).font = Font(bold=True)
+    ws.cell(row=i, column=2, value=v)
+
+r = 4 + len(meta) + 2
+ws.cell(row=r, column=1, value="تعداد رکورد به تفکیک گروه").font = Font(bold=True, size=12)
+for j, h in enumerate(("گروه", "تعداد", "سهم از کل"), 1):
+    c = ws.cell(row=r + 1, column=j, value=h)
+    c.fill = HEAD_FILL
+    c.font = HEAD_FONT
+for i, (g, n) in enumerate(stats["groups"].items(), r + 2):
+    ws.cell(row=i, column=1, value=g)
+    ws.cell(row=i, column=2, value=n)
+    ws.cell(row=i, column=3, value=round(n / stats["total"] * 100, 1))
+
+r2 = r + len(stats["groups"]) + 4
+ws.cell(row=r2, column=1, value="جدول محله‌ها").font = Font(bold=True, size=12)
+for j, h in enumerate(("محله", "مساحت (km²)", "رکورد", "تراکم (رکورد/km²)", "خیابان", "طول معابر (km)"), 1):
+    c = ws.cell(row=r2 + 1, column=j, value=h)
+    c.fill = HEAD_FILL
+    c.font = HEAD_FONT
+for i, n in enumerate(stats["neighborhoods"], r2 + 2):
+    ws.cell(row=i, column=1, value=n["name"])
+    ws.cell(row=i, column=2, value=n["area_km2"])
+    ws.cell(row=i, column=3, value=n["pois"])
+    ws.cell(row=i, column=4, value=n["density"])
+    ws.cell(row=i, column=5, value=n["streets"])
+    ws.cell(row=i, column=6, value=n["street_km"])
+
+r3 = r2 + len(stats["neighborhoods"]) + 4
+ws.cell(row=r3, column=1, value="نواحی شهرداری").font = Font(bold=True, size=12)
+for j, h in enumerate(("ناحیه", "مساحت (km²)", "رکورد", "خیابان", "طول معابر (km)"), 1):
+    c = ws.cell(row=r3 + 1, column=j, value=h)
+    c.fill = HEAD_FILL
+    c.font = HEAD_FONT
+for i, z in enumerate(stats["zones"], r3 + 2):
+    ws.cell(row=i, column=1, value=z["name"])
+    ws.cell(row=i, column=2, value=z["area_km2"])
+    ws.cell(row=i, column=3, value=z["pois"])
+    ws.cell(row=i, column=4, value=z["streets"])
+    ws.cell(row=i, column=5, value=z["street_km"])
+
+by_group = defaultdict(list)
+for r_ in rows:
+    by_group[r_["group"]].append(r_)
+for g in GROUPS:
+    sheet(g, COLS, by_group.get(g, []))
+sheet("همه رکوردها", COLS, rows)
+sheet("خیابان‌ها", SCOLS, streets)
+sheet("ساختمان‌ها", BCOLS, buildings)
+sheet("آدرس‌ها", ACOLS, addresses)
+
+ncols = ["name", "area_km2", "pois", "named", "density", "streets", "street_km"]
+wsn = wb.create_sheet("جدول محله‌ها")
+wsn.sheet_view.rightToLeft = True
+wsn.freeze_panes = "A2"
+heads = ["محله", "مساحت (km²)", "رکورد", "دارای نام", "تراکم", "خیابان", "طول معابر (km)"] + GROUPS
+for i, h in enumerate(heads, 1):
+    c = wsn.cell(row=1, column=i, value=h)
+    c.fill = HEAD_FILL
+    c.font = HEAD_FONT
+    wsn.column_dimensions[get_column_letter(i)].width = 20 if i > 1 else 24
+for ri, n in enumerate(stats["neighborhoods"], 2):
+    vals = [n["name"], n["area_km2"], n["pois"], n["named"], n["density"],
+            n["streets"], n["street_km"]] + [n["groups"].get(g, 0) for g in GROUPS]
+    for ci, v in enumerate(vals, 1):
+        wsn.cell(row=ri, column=ci, value=v)
+wsn.auto_filter.ref = f"A1:{get_column_letter(len(heads))}{len(stats['neighborhoods']) + 1}"
+
+wso = wb.create_sheet("جدول محله‌های رسمی")
+wso.sheet_view.rightToLeft = True
+wso.freeze_panes = "A2"
+oheads = ["محله رسمی", "نوع", "محدوده OSM", "مساحت (km²)", "رکورد", "دارای نام",
+          "تراکم", "خیابان", "طول معابر (km)"] + GROUPS
+for i, h in enumerate(oheads, 1):
+    c = wso.cell(row=1, column=i, value=h)
+    c.fill = HEAD_FILL
+    c.font = HEAD_FONT
+    wso.column_dimensions[get_column_letter(i)].width = 20 if i > 1 else 24
+for ri, o in enumerate(OSTAS, 2):
+    vals = [o["name"], o["kind"], o["parent"] or o["name"],
+            o["area_km2"] if o["area_km2"] else "—", o["pois"], o["named"],
+            o["density"] if o["area_km2"] else "—", o["streets"], o["street_km"]] + \
+        [o["groups"].get(g, 0) for g in GROUPS]
+    for ci, v in enumerate(vals, 1):
+        wso.cell(row=ri, column=ci, value=v)
+wso.auto_filter.ref = f"A1:{get_column_letter(len(oheads))}{len(OSTAS) + 1}"
+
+wb.save(f"{OUT}/region12_data.xlsx")
+print("xlsx:", len(wb.sheetnames), "sheets")
+
+# ---------------------------------------------------------------- map
+pts = [[float(r["lat"]), float(r["lon"]), r["name"] or "(بدون نام)", r["category"],
+        r["group"], r["neighborhood_official"], r["zone"],
+        r["phone"] or r["mobile"] or r["contact:phone"],
+        r["website"] or r["contact:website"], r["opening_hours"],
+        (r["addr:street"] + (" پلاک " + r["addr:housenumber"] if r["addr:housenumber"] else ""))
+        if r["addr:street"] else "", r["osm_id"], r["neighborhood"]] for r in rows]
+colors = ["#e6194b", "#3cb44b", "#f5a623", "#4363d8", "#f58231", "#911eb4", "#46a5f0",
+          "#f032e6", "#8bc34a", "#fabebe", "#008080", "#c9a227", "#9a6324", "#800000",
+          "#808000", "#aaffc3", "#000075", "#808080", "#e6beff", "#ffd8b1"]
+cmap = {g: colors[i % len(colors)] for i, g in enumerate(GROUPS)}
+ndata = [{"name": n["name"], "name_en": n["name_en"], "area": n["area_km2"],
+          "pois": next(s["pois"] for s in stats["neighborhoods"] if s["name"] == n["name"]),
+          "geojson": mapping(wkt.loads(n["wkt"]))} for n in neigh]
+
+map_html = """<!DOCTYPE html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>نقشه داده‌های منطقه ۱۲ تهران</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+<style>
+body{margin:0;font-family:Tahoma,sans-serif;background:#f5f6f8;font-size:13px}
+#head{padding:10px 16px;background:#1f4e78;color:#fff;display:flex;flex-wrap:wrap;gap:12px;align-items:baseline}
+#head b{font-size:17px}
+#bar{padding:8px 12px;background:#fff;border-bottom:1px solid #ddd;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#bar label{display:inline-flex;align-items:center;gap:4px;white-space:nowrap;cursor:pointer;margin-left:8px}
+#bar select,#bar input{padding:5px 8px;border:1px solid #bbb;border-radius:4px;font-family:inherit}
+#groups{max-height:66px;overflow:auto;width:100%}
+#map{height:calc(100vh - 200px)}
+.dot{display:inline-block;width:11px;height:11px;border-radius:50%}
+.pop{font-size:12px;line-height:1.8;min-width:190px}
+.pop b{font-size:13px;color:#1f4e78}
+.pop .muted{color:#666}
+.lbl{background:rgba(255,255,255,.85);border:0;font-size:11px;padding:0 3px;box-shadow:none}
+</style></head><body>
+<div id="head"><b>داده‌های منطقه ۱۲ شهرداری تهران</b>
+<span>__N__ رکورد</span><span>__NN__ محله</span><span>منبع: OpenStreetMap</span></div>
+<div id="bar">
+<strong>محله:</strong><select id="nb"><option value="">همه محله‌ها</option>__NOPT__</select>
+<strong>ناحیه:</strong><select id="zn"><option value="">همه نواحی</option>__ZOPT__</select>
+<strong>جستجو:</strong><input id="q" placeholder="نام مکان..." size="18">
+<span id="cnt" style="color:#1f4e78"></span>
+<div id="groups"></div>
+</div>
+<div id="map"></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script>
+var DATA=__DATA__, ND=__ND__, BD=__BD__, COL=__COL__;
+var map=L.map('map').setView([35.6797,51.4295],14);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; OpenStreetMap'}).addTo(map);
+var bd=L.geoJSON(BD,{style:{color:'#c0392b',weight:3,fill:false,dashArray:'6 4'}}).addTo(map);
+var nlayer=L.geoJSON(null,{style:function(f){return {color:'#1f4e78',weight:1.4,fillColor:'#1f4e78',fillOpacity:.05,dashArray:'4 3'}},
+  onEachFeature:function(f,l){var p=f.properties;
+    l.bindTooltip(p.name+' — '+p.pois+' رکورد',{permanent:false,className:'lbl',direction:'center'});
+    l.bindPopup('<div class="pop"><b>محله '+p.name+'</b><br>مساحت: '+p.area+' کیلومترمربع<br>رکورد: '+p.pois+'</div>');}}).addTo(map);
+ND.forEach(function(n){ nlayer.addData({type:'Feature',properties:{name:n.name,area:n.area,pois:n.pois},
+  geometry:n.geojson}); });
+map.fitBounds(bd.getBounds());
+var cluster=L.markerClusterGroup({chunkedLoading:true,maxClusterRadius:46,disableClusteringAtZoom:18});
+map.addLayer(cluster);
+var markers=[], active={}, nb='', zn='', q='';
+var gbox=document.getElementById('groups');
+Object.keys(COL).forEach(function(g){
+  active[g]=true;
+  var l=document.createElement('label');
+  l.innerHTML='<input type="checkbox" checked data-g="'+g+'"><span class="dot" style="background:'+COL[g]+'"></span>'+g;
+  l.querySelector('input').onchange=function(e){active[g]=e.target.checked;draw();};
+  gbox.appendChild(l);
+});
+DATA.forEach(function(d,i){
+  var m=L.circleMarker([d[0],d[1]],{radius:4,color:COL[d[4]],weight:1,fillColor:COL[d[4]],fillOpacity:.85});
+  m._g=d[4]; m._nb=d[5]; m._zn=d[6]; m._s=(d[2]+' '+(d[3]||'')).toLowerCase();
+  var h='<div class="pop"><b>'+(d[2]||'(بدون نام)')+'</b><br>'+(d[3]||'')+' — '+d[4];
+  h+='<br><span class="muted">محله: '+(d[5]||'—')+' | ناحیه: '+(d[6]||'—')+' | محدوده OSM: '+(d[12]||'—')+'</span>';
+  if(d[7]) h+='<br>تلفن: <span dir="ltr">'+d[7]+'</span>';
+  if(d[8]) h+='<br>وبگاه: <span dir="ltr">'+d[8]+'</span>';
+  if(d[9]) h+='<br>ساعت کاری: '+d[9];
+  if(d[10]) h+='<br>آدرس: '+d[10];
+  h+='<br><span class="muted">'+d[11]+'</span></div>';
+  m.bindPopup(h);
+  markers.push(m);
+});
+
+var nsel=document.getElementById('nb'), zsel=document.getElementById('zn'), qi=document.getElementById('q'),
+    cnt=document.getElementById('cnt');
+nsel.onchange=function(){nb=this.value;draw();};
+zsel.onchange=function(){zn=this.value;draw();};
+var t=null; qi.oninput=function(){clearTimeout(t); var v=this.value.trim().toLowerCase();
+  t=setTimeout(function(){q=v;draw();},220);};
+function draw(){
+  cluster.clearLayers(); var n=0;
+  for(var i=0;i<markers.length;i++){
+    var m=markers[i];
+    if(!active[m._g]) continue;
+    if(nb && m._nb!==nb) continue;
+    if(zn && m._zn!==zn) continue;
+    if(q && m._s.indexOf(q)<0) continue;
+    cluster.addLayer(m); n++;
+  }
+  cnt.textContent=n.toLocaleString('fa')+' رکورد نمایش داده شد';
+}
+draw();
+</script></body></html>"""
+
+nopt = "".join(f'<option value="{o["name"]}">{o["name"]}</option>' for o in OSTAS)
+zopt = "".join(f'<option value="{z["name"]}">{z["name"]}</option>' for z in stats["zones"])
+map_html = (map_html.replace("__DATA__", json.dumps(pts, ensure_ascii=False))
+            .replace("__COL__", json.dumps(cmap, ensure_ascii=False))
+            .replace("__BD__", json.dumps(boundary, ensure_ascii=False))
+            .replace("__ND__", json.dumps(ndata, ensure_ascii=False))
+            .replace("__NOPT__", nopt).replace("__ZOPT__", zopt)
+            .replace("__N__", format(len(pts), ","))
+            .replace("__NN__", str(len(OSTAS))))
+open(f"{OUT}/region12_map.html", "w", encoding="utf-8").write(map_html)
+print("map written:", len(pts), "points")
+
+# ---------------------------------------------------------------- report
+def esc(s):
+    return str(s).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def bar(n, mx):
+    return (f'<div style="background:#1f4e78;height:12px;width:{max(2, round(n / mx * 100))}%;'
+            f'border-radius:3px"></div>')
+
+
+gmax = max(stats["groups"].values())
+grows = "".join(
+    f"<tr><td>{esc(g)}</td><td>{n:,}</td><td>{n / stats['total'] * 100:.1f}٪</td>"
+    f"<td style='width:38%'>{bar(n, gmax)}</td></tr>" for g, n in stats["groups"].items())
+cmax = stats["cats"][0]["n"]
+crows = "".join(
+    f"<tr><td>{esc(c['group'])}</td><td>{esc(c['cat'])}</td><td>{c['n']:,}</td>"
+    f"<td style='width:28%'>{bar(c['n'], cmax)}</td></tr>" for c in stats["cats"][:40])
+smax = stats["top_streets"][0][1]
+srows = "".join(
+    f"<tr><td>{i}</td><td>{esc(n)}</td><td>{l / 1000:.2f}</td>"
+    f"<td style='width:30%'>{bar(l, smax)}</td></tr>"
+    for i, (n, l) in enumerate(stats["top_streets"], 1))
+
+def fmt(x, nd=2):
+    if not isinstance(x, (int, float)):
+        return "—"
+    return f"{x:,.{nd}f}" if nd else f"{x:,.0f}"
+
+
+orows = "".join(
+    f"<tr><td><b>{esc(o['name'])}</b></td><td>{esc(o['kind'])}</td>"
+    f"<td>{esc(o['parent'] or o['name'])}</td><td>{fmt(o['area_km2'])}</td>"
+    f"<td>{o['pois']:,}</td><td>{o['named']:,}</td>"
+    f"<td>{fmt(o['density'], 0) if o['area_km2'] else '—'}</td><td>{o['streets']:,}</td>"
+    f"<td>{o['street_km']:.1f}</td><td>{esc('، '.join(c for c, _ in o['top_cats'][:3]))}</td></tr>"
+    for o in OSTAS)
+mrows = "".join(
+    f"<tr><td>{esc(o['name'])}</td><td>{esc(o['parent'] or o['name'])}</td>"
+    f"<td><span dir='ltr'>{o['anchor'][1]:.5f}, {o['anchor'][0]:.5f}</span></td>"
+    f"<td>{o['radius_m']}</td><td>{esc(o['source'])}</td></tr>"
+    for o in OSTAS if o["anchor"])
+
+zrows = "".join(
+    f"<tr><td>{esc(z['name'])}</td><td>{z['area_km2']:.2f}</td><td>{z['pois']:,}</td>"
+    f"<td>{z['streets']:,}</td><td>{z['street_km']:.1f}</td>"
+    f"<td>{esc('، '.join(c for c, _ in z['top_cats']))}</td></tr>"
+    for z in stats["zones"])
+
+# per-neighbourhood detail
+cats_by_nb = defaultdict(Counter)
+streets_by_nb = defaultdict(lambda: defaultdict(int))
+for r_ in rows:
+    cats_by_nb[r_["neighborhood_official"]][r_["category"] or "—"] += 1
+for s in streets:
+    streets_by_nb[s["neighborhood_official"]][s["name"]] += int(float(s["length_m"] or 0))
+
+detail = []
+for n in OSTAS:
+    cats = cats_by_nb[n["name"]].most_common(10)
+    ssl = sorted(streets_by_nb[n["name"]].items(), key=lambda x: -x[1])[:5]
+    cat_html = "".join(f"<tr><td>{esc(c)}</td><td>{k:,}</td></tr>" for c, k in cats)
+    st_html = "".join(f"<tr><td>{esc(s)}</td><td>{l / 1000:.2f}</td></tr>" for s, l in ssl)
+    detail.append(f"""
+<details><summary><b>{esc(n['name'])}</b> — {n['pois']:,} رکورد{('، ' + format(n['area_km2'], '.2f') + ' کیلومترمربع') if n['area_km2'] else ' (بدون محدوده)'}</summary>
+<div class="two">
+<table><tr><th>نوع</th><th>تعداد</th></tr>{cat_html}</table>
+<table><tr><th>خیابان</th><th>طول (km)</th></tr>{st_html}</table>
+</div></details>""")
+
+places_rows = "".join(
+    f"<tr><td>{esc(p['name'])}</td><td>{esc(p.get('name_en', ''))}</td><td>{esc(p['place'])}</td>"
+    f"<td><span dir='ltr'>{p['lat']:.5f}, {p['lon']:.5f}</span></td></tr>"
+    for p in stats["place_nodes"] if p["place"] == "neighbourhood")
+
+report = f"""<!DOCTYPE html><html lang="fa" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>گزارش داده‌های منطقه ۱۲ تهران</title>
+<style>
+body{{font-family:Tahoma,sans-serif;max-width:1080px;margin:0 auto;padding:24px;line-height:1.9;color:#222}}
+h1{{color:#1f4e78;border-bottom:3px solid #1f4e78;padding-bottom:8px}}
+h2{{color:#1f4e78;margin-top:34px}} h3{{color:#1f4e78}}
+table{{width:100%;border-collapse:collapse;font-size:13px;margin:12px 0}}
+th{{background:#1f4e78;color:#fff;padding:7px;text-align:right;font-weight:600}}
+td{{padding:6px 7px;border-bottom:1px solid #e3e3e3;vertical-align:top}}
+tr:nth-child(even){{background:#f7f9fc}}
+.kpi{{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}}
+.kpi div{{background:#eef3f9;border-right:4px solid #1f4e78;padding:10px 14px;border-radius:4px}}
+.kpi b{{display:block;font-size:22px;color:#1f4e78}}
+.note{{background:#fff8e1;border-right:4px solid #f0ad4e;padding:12px 16px;border-radius:4px;margin:14px 0}}
+.ok{{background:#eef7ee;border-right:4px solid #2e7d32;padding:12px 16px;border-radius:4px}}
+details{{background:#fafbfd;border:1px solid #e0e6ef;border-radius:5px;padding:8px 12px;margin:8px 0}}
+summary{{cursor:pointer;color:#1f4e78;padding:4px 0}}
+.two{{display:flex;gap:16px;flex-wrap:wrap}} .two table{{flex:1;min-width:280px}}
+code{{background:#eef1f5;padding:1px 5px;border-radius:3px;direction:ltr;display:inline-block}}
+.small{{font-size:12px;color:#555}}
+</style></head><body>
+<h1>داده‌های منطقه ۱۲ شهرداری تهران</h1>
+<p>تاریخ تهیه: {stats['generated']} — منبع: OpenStreetMap (استخراج تهران، ۵ دسامبر ۲۰۲۶) — مجوز داده: ODbL</p>
+<div class="kpi">
+<div><b>{stats['total']:,}</b>رکورد کل</div>
+<div><b>{stats['named']:,}</b>رکورد دارای نام</div>
+<div><b>{len(stats['neighborhoods'])}</b>محله دارای محدوده</div>
+<div><b>{stats['official']}</b>محله رسمی</div>
+<div><b>{len(stats['zones'])}</b>ناحیه شهرداری</div>
+<div><b>{len(stats['official_missing_polygon'])}</b>محله بدون محدوده</div>
+<div><b>{stats['streets']:,}</b>قطعه خیابان</div>
+<div><b>{stats['street_names']:,}</b>نام خیابان یکتا</div>
+<div><b>{stats['street_km']:,.1f}</b>کیلومتر معبر</div>
+<div><b>{stats['district_area_km2']:.2f}</b>کیلومترمربع</div>
+</div>
+
+<div class="note">
+<b>درباره منبع داده:</b> گوگل مپ استخراج انبوه داده را مجاز نمی‌داند و برای آن API عمومی رایگان ندارد.
+این مجموعه از OpenStreetMap ساخته شده است؛ همان منبع آزادی که پروژه منطقه ۲۲ استفاده می‌کند.
+همه رکوردها، معابر، ساختمان‌ها و آدرس‌های قابل استخراج از این محدوده در فایل‌های خروجی آمده‌اند.
+برای افزودن امتیاز، تعداد نظر و دسته‌بندی گوگل باید از Google Places API (سرویس پرداختی) استفاده شود.
+</div>
+
+<h2>۱. روش کار</h2>
+<p>مرز منطقه ۱۲ از رابطه اداری <span dir="ltr">relation/6729112</span> (سطح ۹) در OpenStreetMap گرفته شد.
+محدوده ۱۳ محله از رابطه‌های سطح ۱۱ و ۶ ناحیه شهرداری از رابطه‌های سطح ۱۰ ساخته شد.
+نام ۲۰ محله رسمی به هر رکورد نسبت داده شد: ۱۳ نام از چندضلعی OSM و ۷ نام تاریخی از نقطه شاخص.
+سه گذر پردازشی روی استخراج تهران انجام شد: نخست رابطه‌ها، سپس هندسه مرزها، سپس همه گره‌ها، راه‌ها و رابطه‌های داخل چندضلعی منطقه.
+هر عارضه به محله و ناحیه خود نسبت داده شد؛ در همپوشانی، محدوده کوچک‌تر ملاک است.
+رکوردهای تکراری (همان نام و همان نوع در فاصله کمتر از ۶۰ متر) یک‌بار نگه داشته شدند.
+مساحت محدوده {stats['district_area_km2']:.2f} کیلومترمربع و پوشش محدوده‌های محله ۱۰۰٪ است.</p>
+
+<h2>۲. محله‌های رسمی</h2>
+<p>۱۳ محله چندضلعی OSM دارند. ۷ محله تاریخی چندضلعی ندارند و با یک نقطه شاخص و شعاع پوشش تعریف شده‌اند.
+هر رکورد یک نام رسمی دارد؛ در همپوشانی، نزدیک‌ترین نقطه شاخص ملاک است.</p>
+<table><tr><th>محله</th><th>نوع</th><th>محدوده OSM</th><th>مساحت (km²)</th><th>رکورد</th><th>دارای نام</th>
+<th>تراکم (رکورد/km²)</th><th>قطعه خیابان</th><th>طول معابر (km)</th><th>پرتکرارترین انواع</th></tr>{orows}</table>
+<p class="small">جمع رکوردهای {stats['official']} محله رسمی {stats['official_total']:,} است و با کل رکوردها برابر است؛ هر رکورد به یک محله نسبت داده شده است.</p>
+<details><summary><b>نقشه تناظر نام رسمی با محدوده OSM و نقطه شاخص</b></summary>
+<table><tr><th>محله</th><th>محدوده OSM میزبان</th><th>نقطه شاخص</th><th>شعاع (متر)</th><th>شاهد مکانی</th></tr>{mrows}</table>
+</details>
+
+<h2>۳. نواحی شهرداری</h2>
+<table><tr><th>ناحیه</th><th>مساحت (km²)</th><th>رکورد</th><th>قطعه خیابان</th><th>طول معابر (km)</th><th>پرتکرارترین انواع</th></tr>{zrows}</table>
+
+<h2>۴. توزیع گروه‌ها</h2>
+<table><tr><th>گروه</th><th>تعداد</th><th>سهم</th><th></th></tr>{grows}</table>
+
+<h2>۵. پرتکرارترین انواع</h2>
+<table><tr><th>گروه</th><th>نوع</th><th>تعداد</th><th></th></tr>{crows}</table>
+
+<h2>۶. خیابان‌های اصلی</h2>
+<p>مجموع طول قطعات هر نام خیابان، مرتب‌شده نزولی.</p>
+<table><tr><th>#</th><th>نام خیابان</th><th>طول (km)</th><th></th></tr>{srows}</table>
+
+<h2>۷. جزئیات هر محله</h2>
+<p>برای دیدن پرتکرارترین انواع و پنج خیابان اصلی هر محله، روی نام محله بزنید.</p>
+{''.join(detail)}
+
+<h2>۸. کیفیت داده</h2>
+<table>
+<tr><th>شاخص</th><th>تعداد</th><th>سهم از رکوردها</th></tr>
+<tr><td>دارای شماره تلفن</td><td>{stats['with_phone']:,}</td><td>{stats['with_phone'] / stats['total'] * 100:.1f}٪</td></tr>
+<tr><td>دارای وبگاه</td><td>{stats['with_web']:,}</td><td>{stats['with_web'] / stats['total'] * 100:.1f}٪</td></tr>
+<tr><td>دارای ساعت کاری</td><td>{stats['with_hours']:,}</td><td>{stats['with_hours'] / stats['total'] * 100:.1f}٪</td></tr>
+<tr><td>دارای خیابان در آدرس</td><td>{stats['with_addr']:,}</td><td>{stats['with_addr'] / stats['total'] * 100:.1f}٪</td></tr>
+<tr><td>دارای کد پستی</td><td>{stats['with_postcode']:,}</td><td>{stats['with_postcode'] / stats['total'] * 100:.1f}٪</td></tr>
+<tr><td>دارای شناسه ویکی‌داده یا ویکی‌پدیا</td><td>{stats['with_wiki']:,}</td><td>{stats['with_wiki'] / stats['total'] * 100:.1f}٪</td></tr>
+<tr><td>ساختمان ثبت‌شده (با پلاک: {stats['buildings_with_addr']:,})</td><td>{stats['buildings']:,}</td><td>—</td></tr>
+<tr><td>نقطه آدرس مستقل</td><td>{stats['addresses']:,}</td><td>—</td></tr>
+</table>
+
+<h2>۹. نقاط محله در OpenStreetMap</h2>
+<p>این نقاط مرجع مکانی محله‌ها هستند. محدوده‌های چندضلعی بالا از رابطه‌های سطح ۱۱ ساخته شده‌اند.
+برای ۷ محله تاریخی که چندضلعی ندارند، نقطه شاخص و شعاع پوشش مبنای برچسب‌گذاری است.</p>
+<table><tr><th>نام</th><th>نام لاتین</th><th>نوع</th><th>مختصات</th></tr>{places_rows}</table>
+
+<h2>۱۰. محدودیت‌ها</h2>
+<div class="note">
+<p><b>این داده از گوگل مپ نیست.</b> استخراج خودکار و انبوه از نقشه گوگل خلاف شرایط استفاده گوگل است.
+داده گوگل فقط از راه Places API و با هزینه و کلید اختصاصی قابل دریافت است.</p>
+<p>پوشش OpenStreetMap در تهران کامل نیست. در این محدوده {stats['with_phone']:,} رکورد تلفن،
+{stats['with_web']:,} رکورد وبگاه و {stats['with_hours']:,} رکورد ساعت کاری دارند.
+شمار ساختمان‌های ثبت‌شده ({stats['buildings']:,}) از واقعیت کمتر است، چون بخش بزرگی از ساختمان‌های تهران در OSM ترسیم نشده‌اند.
+محله‌های قدیمی ارگ، عودلاجان، سعدی، لاله‌زار، مولوی، امین‌حضور و پانزده خرداد در OSM چندضلعی ندارند.
+این ۷ محله با یک نقطه شاخص و شعاع پوشش به جدول اضافه شده‌اند. برچسب آن‌ها تقریبی است و بر پایه نزدیکی به نقطه شاخص است، نه مرز رسمی.
+محدوده ۱۳ محله دیگر از رابطه‌های سطح ۱۱ آمده است. مراجع شهرداری برای این منطقه ۱۳ تا ۱۶ محله می‌گویند و فهرست‌ها یکسان نیستند.</p>
+</div>
+
+<h2>۱۱. فایل‌های خروجی</h2>
+<table>
+<tr><th>فایل</th><th>محتوا</th></tr>
+<tr><td><code>region12_data.xlsx</code></td><td>کاربرگ اکسل: خلاصه، جدول محله‌ها، نواحی، هر گروه، همه رکوردها، خیابان‌ها، ساختمان‌ها، آدرس‌ها</td></tr>
+<tr><td><code>region12_pois.csv</code></td><td>همه رکوردها با محله، ناحیه، تماس، آدرس و برچسب‌های کامل (UTF-8)</td></tr>
+<tr><td><code>region12_streets.csv</code></td><td>قطعات خیابان با طول، خط عبور، روسازی، سرعت مجاز و محله</td></tr>
+<tr><td><code>region12_neighborhoods.csv</code></td><td>جدول محله‌ها با مساحت، تراکم و تعداد هر گروه</td></tr>
+<tr><td><code>region12_official_neighborhoods.csv</code></td><td>جدول ۲۰ محله رسمی با نوع، محدوده OSM، رکورد و خیابان</td></tr>
+<tr><td><code>region12_neighborhood_mapping.csv</code></td><td>نقشه تناظر نام رسمی با محدوده OSM، نقطه شاخص و شعاع پوشش</td></tr>
+<tr><td><code>region12_buildings.csv</code></td><td>ساختمان‌ها با پلاک، تعداد طبقه و مساحت</td></tr>
+<tr><td><code>region12_addresses.csv</code></td><td>نقاط آدرس بدون نام مکان</td></tr>
+<tr><td><code>region12_pois.geojson</code></td><td>لایه مکانی نقاط و مرز منطقه برای GIS</td></tr>
+<tr><td><code>region12_neighborhoods.geojson</code></td><td>چندضلعی محله‌ها با تعداد رکورد</td></tr>
+<tr><td><code>region12_map.html</code></td><td>نقشه تعاملی با فیلتر گروه، محله، ناحیه و جستجوی نام</td></tr>
+</table>
+<p class="small">تولید‌شده در {date.today().isoformat()} — داده © OpenStreetMap contributors، مجوز ODbL.</p>
+</body></html>"""
+open(f"{OUT}/region12_report.html", "w", encoding="utf-8").write(report)
+
+# ---------------------------------------------------------------- markdown
+md = [f"# داده‌های منطقه ۱۲ شهرداری تهران\n",
+      f"تاریخ: {stats['generated']}  \nمنبع: {stats['source']} (ODbL)\n",
+      "## خلاصه\n",
+      f"- مساحت: {stats['district_area_km2']:.2f} کیلومترمربع",
+      f"- رکورد: {stats['total']:,} (دارای نام: {stats['named']:,})",
+      f"- محله رسمی: {stats['official']} (۱۳ با چندضلعی، ۷ با نقطه شاخص) — ناحیه: {len(stats['zones'])}",
+      f"- قطعه خیابان: {stats['streets']:,} — نام یکتا: {stats['street_names']:,} — طول: {stats['street_km']:,.1f} کیلومتر",
+      f"- ساختمان: {stats['buildings']:,} — آدرس مستقل: {stats['addresses']:,}",
+      f"- تلفن: {stats['with_phone']:,} — وبگاه: {stats['with_web']:,} — ساعت کاری: {stats['with_hours']:,}\n",
+      "## محله‌های رسمی\n",
+      "| محله | نوع | مساحت (km²) | رکورد | خیابان | طول معابر (km) |",
+      "|---|---|---|---|---|---|"]
+for n in OSTAS:
+    area = f"{n['area_km2']:.2f}" if n["area_km2"] else "—"
+    md.append(f"| {n['name']} | {n['kind']} | {area} | {n['pois']:,} | {n['streets']:,} | {n['street_km']:.1f} |")
+md += ["\n## گروه‌ها\n", "| گروه | تعداد |", "|---|---|"]
+for g, n in stats["groups"].items():
+    md.append(f"| {g} | {n:,} |")
+md += ["\n## ۱۰ نوع پرتکرار\n", "| گروه | نوع | تعداد |", "|---|---|---|"]
+for c in stats["cats"][:10]:
+    md.append(f"| {c['group']} | {c['cat']} | {c['n']:,} |")
+md += ["\n## ۱۰ خیابان اصلی\n", "| خیابان | طول (km) |", "|---|---|"]
+for n, l in stats["top_streets"][:10]:
+    md.append(f"| {n} | {l / 1000:.2f} |")
+md += ["\n> این داده از OpenStreetMap است، نه گوگل مپ. استخراج انبوه از گوگل مپ مجاز نیست.\n"]
+open(f"{OUT}/region12_summary.md", "w", encoding="utf-8").write("\n".join(md))
+print("report + md written")

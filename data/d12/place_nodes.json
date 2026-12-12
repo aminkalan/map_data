@@ -1,0 +1,234 @@
+[
+ {
+  "name": "منطقه ۱۲",
+  "name_en": "District 12",
+  "place": "suburb",
+  "lon": 51.430047,
+  "lat": 35.6798697,
+  "osm_id": "node/4516472047"
+ },
+ {
+  "name": "باغ پسته بک",
+  "name_en": "",
+  "place": "neighbourhood",
+  "lon": 51.436281,
+  "lat": 35.6791605,
+  "osm_id": "node/4757991935"
+ },
+ {
+  "name": "سه راه امین حضور",
+  "name_en": "Amin Hozour Intersection",
+  "place": "locality",
+  "lon": 51.4368391,
+  "lat": 35.6838542,
+  "osm_id": "node/4766609823"
+ },
+ {
+  "name": "امامزاده یحیی",
+  "name_en": "Emamzadeh Yahya",
+  "place": "neighbourhood",
+  "lon": 51.4344474,
+  "lat": 35.6800622,
+  "osm_id": "node/5637866071"
+ },
+ {
+  "name": "بهارستان",
+  "name_en": "Baharestan",
+  "place": "neighbourhood",
+  "lon": 51.4284143,
+  "lat": 35.6940698,
+  "osm_id": "node/5637866828"
+ },
+ {
+  "name": "هرندی",
+  "name_en": "Herandi",
+  "place": "neighbourhood",
+  "lon": 51.4249229,
+  "lat": 35.6642764,
+  "osm_id": "node/5637866924"
+ },
+ {
+  "name": "ایران",
+  "name_en": "Iran",
+  "place": "neighbourhood",
+  "lon": 51.4396385,
+  "lat": 35.6877195,
+  "osm_id": "node/5637866927"
+ },
+ {
+  "name": "بازار",
+  "name_en": "Bazaar",
+  "place": "neighbourhood",
+  "lon": 51.4263323,
+  "lat": 35.6727861,
+  "osm_id": "node/5637867303"
+ },
+ {
+  "name": "کوثر",
+  "name_en": "Kosar",
+  "place": "neighbourhood",
+  "lon": 51.4382344,
+  "lat": 35.6637145,
+  "osm_id": "node/5637867540"
+ },
+ {
+  "name": "دروازه شمیران",
+  "name_en": "Darvaze Shemiran",
+  "place": "neighbourhood",
+  "lon": 51.4413754,
+  "lat": 35.6960953,
+  "osm_id": "node/5637867544"
+ },
+ {
+  "name": "فردوسی",
+  "name_en": "Ferdowsi",
+  "place": "neighbourhood",
+  "lon": 51.4181347,
+  "lat": 35.6936206,
+  "osm_id": "node/5637867545"
+ },
+ {
+  "name": "سنگلج",
+  "name_en": "Sanglaj",
+  "place": "neighbourhood",
+  "lon": 51.4125574,
+  "lat": 35.676766,
+  "osm_id": "node/5637867558"
+ },
+ {
+  "name": "قیام",
+  "name_en": "Ghiam",
+  "place": "neighbourhood",
+  "lon": 51.4411377,
+  "lat": 35.6699777,
+  "osm_id": "node/5637867572"
+ },
+ {
+  "name": "آبشار",
+  "name_en": "Abshar",
+  "place": "neighbourhood",
+  "lon": 51.441906,
+  "lat": 35.6788932,
+  "osm_id": "node/5637867584"
+ },
+ {
+  "name": "تختی",
+  "name_en": "Takhti",
+  "place": "neighbourhood",
+  "lon": 51.4103079,
+  "lat": 35.6629344,
+  "osm_id": "node/5637867592"
+ },
+ {
+  "name": "پامنار",
+  "name_en": "Pamenar",
+  "place": "neighbourhood",
+  "lon": 51.4246485,
+  "lat": 35.6812524,
+  "osm_id": "node/5637867616"
+ },
+ {
+  "name": "میدان امام خمینی",
+  "name_en": "Imam Khomeini Square",
+  "place": "locality",
+  "lon": 51.4215547,
+  "lat": 35.6856678,
+  "osm_id": "node/6057007486"
+ },
+ {
+  "name": "سه راهی دانگی",
+  "name_en": "",
+  "place": "locality",
+  "lon": 51.4275518,
+  "lat": 35.6808177,
+  "osm_id": "node/7800635015"
+ },
+ {
+  "name": "چهارراه ریسمانی",
+  "name_en": "",
+  "place": "locality",
+  "lon": 51.4429731,
+  "lat": 35.6687279,
+  "osm_id": "node/8590197591"
+ },
+ {
+  "name": "چهارراه مولوی",
+  "name_en": "",
+  "place": "locality",
+  "lon": 51.4290734,
+  "lat": 35.6693219,
+  "osm_id": "node/8590488804"
+ },
+ {
+  "name": "چهارراه گلوبندک",
+  "name_en": "",
+  "place": "locality",
+  "lon": 51.4171696,
+  "lat": 35.6781526,
+  "osm_id": "node/8602446777"
+ },
+ {
+  "name": "سبزه میدان",
+  "name_en": "",
+  "place": "neighbourhood",
+  "lon": 51.4199819,
+  "lat": 35.6773664,
+  "osm_id": "node/8602510468"
+ },
+ {
+  "name": "ناحیه ۶",
+  "name_en": "",
+  "place": "quarter",
+  "lon": 51.4409494,
+  "lat": 35.692925,
+  "osm_id": "node/9922076459"
+ },
+ {
+  "name": "ناحیه ۵",
+  "name_en": "",
+  "place": "quarter",
+  "lon": 51.4421296,
+  "lat": 35.6735438,
+  "osm_id": "node/9922076460"
+ },
+ {
+  "name": "ناحیه ۴",
+  "name_en": "",
+  "place": "quarter",
+  "lon": 51.4194488,
+  "lat": 35.6637817,
+  "osm_id": "node/9922076461"
+ },
+ {
+  "name": "ناحیه ۱",
+  "name_en": "",
+  "place": "quarter",
+  "lon": 51.4241266,
+  "lat": 35.6944585,
+  "osm_id": "node/9922076464"
+ },
+ {
+  "name": "چهار راه مخبرالدوله",
+  "name_en": "",
+  "place": "locality",
+  "lon": 51.4245383,
+  "lat": 35.6931319,
+  "osm_id": "node/13003800691"
+ },
+ {
+  "name": "ناحیه ۳",
+  "name_en": "",
+  "place": "quarter",
+  "lon": 51.4222491,
+  "lat": 35.6742672,
+  "osm_id": "node/14128309004"
+ },
+ {
+  "name": "ناحیه ۲",
+  "name_en": "",
+  "place": "quarter",
+  "lon": 51.4242661,
+  "lat": 35.6823461,
+  "osm_id": "node/14128309005"
+ }
+]

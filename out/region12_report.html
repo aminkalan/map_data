@@ -1,0 +1,227 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>گزارش داده‌های منطقه ۱۲ تهران</title>
+<style>
+body{font-family:Tahoma,sans-serif;max-width:1080px;margin:0 auto;padding:24px;line-height:1.9;color:#222}
+h1{color:#1f4e78;border-bottom:3px solid #1f4e78;padding-bottom:8px}
+h2{color:#1f4e78;margin-top:34px} h3{color:#1f4e78}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:12px 0}
+th{background:#1f4e78;color:#fff;padding:7px;text-align:right;font-weight:600}
+td{padding:6px 7px;border-bottom:1px solid #e3e3e3;vertical-align:top}
+tr:nth-child(even){background:#f7f9fc}
+.kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}
+.kpi div{background:#eef3f9;border-right:4px solid #1f4e78;padding:10px 14px;border-radius:4px}
+.kpi b{display:block;font-size:22px;color:#1f4e78}
+.note{background:#fff8e1;border-right:4px solid #f0ad4e;padding:12px 16px;border-radius:4px;margin:14px 0}
+.ok{background:#eef7ee;border-right:4px solid #2e7d32;padding:12px 16px;border-radius:4px}
+details{background:#fafbfd;border:1px solid #e0e6ef;border-radius:5px;padding:8px 12px;margin:8px 0}
+summary{cursor:pointer;color:#1f4e78;padding:4px 0}
+.two{display:flex;gap:16px;flex-wrap:wrap} .two table{flex:1;min-width:280px}
+code{background:#eef1f5;padding:1px 5px;border-radius:3px;direction:ltr;display:inline-block}
+.small{font-size:12px;color:#555}
+</style></head><body>
+<h1>داده‌های منطقه ۱۲ شهرداری تهران</h1>
+<p>تاریخ تهیه: 2026-12-12 — منبع: OpenStreetMap (استخراج تهران، ۵ دسامبر ۲۰۲۶) — مجوز داده: ODbL</p>
+<div class="kpi">
+<div><b>3,880</b>رکورد کل</div>
+<div><b>3,185</b>رکورد دارای نام</div>
+<div><b>13</b>محله دارای محدوده</div>
+<div><b>20</b>محله رسمی</div>
+<div><b>6</b>ناحیه شهرداری</div>
+<div><b>7</b>محله بدون محدوده</div>
+<div><b>5,369</b>قطعه خیابان</div>
+<div><b>2,450</b>نام خیابان یکتا</div>
+<div><b>418.3</b>کیلومتر معبر</div>
+<div><b>15.95</b>کیلومترمربع</div>
+</div>
+
+<div class="note">
+<b>درباره منبع داده:</b> گوگل مپ استخراج انبوه داده را مجاز نمی‌داند و برای آن API عمومی رایگان ندارد.
+این مجموعه از OpenStreetMap ساخته شده است؛ همان منبع آزادی که پروژه منطقه ۲۲ استفاده می‌کند.
+همه رکوردها، معابر، ساختمان‌ها و آدرس‌های قابل استخراج از این محدوده در فایل‌های خروجی آمده‌اند.
+برای افزودن امتیاز، تعداد نظر و دسته‌بندی گوگل باید از Google Places API (سرویس پرداختی) استفاده شود.
+</div>
+
+<h2>۱. روش کار</h2>
+<p>مرز منطقه ۱۲ از رابطه اداری <span dir="ltr">relation/6729112</span> (سطح ۹) در OpenStreetMap گرفته شد.
+محدوده ۱۳ محله از رابطه‌های سطح ۱۱ و ۶ ناحیه شهرداری از رابطه‌های سطح ۱۰ ساخته شد.
+نام ۲۰ محله رسمی به هر رکورد نسبت داده شد: ۱۳ نام از چندضلعی OSM و ۷ نام تاریخی از نقطه شاخص.
+سه گذر پردازشی روی استخراج تهران انجام شد: نخست رابطه‌ها، سپس هندسه مرزها، سپس همه گره‌ها، راه‌ها و رابطه‌های داخل چندضلعی منطقه.
+هر عارضه به محله و ناحیه خود نسبت داده شد؛ در همپوشانی، محدوده کوچک‌تر ملاک است.
+رکوردهای تکراری (همان نام و همان نوع در فاصله کمتر از ۶۰ متر) یک‌بار نگه داشته شدند.
+مساحت محدوده 15.95 کیلومترمربع و پوشش محدوده‌های محله ۱۰۰٪ است.</p>
+
+<h2>۲. محله‌های رسمی</h2>
+<p>۱۳ محله چندضلعی OSM دارند. ۷ محله تاریخی چندضلعی ندارند و با یک نقطه شاخص و شعاع پوشش تعریف شده‌اند.
+هر رکورد یک نام رسمی دارد؛ در همپوشانی، نزدیک‌ترین نقطه شاخص ملاک است.</p>
+<table><tr><th>محله</th><th>نوع</th><th>محدوده OSM</th><th>مساحت (km²)</th><th>رکورد</th><th>دارای نام</th>
+<th>تراکم (رکورد/km²)</th><th>قطعه خیابان</th><th>طول معابر (km)</th><th>پرتکرارترین انواع</th></tr><tr><td><b>فردوسی</b></td><td>چندضلعی OSM</td><td>فردوسی</td><td>2.07</td><td>779</td><td>630</td><td>376</td><td>307</td><td>34.2</td><td>بانک، پوشاک، لوازم برقی</td></tr><tr><td><b>بهارستان</b></td><td>چندضلعی OSM</td><td>بهارستان</td><td>1.52</td><td>385</td><td>328</td><td>253</td><td>428</td><td>36.0</td><td>بانک، کپی و پرینت، platform</td></tr><tr><td><b>سنگلج</b></td><td>چندضلعی OSM</td><td>سنگلج</td><td>1.60</td><td>260</td><td>201</td><td>162</td><td>653</td><td>37.5</td><td>ابزارفروشی، محل عبادت، سازمان دولتی</td></tr><tr><td><b>سعدی</b></td><td>نقطه شاخص</td><td>بهارستان</td><td>—</td><td>249</td><td>231</td><td>—</td><td>79</td><td>6.7</td><td>لوازم یدکی، mall، لوازم برقی</td></tr><tr><td><b>پامنار</b></td><td>چندضلعی OSM</td><td>پامنار</td><td>1.20</td><td>246</td><td>211</td><td>206</td><td>213</td><td>15.9</td><td>شرکت، لوازم یدکی، محل عبادت</td></tr><tr><td><b>بازار</b></td><td>چندضلعی OSM</td><td>بازار</td><td>1.55</td><td>238</td><td>197</td><td>153</td><td>393</td><td>33.0</td><td>محل عبادت، پوشاک، بانک</td></tr><tr><td><b>ارگ</b></td><td>نقطه شاخص</td><td>پامنار</td><td>—</td><td>237</td><td>155</td><td>—</td><td>76</td><td>7.0</td><td>طلا و جواهر، grass، موزه</td></tr><tr><td><b>دروازه شمیران</b></td><td>چندضلعی OSM</td><td>دروازه شمیران</td><td>1.23</td><td>195</td><td>169</td><td>159</td><td>501</td><td>37.6</td><td>مدرسه، محل عبادت، بانک</td></tr><tr><td><b>لاله‌زار</b></td><td>نقطه شاخص</td><td>فردوسی</td><td>—</td><td>173</td><td>160</td><td>—</td><td>25</td><td>2.8</td><td>لوازم برقی، electrical، شرکت</td></tr><tr><td><b>هرندی</b></td><td>چندضلعی OSM</td><td>هرندی</td><td>1.75</td><td>163</td><td>116</td><td>93</td><td>550</td><td>39.9</td><td>محل عبادت، platform، نانوایی</td></tr><tr><td><b>ایران</b></td><td>چندضلعی OSM</td><td>ایران</td><td>1.22</td><td>138</td><td>109</td><td>113</td><td>324</td><td>29.0</td><td>مدرسه، محل عبادت، بانک</td></tr><tr><td><b>قیام</b></td><td>چندضلعی OSM</td><td>قیام</td><td>0.69</td><td>111</td><td>99</td><td>161</td><td>269</td><td>22.1</td><td>platform، محل عبادت، سوپرمارکت</td></tr><tr><td><b>تختی</b></td><td>چندضلعی OSM</td><td>تختی</td><td>0.86</td><td>108</td><td>94</td><td>125</td><td>369</td><td>24.6</td><td>platform، محل عبادت، مدرسه</td></tr><tr><td><b>پانزده خرداد</b></td><td>نقطه شاخص</td><td>بازار</td><td>—</td><td>107</td><td>90</td><td>—</td><td>72</td><td>7.0</td><td>بانک، mall، ساختمان</td></tr><tr><td><b>مولوی</b></td><td>نقطه شاخص</td><td>بازار</td><td>—</td><td>101</td><td>80</td><td>—</td><td>110</td><td>9.0</td><td>محل عبادت، platform، nuts</td></tr><tr><td><b>آبشار</b></td><td>چندضلعی OSM</td><td>آبشار</td><td>0.75</td><td>94</td><td>65</td><td>125</td><td>254</td><td>23.3</td><td>بانک، block، محل عبادت</td></tr><tr><td><b>امامزاده یحیی</b></td><td>چندضلعی OSM</td><td>امامزاده یحیی</td><td>0.68</td><td>92</td><td>83</td><td>134</td><td>258</td><td>17.6</td><td>محل عبادت، بانک، نانوایی</td></tr><tr><td><b>کوثر</b></td><td>چندضلعی OSM</td><td>کوثر</td><td>0.82</td><td>91</td><td>67</td><td>111</td><td>353</td><td>26.1</td><td>platform، محل عبادت، نانوایی</td></tr><tr><td><b>امین‌حضور</b></td><td>نقطه شاخص</td><td>آبشار</td><td>—</td><td>70</td><td>63</td><td>—</td><td>52</td><td>2.9</td><td>appliance، بانک، ساختمان</td></tr><tr><td><b>عودلاجان</b></td><td>نقطه شاخص</td><td>بازار</td><td>—</td><td>43</td><td>37</td><td>—</td><td>83</td><td>5.8</td><td>محل عبادت، ساختمان، bag</td></tr></table>
+<p class="small">جمع رکوردهای 20 محله رسمی 3,880 است و با کل رکوردها برابر است؛ هر رکورد به یک محله نسبت داده شده است.</p>
+<details><summary><b>نقشه تناظر نام رسمی با محدوده OSM و نقطه شاخص</b></summary>
+<table><tr><th>محله</th><th>محدوده OSM میزبان</th><th>نقطه شاخص</th><th>شعاع (متر)</th><th>شاهد مکانی</th></tr><tr><td>سعدی</td><td>بهارستان</td><td><span dir='ltr'>35.68920, 51.42450</span></td><td>380</td><td>خیابان سعدی در OSM</td></tr><tr><td>ارگ</td><td>پامنار</td><td><span dir='ltr'>35.67930, 51.41980</span></td><td>380</td><td>کاخ گلستان و میدان ارگ</td></tr><tr><td>لاله‌زار</td><td>فردوسی</td><td><span dir='ltr'>35.68950, 51.42260</span></td><td>300</td><td>خیابان لاله‌زار در OSM</td></tr><tr><td>پانزده خرداد</td><td>بازار</td><td><span dir='ltr'>35.67660, 51.42560</span></td><td>300</td><td>خیابان پانزده خرداد در OSM</td></tr><tr><td>مولوی</td><td>بازار</td><td><span dir='ltr'>35.66930, 51.42850</span></td><td>350</td><td>چهارراه و ایستگاه مترو مولوی در OSM</td></tr><tr><td>امین‌حضور</td><td>آبشار</td><td><span dir='ltr'>35.68380, 51.43680</span></td><td>240</td><td>سه راه امین حضور در OSM</td></tr><tr><td>عودلاجان</td><td>بازار</td><td><span dir='ltr'>35.67720, 51.42740</span></td><td>320</td><td>بازارچه و مسجد عودلاجان در OSM</td></tr></table>
+</details>
+
+<h2>۳. نواحی شهرداری</h2>
+<table><tr><th>ناحیه</th><th>مساحت (km²)</th><th>رکورد</th><th>قطعه خیابان</th><th>طول معابر (km)</th><th>پرتکرارترین انواع</th></tr><tr><td>ناحیه ۱</td><td>3.59</td><td>1,584</td><td>837</td><td>79.7</td><td>لوازم یدکی، لوازم برقی، بانک</td></tr><tr><td>ناحیه ۲</td><td>2.47</td><td>719</td><td>725</td><td>53.5</td><td>محل عبادت، ابزارفروشی، بانک</td></tr><tr><td>ناحیه ۳</td><td>2.56</td><td>561</td><td>1,114</td><td>76.6</td><td>محل عبادت، بانک، پوشاک</td></tr><tr><td>ناحیه ۴</td><td>2.62</td><td>339</td><td>965</td><td>68.9</td><td>محل عبادت، platform، مدرسه</td></tr><tr><td>ناحیه ۵</td><td>2.26</td><td>315</td><td>883</td><td>72.0</td><td>platform، محل عبادت، بانک</td></tr><tr><td>ناحیه ۶</td><td>2.45</td><td>362</td><td>843</td><td>67.5</td><td>مدرسه، محل عبادت، بانک</td></tr></table>
+
+<h2>۴. توزیع گروه‌ها</h2>
+<table><tr><th>گروه</th><th>تعداد</th><th>سهم</th><th></th></tr><tr><td>خرید و تجارت</td><td>1,432</td><td>36.9٪</td><td style='width:38%'><div style="background:#1f4e78;height:12px;width:100%;border-radius:3px"></div></td></tr><tr><td>حمل‌ونقل</td><td>357</td><td>9.2٪</td><td style='width:38%'><div style="background:#1f4e78;height:12px;width:25%;border-radius:3px"></div></td></tr><tr><td>خدمات شهری و مالی</td><td>311</td><td>8.0٪</td><td style='width:38%'><div style="background:#1f4e78;height:12px;width:22%;border-radius:3px"></div></td></tr><tr><td>اداری و عمومی</td><td>310</td><td>8.0٪</td><td style='width:38%'><div style="background:#1f4e78;height:12px;width:22%;border-radius:3px"></div></td></tr><tr><td>مذهبی</td><td>224</td><td>5.8٪</td><td style='width:38%'><div style="background:#1f4e78;height:12px;width:16%;border-radius:3px"></div></td></tr><tr><td>معابر و علائم ترافیکی</td><td>196</td><td>5.1٪</td><td style='width:38%'><div style="background:#1f4e78;height:12px;width:14%;border-radius:3px"></div></td></tr><tr><td>فضای سبز و کاربری زمین</td><td>148</td><td>3.8٪</td><td style='width:38%'><div style="background:#1f4e78;height:12px;width:10%;border-radius:3px"></div></td></tr><tr><td>خوراک و نوشیدنی</td><td>145</td><td>3.7٪</td><td style='width:38%'><div style="background:#1f4e78;height:12px;width:10%;border-radius:3px"></div></td></tr><tr><td>ورزش، تفریح و فرهنگ</td><td>127</td><td>3.3٪</td><td style='width:38%'><div style="background:#1f4e78;height:12px;width:9%;border-radius:3px"></div></td></tr><tr><td>آموزش</td><td>126</td><td>3.2٪</td><td style='width:38%'><div style="background:#1f4e78;height:12px;width:9%;border-radius:3px"></div></td></tr><tr><td>ساختمان و عارضه</td><td>110</td><td>2.8٪</td><td style='width:38%'><div style="background:#1f4e78;height:12px;width:8%;border-radius:3px"></div></td></tr><tr><td>سایر</td><td>107</td><td>2.8٪</td><td style='width:38%'><div style="background:#1f4e78;height:12px;width:7%;border-radius:3px"></div></td></tr><tr><td>سلامت و درمان</td><td>105</td><td>2.7٪</td><td style='width:38%'><div style="background:#1f4e78;height:12px;width:7%;border-radius:3px"></div></td></tr><tr><td>گردشگری</td><td>91</td><td>2.3٪</td><td style='width:38%'><div style="background:#1f4e78;height:12px;width:6%;border-radius:3px"></div></td></tr><tr><td>اقامت</td><td>85</td><td>2.2٪</td><td style='width:38%'><div style="background:#1f4e78;height:12px;width:6%;border-radius:3px"></div></td></tr><tr><td>سایر خدمات</td><td>6</td><td>0.2٪</td><td style='width:38%'><div style="background:#1f4e78;height:12px;width:2%;border-radius:3px"></div></td></tr></table>
+
+<h2>۵. پرتکرارترین انواع</h2>
+<table><tr><th>گروه</th><th>نوع</th><th>تعداد</th><th></th></tr><tr><td>خدمات شهری و مالی</td><td>بانک</td><td>225</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:100%;border-radius:3px"></div></td></tr><tr><td>مذهبی</td><td>محل عبادت</td><td>223</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:99%;border-radius:3px"></div></td></tr><tr><td>حمل‌ونقل</td><td>platform</td><td>167</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:74%;border-radius:3px"></div></td></tr><tr><td>خرید و تجارت</td><td>لوازم یدکی</td><td>154</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:68%;border-radius:3px"></div></td></tr><tr><td>خرید و تجارت</td><td>لوازم برقی</td><td>122</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:54%;border-radius:3px"></div></td></tr><tr><td>اداری و عمومی</td><td>شرکت</td><td>118</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:52%;border-radius:3px"></div></td></tr><tr><td>آموزش</td><td>مدرسه</td><td>106</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:47%;border-radius:3px"></div></td></tr><tr><td>خرید و تجارت</td><td>ساختمان</td><td>93</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:41%;border-radius:3px"></div></td></tr><tr><td>خرید و تجارت</td><td>پوشاک</td><td>93</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:41%;border-radius:3px"></div></td></tr><tr><td>خرید و تجارت</td><td>mall</td><td>92</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:41%;border-radius:3px"></div></td></tr><tr><td>خرید و تجارت</td><td>ابزارفروشی</td><td>74</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:33%;border-radius:3px"></div></td></tr><tr><td>خوراک و نوشیدنی</td><td>رستوران</td><td>74</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:33%;border-radius:3px"></div></td></tr><tr><td>خرید و تجارت</td><td>نانوایی</td><td>71</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:32%;border-radius:3px"></div></td></tr><tr><td>حمل‌ونقل</td><td>پارکینگ</td><td>68</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:30%;border-radius:3px"></div></td></tr><tr><td>اداری و عمومی</td><td>سازمان دولتی</td><td>61</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:27%;border-radius:3px"></div></td></tr><tr><td>حمل‌ونقل</td><td>stop_position</td><td>52</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:23%;border-radius:3px"></div></td></tr><tr><td>ورزش، تفریح و فرهنگ</td><td>پارک</td><td>50</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:22%;border-radius:3px"></div></td></tr><tr><td>خرید و تجارت</td><td>department_store</td><td>49</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:22%;border-radius:3px"></div></td></tr><tr><td>فضای سبز و کاربری زمین</td><td>grass</td><td>47</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:21%;border-radius:3px"></div></td></tr><tr><td>گردشگری</td><td>موزه</td><td>47</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:21%;border-radius:3px"></div></td></tr><tr><td>خرید و تجارت</td><td>سوپرمارکت</td><td>46</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:20%;border-radius:3px"></div></td></tr><tr><td>معابر و علائم ترافیکی</td><td>crossing</td><td>44</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:20%;border-radius:3px"></div></td></tr><tr><td>معابر و علائم ترافیکی</td><td>block</td><td>43</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:19%;border-radius:3px"></div></td></tr><tr><td>خرید و تجارت</td><td>طلا و جواهر</td><td>42</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:19%;border-radius:3px"></div></td></tr><tr><td>خوراک و نوشیدنی</td><td>کافه</td><td>38</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:17%;border-radius:3px"></div></td></tr><tr><td>اقامت</td><td>هتل</td><td>38</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:17%;border-radius:3px"></div></td></tr><tr><td>خرید و تجارت</td><td>electrical</td><td>37</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:16%;border-radius:3px"></div></td></tr><tr><td>سلامت و درمان</td><td>داروخانه</td><td>36</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:16%;border-radius:3px"></div></td></tr><tr><td>خرید و تجارت</td><td>کپی و پرینت</td><td>35</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:16%;border-radius:3px"></div></td></tr><tr><td>فضای سبز و کاربری زمین</td><td>water</td><td>35</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:16%;border-radius:3px"></div></td></tr><tr><td>خرید و تجارت</td><td>کیف و کفش</td><td>34</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:15%;border-radius:3px"></div></td></tr><tr><td>معابر و علائم ترافیکی</td><td>gate</td><td>29</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:13%;border-radius:3px"></div></td></tr><tr><td>حمل‌ونقل</td><td>ورودی مترو</td><td>28</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:12%;border-radius:3px"></div></td></tr><tr><td>اقامت</td><td>آپارتمان مسافرتی</td><td>28</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:12%;border-radius:3px"></div></td></tr><tr><td>خوراک و نوشیدنی</td><td>فست‌فود</td><td>26</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:12%;border-radius:3px"></div></td></tr><tr><td>خرید و تجارت</td><td>bag</td><td>23</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:10%;border-radius:3px"></div></td></tr><tr><td>سلامت و درمان</td><td>درمانگاه</td><td>23</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:10%;border-radius:3px"></div></td></tr><tr><td>خرید و تجارت</td><td>appliance</td><td>22</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:10%;border-radius:3px"></div></td></tr><tr><td>خدمات شهری و مالی</td><td>سرویس بهداشتی</td><td>21</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:9%;border-radius:3px"></div></td></tr><tr><td>ورزش، تفریح و فرهنگ</td><td>زمین ورزشی</td><td>20</td><td style='width:28%'><div style="background:#1f4e78;height:12px;width:9%;border-radius:3px"></div></td></tr></table>
+
+<h2>۶. خیابان‌های اصلی</h2>
+<p>مجموع طول قطعات هر نام خیابان، مرتب‌شده نزولی.</p>
+<table><tr><th>#</th><th>نام خیابان</th><th>طول (km)</th><th></th></tr><tr><td>1</td><td>هفده شهریور</td><td>5.68</td><td style='width:30%'><div style="background:#1f4e78;height:12px;width:100%;border-radius:3px"></div></td></tr><tr><td>2</td><td>پانزده خرداد</td><td>3.95</td><td style='width:30%'><div style="background:#1f4e78;height:12px;width:69%;border-radius:3px"></div></td></tr><tr><td>3</td><td>انقلاب اسلامی</td><td>3.13</td><td style='width:30%'><div style="background:#1f4e78;height:12px;width:55%;border-radius:3px"></div></td></tr><tr><td>4</td><td>خیام</td><td>3.10</td><td style='width:30%'><div style="background:#1f4e78;height:12px;width:55%;border-radius:3px"></div></td></tr><tr><td>5</td><td>ری</td><td>2.80</td><td style='width:30%'><div style="background:#1f4e78;height:12px;width:49%;border-radius:3px"></div></td></tr><tr><td>6</td><td>مولوی</td><td>2.74</td><td style='width:30%'><div style="background:#1f4e78;height:12px;width:48%;border-radius:3px"></div></td></tr><tr><td>7</td><td>شوش</td><td>2.42</td><td style='width:30%'><div style="background:#1f4e78;height:12px;width:43%;border-radius:3px"></div></td></tr><tr><td>8</td><td>مصطفی خمینی</td><td>2.32</td><td style='width:30%'><div style="background:#1f4e78;height:12px;width:41%;border-radius:3px"></div></td></tr><tr><td>9</td><td>یکم</td><td>2.26</td><td style='width:30%'><div style="background:#1f4e78;height:12px;width:40%;border-radius:3px"></div></td></tr><tr><td>10</td><td>فردوسی</td><td>2.20</td><td style='width:30%'><div style="background:#1f4e78;height:12px;width:39%;border-radius:3px"></div></td></tr><tr><td>11</td><td>مجاهدین اسلام</td><td>2.06</td><td style='width:30%'><div style="background:#1f4e78;height:12px;width:36%;border-radius:3px"></div></td></tr><tr><td>12</td><td>سعدی جنوبی</td><td>2.02</td><td style='width:30%'><div style="background:#1f4e78;height:12px;width:36%;border-radius:3px"></div></td></tr><tr><td>13</td><td>جمهوری اسلامی</td><td>1.79</td><td style='width:30%'><div style="background:#1f4e78;height:12px;width:31%;border-radius:3px"></div></td></tr><tr><td>14</td><td>بزرگراه محلاتی</td><td>1.76</td><td style='width:30%'><div style="background:#1f4e78;height:12px;width:31%;border-radius:3px"></div></td></tr><tr><td>15</td><td>بلوار قیام</td><td>1.74</td><td style='width:30%'><div style="background:#1f4e78;height:12px;width:31%;border-radius:3px"></div></td></tr><tr><td>16</td><td>بهارستان</td><td>1.67</td><td style='width:30%'><div style="background:#1f4e78;height:12px;width:29%;border-radius:3px"></div></td></tr><tr><td>17</td><td>صفی علیشاه</td><td>1.60</td><td style='width:30%'><div style="background:#1f4e78;height:12px;width:28%;border-radius:3px"></div></td></tr><tr><td>18</td><td>بهاران</td><td>1.54</td><td style='width:30%'><div style="background:#1f4e78;height:12px;width:27%;border-radius:3px"></div></td></tr><tr><td>19</td><td>امیرکبیر</td><td>1.40</td><td style='width:30%'><div style="background:#1f4e78;height:12px;width:25%;border-radius:3px"></div></td></tr><tr><td>20</td><td>خیابان شوش</td><td>1.27</td><td style='width:30%'><div style="background:#1f4e78;height:12px;width:22%;border-radius:3px"></div></td></tr><tr><td>21</td><td>همایون ناطقی</td><td>1.25</td><td style='width:30%'><div style="background:#1f4e78;height:12px;width:22%;border-radius:3px"></div></td></tr><tr><td>22</td><td>خیابان ایران</td><td>1.25</td><td style='width:30%'><div style="background:#1f4e78;height:12px;width:22%;border-radius:3px"></div></td></tr><tr><td>23</td><td>کفایی امانی</td><td>1.17</td><td style='width:30%'><div style="background:#1f4e78;height:12px;width:21%;border-radius:3px"></div></td></tr><tr><td>24</td><td>تختی</td><td>1.17</td><td style='width:30%'><div style="background:#1f4e78;height:12px;width:21%;border-radius:3px"></div></td></tr><tr><td>25</td><td>سی تیر</td><td>1.16</td><td style='width:30%'><div style="background:#1f4e78;height:12px;width:20%;border-radius:3px"></div></td></tr><tr><td>26</td><td>پامنار</td><td>1.14</td><td style='width:30%'><div style="background:#1f4e78;height:12px;width:20%;border-radius:3px"></div></td></tr><tr><td>27</td><td>ابن سینا</td><td>1.14</td><td style='width:30%'><div style="background:#1f4e78;height:12px;width:20%;border-radius:3px"></div></td></tr><tr><td>28</td><td>مجید حداد عادل</td><td>1.13</td><td style='width:30%'><div style="background:#1f4e78;height:12px;width:20%;border-radius:3px"></div></td></tr><tr><td>29</td><td>مرادی</td><td>1.12</td><td style='width:30%'><div style="background:#1f4e78;height:12px;width:20%;border-radius:3px"></div></td></tr><tr><td>30</td><td>احمدی</td><td>1.10</td><td style='width:30%'><div style="background:#1f4e78;height:12px;width:19%;border-radius:3px"></div></td></tr></table>
+
+<h2>۷. جزئیات هر محله</h2>
+<p>برای دیدن پرتکرارترین انواع و پنج خیابان اصلی هر محله، روی نام محله بزنید.</p>
+
+<details><summary><b>فردوسی</b> — 779 رکورد، 2.07 کیلومترمربع</summary>
+<div class="two">
+<table><tr><th>نوع</th><th>تعداد</th></tr><tr><td>بانک</td><td>43</td></tr><tr><td>پوشاک</td><td>36</td></tr><tr><td>لوازم برقی</td><td>32</td></tr><tr><td>ساختمان</td><td>28</td></tr><tr><td>شرکت</td><td>28</td></tr><tr><td>رستوران</td><td>24</td></tr><tr><td>—</td><td>23</td></tr><tr><td>platform</td><td>22</td></tr><tr><td>department_store</td><td>21</td></tr><tr><td>موزه</td><td>20</td></tr></table>
+<table><tr><th>خیابان</th><th>طول (km)</th></tr><tr><td>فردوسی</td><td>1.42</td></tr><tr><td>جمهوری اسلامی</td><td>1.17</td></tr><tr><td>سی تیر</td><td>1.02</td></tr><tr><td>انقلاب اسلامی</td><td>1.00</td></tr><tr><td>سعدی شمالی</td><td>0.92</td></tr></table>
+</div></details>
+<details><summary><b>بهارستان</b> — 385 رکورد، 1.52 کیلومترمربع</summary>
+<div class="two">
+<table><tr><th>نوع</th><th>تعداد</th></tr><tr><td>بانک</td><td>27</td></tr><tr><td>کپی و پرینت</td><td>26</td></tr><tr><td>platform</td><td>22</td></tr><tr><td>کیف و کفش</td><td>17</td></tr><tr><td>لوازم یدکی</td><td>15</td></tr><tr><td>شرکت</td><td>15</td></tr><tr><td>ساختمان</td><td>12</td></tr><tr><td>محل عبادت</td><td>12</td></tr><tr><td>—</td><td>11</td></tr><tr><td>musical_instrument</td><td>9</td></tr></table>
+<table><tr><th>خیابان</th><th>طول (km)</th></tr><tr><td>صفی علیشاه</td><td>1.60</td></tr><tr><td>انقلاب اسلامی</td><td>1.33</td></tr><tr><td>برادران قائدی</td><td>1.02</td></tr><tr><td>بهارستان</td><td>0.90</td></tr><tr><td>ظهیرالاسلام</td><td>0.90</td></tr></table>
+</div></details>
+<details><summary><b>سنگلج</b> — 260 رکورد، 1.60 کیلومترمربع</summary>
+<div class="two">
+<table><tr><th>نوع</th><th>تعداد</th></tr><tr><td>ابزارفروشی</td><td>24</td></tr><tr><td>محل عبادت</td><td>17</td></tr><tr><td>سازمان دولتی</td><td>16</td></tr><tr><td>ساختمان</td><td>12</td></tr><tr><td>platform</td><td>11</td></tr><tr><td>بانک</td><td>10</td></tr><tr><td>پارکینگ</td><td>9</td></tr><tr><td>آب آشامیدنی</td><td>9</td></tr><tr><td>مدرسه</td><td>8</td></tr><tr><td>crossing</td><td>7</td></tr></table>
+<table><tr><th>خیابان</th><th>طول (km)</th></tr><tr><td>اول</td><td>1.37</td></tr><tr><td>دوم</td><td>1.23</td></tr><tr><td>شهید فیاض‌بخش</td><td>0.83</td></tr><tr><td>سوم</td><td>0.79</td></tr><tr><td>مولوی</td><td>0.78</td></tr></table>
+</div></details>
+<details><summary><b>سعدی</b> — 249 رکورد (بدون محدوده)</summary>
+<div class="two">
+<table><tr><th>نوع</th><th>تعداد</th></tr><tr><td>لوازم یدکی</td><td>117</td></tr><tr><td>mall</td><td>12</td></tr><tr><td>لوازم برقی</td><td>11</td></tr><tr><td>بانک</td><td>11</td></tr><tr><td>شرکت</td><td>11</td></tr><tr><td>ابزارفروشی</td><td>7</td></tr><tr><td>ساختمان</td><td>7</td></tr><tr><td>سوپرمارکت</td><td>6</td></tr><tr><td>لوازم ورزشی</td><td>6</td></tr><tr><td>—</td><td>6</td></tr></table>
+<table><tr><th>خیابان</th><th>طول (km)</th></tr><tr><td>سعدی جنوبی</td><td>1.33</td></tr><tr><td>ملت</td><td>0.62</td></tr><tr><td>خیابان اکباتان</td><td>0.31</td></tr><tr><td>کاوه</td><td>0.27</td></tr><tr><td>درختی</td><td>0.27</td></tr></table>
+</div></details>
+<details><summary><b>پامنار</b> — 246 رکورد، 1.20 کیلومترمربع</summary>
+<div class="two">
+<table><tr><th>نوع</th><th>تعداد</th></tr><tr><td>شرکت</td><td>18</td></tr><tr><td>لوازم یدکی</td><td>16</td></tr><tr><td>محل عبادت</td><td>14</td></tr><tr><td>هتل</td><td>14</td></tr><tr><td>ساختمان</td><td>11</td></tr><tr><td>platform</td><td>11</td></tr><tr><td>department_store</td><td>10</td></tr><tr><td>ابزارفروشی</td><td>10</td></tr><tr><td>mall</td><td>9</td></tr><tr><td>پارکینگ</td><td>8</td></tr></table>
+<table><tr><th>خیابان</th><th>طول (km)</th></tr><tr><td>مصطفی خمینی</td><td>1.11</td></tr><tr><td>پامنار</td><td>0.65</td></tr><tr><td>خیام</td><td>0.51</td></tr><tr><td>سعدی جنوبی</td><td>0.38</td></tr><tr><td>صوفیانی</td><td>0.37</td></tr></table>
+</div></details>
+<details><summary><b>بازار</b> — 238 رکورد، 1.55 کیلومترمربع</summary>
+<div class="two">
+<table><tr><th>نوع</th><th>تعداد</th></tr><tr><td>محل عبادت</td><td>35</td></tr><tr><td>پوشاک</td><td>27</td></tr><tr><td>بانک</td><td>25</td></tr><tr><td>ساختمان</td><td>13</td></tr><tr><td>fabric</td><td>10</td></tr><tr><td>mall</td><td>10</td></tr><tr><td>شرکت</td><td>7</td></tr><tr><td>platform</td><td>6</td></tr><tr><td>carpet</td><td>5</td></tr><tr><td>سوپرمارکت</td><td>5</td></tr></table>
+<table><tr><th>خیابان</th><th>طول (km)</th></tr><tr><td>مولوی</td><td>1.74</td></tr><tr><td>خیام</td><td>1.14</td></tr><tr><td>پانزده خرداد</td><td>0.79</td></tr><tr><td>ری</td><td>0.71</td></tr><tr><td>مصطفی خمینی</td><td>0.68</td></tr></table>
+</div></details>
+<details><summary><b>ارگ</b> — 237 رکورد (بدون محدوده)</summary>
+<div class="two">
+<table><tr><th>نوع</th><th>تعداد</th></tr><tr><td>طلا و جواهر</td><td>23</td></tr><tr><td>grass</td><td>21</td></tr><tr><td>موزه</td><td>15</td></tr><tr><td>دادگاه</td><td>13</td></tr><tr><td>بانک</td><td>12</td></tr><tr><td>پوشاک</td><td>7</td></tr><tr><td>محل عبادت</td><td>7</td></tr><tr><td>wood</td><td>7</td></tr><tr><td>mall</td><td>5</td></tr><tr><td>meadow</td><td>5</td></tr></table>
+<table><tr><th>خیابان</th><th>طول (km)</th></tr><tr><td>داور</td><td>0.81</td></tr><tr><td>خیابان ناصرخسرو</td><td>0.65</td></tr><tr><td>پیاده رو ناصرخسرو</td><td>0.61</td></tr><tr><td>بازار کفاش‌ها</td><td>0.44</td></tr><tr><td>خیام</td><td>0.30</td></tr></table>
+</div></details>
+<details><summary><b>دروازه شمیران</b> — 195 رکورد، 1.23 کیلومترمربع</summary>
+<div class="two">
+<table><tr><th>نوع</th><th>تعداد</th></tr><tr><td>مدرسه</td><td>23</td></tr><tr><td>محل عبادت</td><td>13</td></tr><tr><td>بانک</td><td>12</td></tr><tr><td>نانوایی</td><td>11</td></tr><tr><td>platform</td><td>9</td></tr><tr><td>wood</td><td>7</td></tr><tr><td>داروخانه</td><td>7</td></tr><tr><td>سوپرمارکت</td><td>6</td></tr><tr><td>—</td><td>6</td></tr><tr><td>درمانگاه</td><td>5</td></tr></table>
+<table><tr><th>خیابان</th><th>طول (km)</th></tr><tr><td>هفده شهریور</td><td>2.31</td></tr><tr><td>مجاهدین اسلام</td><td>1.27</td></tr><tr><td>همایون ناطقی</td><td>1.25</td></tr><tr><td>کفایی امانی</td><td>1.17</td></tr><tr><td>مازندران</td><td>0.98</td></tr></table>
+</div></details>
+<details><summary><b>لاله‌زار</b> — 173 رکورد (بدون محدوده)</summary>
+<div class="two">
+<table><tr><th>نوع</th><th>تعداد</th></tr><tr><td>لوازم برقی</td><td>72</td></tr><tr><td>electrical</td><td>20</td></tr><tr><td>شرکت</td><td>10</td></tr><tr><td>ساختمان</td><td>7</td></tr><tr><td>خرده‌فروشی</td><td>5</td></tr><tr><td>—</td><td>5</td></tr><tr><td>پارکینگ</td><td>4</td></tr><tr><td>بانک</td><td>4</td></tr><tr><td>mall</td><td>3</td></tr><tr><td>outpost</td><td>3</td></tr></table>
+<table><tr><th>خیابان</th><th>طول (km)</th></tr><tr><td>فردوسی</td><td>0.78</td></tr><tr><td>لاله زار</td><td>0.27</td></tr><tr><td>باربد</td><td>0.22</td></tr><tr><td>حسن شاه چراغی</td><td>0.20</td></tr><tr><td>هنر</td><td>0.20</td></tr></table>
+</div></details>
+<details><summary><b>هرندی</b> — 163 رکورد، 1.75 کیلومترمربع</summary>
+<div class="two">
+<table><tr><th>نوع</th><th>تعداد</th></tr><tr><td>محل عبادت</td><td>22</td></tr><tr><td>platform</td><td>16</td></tr><tr><td>نانوایی</td><td>10</td></tr><tr><td>بانک</td><td>8</td></tr><tr><td>پارک</td><td>8</td></tr><tr><td>مدرسه</td><td>8</td></tr><tr><td>شرکت</td><td>5</td></tr><tr><td>block</td><td>5</td></tr><tr><td>ساختمان</td><td>4</td></tr><tr><td>پوشاک</td><td>4</td></tr></table>
+<table><tr><th>خیابان</th><th>طول (km)</th></tr><tr><td>بهاران</td><td>1.54</td></tr><tr><td>شوش</td><td>1.49</td></tr><tr><td>اول</td><td>1.40</td></tr><tr><td>ری</td><td>1.16</td></tr><tr><td>دوم</td><td>0.92</td></tr></table>
+</div></details>
+<details><summary><b>ایران</b> — 138 رکورد، 1.22 کیلومترمربع</summary>
+<div class="two">
+<table><tr><th>نوع</th><th>تعداد</th></tr><tr><td>مدرسه</td><td>21</td></tr><tr><td>محل عبادت</td><td>12</td></tr><tr><td>بانک</td><td>11</td></tr><tr><td>platform</td><td>9</td></tr><tr><td>—</td><td>7</td></tr><tr><td>سازمان دولتی</td><td>6</td></tr><tr><td>داروخانه</td><td>5</td></tr><tr><td>gate</td><td>4</td></tr><tr><td>grass</td><td>4</td></tr><tr><td>پارک</td><td>4</td></tr></table>
+<table><tr><th>خیابان</th><th>طول (km)</th></tr><tr><td>خیابان ایران</td><td>1.25</td></tr><tr><td>اول</td><td>1.18</td></tr><tr><td>هفده شهریور</td><td>0.86</td></tr><tr><td>عبدالحمید دیالمه</td><td>0.81</td></tr><tr><td>مجاهدین اسلام</td><td>0.80</td></tr></table>
+</div></details>
+<details><summary><b>قیام</b> — 111 رکورد، 0.69 کیلومترمربع</summary>
+<div class="two">
+<table><tr><th>نوع</th><th>تعداد</th></tr><tr><td>platform</td><td>12</td></tr><tr><td>محل عبادت</td><td>10</td></tr><tr><td>سوپرمارکت</td><td>8</td></tr><tr><td>نانوایی</td><td>7</td></tr><tr><td>بانک</td><td>5</td></tr><tr><td>مدرسه</td><td>5</td></tr><tr><td>—</td><td>5</td></tr><tr><td>فست‌فود</td><td>4</td></tr><tr><td>پارک</td><td>3</td></tr><tr><td>داروخانه</td><td>3</td></tr></table>
+<table><tr><th>خیابان</th><th>طول (km)</th></tr><tr><td>بلوار قیام</td><td>1.74</td></tr><tr><td>هفده شهریور</td><td>1.03</td></tr><tr><td>خراسان</td><td>0.95</td></tr><tr><td>محمدمهدی مشهدی رحیم</td><td>0.91</td></tr><tr><td>بزرگراه محلاتی</td><td>0.88</td></tr></table>
+</div></details>
+<details><summary><b>تختی</b> — 108 رکورد، 0.86 کیلومترمربع</summary>
+<div class="two">
+<table><tr><th>نوع</th><th>تعداد</th></tr><tr><td>platform</td><td>11</td></tr><tr><td>محل عبادت</td><td>9</td></tr><tr><td>مدرسه</td><td>9</td></tr><tr><td>پارکینگ</td><td>6</td></tr><tr><td>ساختمان</td><td>5</td></tr><tr><td>شرکت</td><td>5</td></tr><tr><td>راه دسترسی</td><td>5</td></tr><tr><td>stop_position</td><td>4</td></tr><tr><td>بانک</td><td>4</td></tr><tr><td>پارک</td><td>4</td></tr></table>
+<table><tr><th>خیابان</th><th>طول (km)</th></tr><tr><td>تختی</td><td>1.01</td></tr><tr><td>اول</td><td>0.95</td></tr><tr><td>شوش</td><td>0.94</td></tr><tr><td>مختاری</td><td>0.81</td></tr><tr><td>دوم</td><td>0.72</td></tr></table>
+</div></details>
+<details><summary><b>پانزده خرداد</b> — 107 رکورد (بدون محدوده)</summary>
+<div class="two">
+<table><tr><th>نوع</th><th>تعداد</th></tr><tr><td>بانک</td><td>16</td></tr><tr><td>mall</td><td>13</td></tr><tr><td>ساختمان</td><td>7</td></tr><tr><td>بازار</td><td>6</td></tr><tr><td>پوشاک</td><td>5</td></tr><tr><td>cosmetics</td><td>4</td></tr><tr><td>لوازم‌التحریر</td><td>4</td></tr><tr><td>محل عبادت</td><td>4</td></tr><tr><td>nutrition_supplements</td><td>3</td></tr><tr><td>طلا و جواهر</td><td>3</td></tr></table>
+<table><tr><th>خیابان</th><th>طول (km)</th></tr><tr><td>پانزده خرداد</td><td>1.07</td></tr><tr><td>بازار پانزده خرداد</td><td>0.66</td></tr><tr><td>کوچه مروی</td><td>0.36</td></tr><tr><td>بازار آهنگرها</td><td>0.29</td></tr><tr><td>خادم</td><td>0.28</td></tr></table>
+</div></details>
+<details><summary><b>مولوی</b> — 101 رکورد (بدون محدوده)</summary>
+<div class="two">
+<table><tr><th>نوع</th><th>تعداد</th></tr><tr><td>محل عبادت</td><td>8</td></tr><tr><td>platform</td><td>7</td></tr><tr><td>nuts</td><td>6</td></tr><tr><td>بانک</td><td>5</td></tr><tr><td>crossing</td><td>5</td></tr><tr><td>water</td><td>5</td></tr><tr><td>herbalist</td><td>4</td></tr><tr><td>ساختمان</td><td>4</td></tr><tr><td>curtain</td><td>3</td></tr><tr><td>عمده‌فروشی</td><td>3</td></tr></table>
+<table><tr><th>خیابان</th><th>طول (km)</th></tr><tr><td>موسوی</td><td>0.56</td></tr><tr><td>صاحب جمع</td><td>0.56</td></tr><tr><td>عباس پیرمرادی</td><td>0.42</td></tr><tr><td>آتش نشانی</td><td>0.37</td></tr><tr><td>احمدی</td><td>0.35</td></tr></table>
+</div></details>
+<details><summary><b>آبشار</b> — 94 رکورد، 0.75 کیلومترمربع</summary>
+<div class="two">
+<table><tr><th>نوع</th><th>تعداد</th></tr><tr><td>بانک</td><td>8</td></tr><tr><td>block</td><td>8</td></tr><tr><td>محل عبادت</td><td>7</td></tr><tr><td>میوه‌فروشی</td><td>6</td></tr><tr><td>platform</td><td>6</td></tr><tr><td>مدرسه</td><td>5</td></tr><tr><td>بقالی</td><td>4</td></tr><tr><td>پارک</td><td>4</td></tr><tr><td>—</td><td>4</td></tr><tr><td>motorcycle</td><td>3</td></tr></table>
+<table><tr><th>خیابان</th><th>طول (km)</th></tr><tr><td>هفده شهریور</td><td>0.98</td></tr><tr><td>بزرگراه محلاتی</td><td>0.88</td></tr><tr><td>عبدالرضا شیرازی</td><td>0.85</td></tr><tr><td>تونل امیرکبیر - هفده شهریور</td><td>0.71</td></tr><tr><td>علی محبی</td><td>0.55</td></tr></table>
+</div></details>
+<details><summary><b>امامزاده یحیی</b> — 92 رکورد، 0.68 کیلومترمربع</summary>
+<div class="two">
+<table><tr><th>نوع</th><th>تعداد</th></tr><tr><td>محل عبادت</td><td>16</td></tr><tr><td>بانک</td><td>6</td></tr><tr><td>—</td><td>6</td></tr><tr><td>نانوایی</td><td>5</td></tr><tr><td>platform</td><td>5</td></tr><tr><td>مدرسه</td><td>5</td></tr><tr><td>پارک</td><td>4</td></tr><tr><td>bag</td><td>3</td></tr><tr><td>department_store</td><td>3</td></tr><tr><td>block</td><td>3</td></tr></table>
+<table><tr><th>خیابان</th><th>طول (km)</th></tr><tr><td>ری</td><td>0.94</td></tr><tr><td>پانزده خرداد</td><td>0.71</td></tr><tr><td>علیرضا جاویدی</td><td>0.68</td></tr><tr><td>اول</td><td>0.62</td></tr><tr><td>امامزاده یحیی</td><td>0.51</td></tr></table>
+</div></details>
+<details><summary><b>کوثر</b> — 91 رکورد، 0.82 کیلومترمربع</summary>
+<div class="two">
+<table><tr><th>نوع</th><th>تعداد</th></tr><tr><td>platform</td><td>10</td></tr><tr><td>محل عبادت</td><td>9</td></tr><tr><td>نانوایی</td><td>6</td></tr><tr><td>بانک</td><td>4</td></tr><tr><td>block</td><td>4</td></tr><tr><td>مدرسه</td><td>4</td></tr><tr><td>درمانگاه</td><td>3</td></tr><tr><td>tyres</td><td>2</td></tr><tr><td>ابزارفروشی</td><td>2</td></tr><tr><td>سرویس بهداشتی</td><td>2</td></tr></table>
+<table><tr><th>خیابان</th><th>طول (km)</th></tr><tr><td>خیابان شوش</td><td>1.27</td></tr><tr><td>مجید حداد عادل</td><td>1.13</td></tr><tr><td>حسین قدیر کاشانی</td><td>0.81</td></tr><tr><td>اول</td><td>0.78</td></tr><tr><td>حاج محمد یزدی</td><td>0.78</td></tr></table>
+</div></details>
+<details><summary><b>امین‌حضور</b> — 70 رکورد (بدون محدوده)</summary>
+<div class="two">
+<table><tr><th>نوع</th><th>تعداد</th></tr><tr><td>appliance</td><td>14</td></tr><tr><td>بانک</td><td>8</td></tr><tr><td>ساختمان</td><td>6</td></tr><tr><td>mall</td><td>4</td></tr><tr><td>محل عبادت</td><td>4</td></tr><tr><td>department_store</td><td>3</td></tr><tr><td>رستوران</td><td>3</td></tr><tr><td>houseware</td><td>2</td></tr><tr><td>لوازم برقی</td><td>2</td></tr><tr><td>پارکینگ</td><td>2</td></tr></table>
+<table><tr><th>خیابان</th><th>طول (km)</th></tr><tr><td>حسن اسماعیل بیک دامغانی</td><td>0.42</td></tr><tr><td>مسجد</td><td>0.26</td></tr><tr><td>فخرالملک</td><td>0.24</td></tr><tr><td>دولت یار</td><td>0.21</td></tr><tr><td>علی موحدی</td><td>0.17</td></tr></table>
+</div></details>
+<details><summary><b>عودلاجان</b> — 43 رکورد (بدون محدوده)</summary>
+<div class="two">
+<table><tr><th>نوع</th><th>تعداد</th></tr><tr><td>محل عبادت</td><td>7</td></tr><tr><td>ساختمان</td><td>4</td></tr><tr><td>bag</td><td>3</td></tr><tr><td>پوشاک</td><td>3</td></tr><tr><td>بانک</td><td>3</td></tr><tr><td>نانوایی</td><td>2</td></tr><tr><td>پارک موتورسیکلت</td><td>2</td></tr><tr><td>پارکینگ</td><td>2</td></tr><tr><td>شرکت</td><td>2</td></tr><tr><td>works</td><td>2</td></tr></table>
+<table><tr><th>خیابان</th><th>طول (km)</th></tr><tr><td>پانزده خرداد</td><td>0.49</td></tr><tr><td>برادران برهمه</td><td>0.37</td></tr><tr><td>اول</td><td>0.31</td></tr><tr><td>بهبهانی</td><td>0.28</td></tr><tr><td>کمال بشیری</td><td>0.24</td></tr></table>
+</div></details>
+
+<h2>۸. کیفیت داده</h2>
+<table>
+<tr><th>شاخص</th><th>تعداد</th><th>سهم از رکوردها</th></tr>
+<tr><td>دارای شماره تلفن</td><td>964</td><td>24.8٪</td></tr>
+<tr><td>دارای وبگاه</td><td>294</td><td>7.6٪</td></tr>
+<tr><td>دارای ساعت کاری</td><td>638</td><td>16.4٪</td></tr>
+<tr><td>دارای خیابان در آدرس</td><td>971</td><td>25.0٪</td></tr>
+<tr><td>دارای کد پستی</td><td>137</td><td>3.5٪</td></tr>
+<tr><td>دارای شناسه ویکی‌داده یا ویکی‌پدیا</td><td>108</td><td>2.8٪</td></tr>
+<tr><td>ساختمان ثبت‌شده (با پلاک: 22)</td><td>1,076</td><td>—</td></tr>
+<tr><td>نقطه آدرس مستقل</td><td>15</td><td>—</td></tr>
+</table>
+
+<h2>۹. نقاط محله در OpenStreetMap</h2>
+<p>این نقاط مرجع مکانی محله‌ها هستند. محدوده‌های چندضلعی بالا از رابطه‌های سطح ۱۱ ساخته شده‌اند.
+برای ۷ محله تاریخی که چندضلعی ندارند، نقطه شاخص و شعاع پوشش مبنای برچسب‌گذاری است.</p>
+<table><tr><th>نام</th><th>نام لاتین</th><th>نوع</th><th>مختصات</th></tr><tr><td>باغ پسته بک</td><td></td><td>neighbourhood</td><td><span dir='ltr'>35.67916, 51.43628</span></td></tr><tr><td>امامزاده یحیی</td><td>Emamzadeh Yahya</td><td>neighbourhood</td><td><span dir='ltr'>35.68006, 51.43445</span></td></tr><tr><td>بهارستان</td><td>Baharestan</td><td>neighbourhood</td><td><span dir='ltr'>35.69407, 51.42841</span></td></tr><tr><td>هرندی</td><td>Herandi</td><td>neighbourhood</td><td><span dir='ltr'>35.66428, 51.42492</span></td></tr><tr><td>ایران</td><td>Iran</td><td>neighbourhood</td><td><span dir='ltr'>35.68772, 51.43964</span></td></tr><tr><td>بازار</td><td>Bazaar</td><td>neighbourhood</td><td><span dir='ltr'>35.67279, 51.42633</span></td></tr><tr><td>کوثر</td><td>Kosar</td><td>neighbourhood</td><td><span dir='ltr'>35.66371, 51.43823</span></td></tr><tr><td>دروازه شمیران</td><td>Darvaze Shemiran</td><td>neighbourhood</td><td><span dir='ltr'>35.69610, 51.44138</span></td></tr><tr><td>فردوسی</td><td>Ferdowsi</td><td>neighbourhood</td><td><span dir='ltr'>35.69362, 51.41813</span></td></tr><tr><td>سنگلج</td><td>Sanglaj</td><td>neighbourhood</td><td><span dir='ltr'>35.67677, 51.41256</span></td></tr><tr><td>قیام</td><td>Ghiam</td><td>neighbourhood</td><td><span dir='ltr'>35.66998, 51.44114</span></td></tr><tr><td>آبشار</td><td>Abshar</td><td>neighbourhood</td><td><span dir='ltr'>35.67889, 51.44191</span></td></tr><tr><td>تختی</td><td>Takhti</td><td>neighbourhood</td><td><span dir='ltr'>35.66293, 51.41031</span></td></tr><tr><td>پامنار</td><td>Pamenar</td><td>neighbourhood</td><td><span dir='ltr'>35.68125, 51.42465</span></td></tr><tr><td>سبزه میدان</td><td></td><td>neighbourhood</td><td><span dir='ltr'>35.67737, 51.41998</span></td></tr></table>
+
+<h2>۱۰. محدودیت‌ها</h2>
+<div class="note">
+<p><b>این داده از گوگل مپ نیست.</b> استخراج خودکار و انبوه از نقشه گوگل خلاف شرایط استفاده گوگل است.
+داده گوگل فقط از راه Places API و با هزینه و کلید اختصاصی قابل دریافت است.</p>
+<p>پوشش OpenStreetMap در تهران کامل نیست. در این محدوده 964 رکورد تلفن،
+294 رکورد وبگاه و 638 رکورد ساعت کاری دارند.
+شمار ساختمان‌های ثبت‌شده (1,076) از واقعیت کمتر است، چون بخش بزرگی از ساختمان‌های تهران در OSM ترسیم نشده‌اند.
+محله‌های قدیمی ارگ، عودلاجان، سعدی، لاله‌زار، مولوی، امین‌حضور و پانزده خرداد در OSM چندضلعی ندارند.
+این ۷ محله با یک نقطه شاخص و شعاع پوشش به جدول اضافه شده‌اند. برچسب آن‌ها تقریبی است و بر پایه نزدیکی به نقطه شاخص است، نه مرز رسمی.
+محدوده ۱۳ محله دیگر از رابطه‌های سطح ۱۱ آمده است. مراجع شهرداری برای این منطقه ۱۳ تا ۱۶ محله می‌گویند و فهرست‌ها یکسان نیستند.</p>
+</div>
+
+<h2>۱۱. فایل‌های خروجی</h2>
+<table>
+<tr><th>فایل</th><th>محتوا</th></tr>
+<tr><td><code>region12_data.xlsx</code></td><td>کاربرگ اکسل: خلاصه، جدول محله‌ها، نواحی، هر گروه، همه رکوردها، خیابان‌ها، ساختمان‌ها، آدرس‌ها</td></tr>
+<tr><td><code>region12_pois.csv</code></td><td>همه رکوردها با محله، ناحیه، تماس، آدرس و برچسب‌های کامل (UTF-8)</td></tr>
+<tr><td><code>region12_streets.csv</code></td><td>قطعات خیابان با طول، خط عبور، روسازی، سرعت مجاز و محله</td></tr>
+<tr><td><code>region12_neighborhoods.csv</code></td><td>جدول محله‌ها با مساحت، تراکم و تعداد هر گروه</td></tr>
+<tr><td><code>region12_official_neighborhoods.csv</code></td><td>جدول ۲۰ محله رسمی با نوع، محدوده OSM، رکورد و خیابان</td></tr>
+<tr><td><code>region12_neighborhood_mapping.csv</code></td><td>نقشه تناظر نام رسمی با محدوده OSM، نقطه شاخص و شعاع پوشش</td></tr>
+<tr><td><code>region12_buildings.csv</code></td><td>ساختمان‌ها با پلاک، تعداد طبقه و مساحت</td></tr>
+<tr><td><code>region12_addresses.csv</code></td><td>نقاط آدرس بدون نام مکان</td></tr>
+<tr><td><code>region12_pois.geojson</code></td><td>لایه مکانی نقاط و مرز منطقه برای GIS</td></tr>
+<tr><td><code>region12_neighborhoods.geojson</code></td><td>چندضلعی محله‌ها با تعداد رکورد</td></tr>
+<tr><td><code>region12_map.html</code></td><td>نقشه تعاملی با فیلتر گروه، محله، ناحیه و جستجوی نام</td></tr>
+</table>
+<p class="small">تولید‌شده در 2026-12-12 — داده © OpenStreetMap contributors، مجوز ODbL.</p>
+</body></html>

@@ -1,0 +1,56 @@
+{
+ "note": "نقشه تناظر نام محله رسمی با محدوده OSM. ۱۳ محله در OSM چندضلعی دارند. ۷ محله تاریخی (عودلاجان، ارگ، سعدی، لاله‌زار، مولوی، امین‌حضور، پانزده خرداد) در OSM محدوده ندارند. هر کدام با یک نقطه شاخص و شعاع پوشش تعریف شده است. رکورد به نزدیک‌ترین نقطه شاخص در محدوده شعاع نسبت داده می‌شود. اگر رکورد بیرون همه شعاع‌ها باشد، نام چندضلعی OSM را می‌گیرد.",
+ "aliases": {
+  "امام زاده یحیی": "امامزاده یحیی"
+ },
+ "official": [
+  {"name": "بازار", "name_en": "Bazaar", "kind": "چندضلعی OSM"},
+  {"name": "پامنار", "name_en": "Pamenar", "kind": "چندضلعی OSM"},
+  {"name": "سنگلج", "name_en": "Sanglaj", "kind": "چندضلعی OSM"},
+  {"name": "هرندی", "name_en": "Herandi", "kind": "چندضلعی OSM"},
+  {"name": "فردوسی", "name_en": "Ferdowsi", "kind": "چندضلعی OSM"},
+  {"name": "بهارستان", "name_en": "Baharestan", "kind": "چندضلعی OSM"},
+  {"name": "دروازه شمیران", "name_en": "Darvazeh Shemiran", "kind": "چندضلعی OSM"},
+  {"name": "ایران", "name_en": "Iran", "kind": "چندضلعی OSM"},
+  {"name": "امامزاده یحیی", "name_en": "Emamzadeh Yahya", "kind": "چندضلعی OSM"},
+  {"name": "آبشار", "name_en": "Abshar", "kind": "چندضلعی OSM"},
+  {"name": "قیام", "name_en": "Ghiam", "kind": "چندضلعی OSM"},
+  {"name": "کوثر", "name_en": "Kosar", "kind": "چندضلعی OSM"},
+  {"name": "تختی", "name_en": "Takhti", "kind": "چندضلعی OSM"},
+  {
+   "name": "عودلاجان", "name_en": "Oudlajan", "kind": "نقطه شاخص",
+   "parent": "بازار", "anchor": [51.4274, 35.6772], "radius_m": 320,
+   "source": "بازارچه و مسجد عودلاجان در OSM"
+  },
+  {
+   "name": "ارگ", "name_en": "Arg", "kind": "نقطه شاخص",
+   "parent": "پامنار", "anchor": [51.4198, 35.6793], "radius_m": 380,
+   "source": "کاخ گلستان و میدان ارگ"
+  },
+  {
+   "name": "سعدی", "name_en": "Saadi", "kind": "نقطه شاخص",
+   "parent": "بهارستان", "anchor": [51.4245, 35.6892], "radius_m": 380,
+   "source": "خیابان سعدی در OSM"
+  },
+  {
+   "name": "لاله‌زار", "name_en": "Lalehzar", "kind": "نقطه شاخص",
+   "parent": "فردوسی", "anchor": [51.4226, 35.6895], "radius_m": 300,
+   "source": "خیابان لاله‌زار در OSM"
+  },
+  {
+   "name": "مولوی", "name_en": "Mowlavi", "kind": "نقطه شاخص",
+   "parent": "بازار", "anchor": [51.4285, 35.6693], "radius_m": 350,
+   "source": "چهارراه و ایستگاه مترو مولوی در OSM"
+  },
+  {
+   "name": "امین‌حضور", "name_en": "Amin Hozour", "kind": "نقطه شاخص",
+   "parent": "آبشار", "anchor": [51.4368, 35.6838], "radius_m": 240,
+   "source": "سه راه امین حضور در OSM"
+  },
+  {
+   "name": "پانزده خرداد", "name_en": "Panzdah Khordad", "kind": "نقطه شاخص",
+   "parent": "بازار", "anchor": [51.4256, 35.6766], "radius_m": 300,
+   "source": "خیابان پانزده خرداد در OSM"
+  }
+ ]
+}
