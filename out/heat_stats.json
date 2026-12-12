@@ -1,0 +1,165 @@
+{
+ "cell_size_m": 200.0,
+ "cells": 421,
+ "cells_with_service": 418,
+ "cells_without_service": 3,
+ "service_pois": 3467,
+ "max_per_km2": 1500,
+ "median_per_km2": 154,
+ "bins": [
+  154,
+  275,
+  400,
+  550,
+  825,
+  1046,
+  1500
+ ],
+ "colors": [
+  "#fee391",
+  "#fec44f",
+  "#fe9929",
+  "#ec7014",
+  "#cc4c02",
+  "#993404",
+  "#662506"
+ ],
+ "legend": [
+  "1–154",
+  "155–275",
+  "276–400",
+  "401–550",
+  "551–825",
+  "826–1046",
+  "1047–1500"
+ ],
+ "excluded_groups": [
+  "ساختمان و عارضه",
+  "سایر",
+  "معابر و علائم ترافیکی"
+ ],
+ "service_groups": {
+  "خرید و تجارت": 1432,
+  "حمل‌ونقل": 357,
+  "خدمات شهری و مالی": 311,
+  "اداری و عمومی": 310,
+  "مذهبی": 224,
+  "فضای سبز و کاربری زمین": 148,
+  "خوراک و نوشیدنی": 145,
+  "ورزش، تفریح و فرهنگ": 127,
+  "آموزش": 126,
+  "سلامت و درمان": 105,
+  "گردشگری": 91,
+  "اقامت": 85,
+  "سایر خدمات": 6
+ },
+ "by_neighbourhood": [
+  {
+   "name": "فردوسی",
+   "service_pois": 667
+  },
+  {
+   "name": "بهارستان",
+   "service_pois": 353
+  },
+  {
+   "name": "سعدی",
+   "service_pois": 237
+  },
+  {
+   "name": "سنگلج",
+   "service_pois": 232
+  },
+  {
+   "name": "پامنار",
+   "service_pois": 223
+  },
+  {
+   "name": "بازار",
+   "service_pois": 219
+  },
+  {
+   "name": "ارگ",
+   "service_pois": 219
+  },
+  {
+   "name": "دروازه شمیران",
+   "service_pois": 177
+  },
+  {
+   "name": "لاله‌زار",
+   "service_pois": 162
+  },
+  {
+   "name": "هرندی",
+   "service_pois": 142
+  },
+  {
+   "name": "ایران",
+   "service_pois": 122
+  },
+  {
+   "name": "پانزده خرداد",
+   "service_pois": 102
+  },
+  {
+   "name": "قیام",
+   "service_pois": 98
+  },
+  {
+   "name": "تختی",
+   "service_pois": 89
+  },
+  {
+   "name": "مولوی",
+   "service_pois": 86
+  },
+  {
+   "name": "کوثر",
+   "service_pois": 82
+  },
+  {
+   "name": "امامزاده یحیی",
+   "service_pois": 80
+  },
+  {
+   "name": "آبشار",
+   "service_pois": 77
+  },
+  {
+   "name": "امین‌حضور",
+   "service_pois": 62
+  },
+  {
+   "name": "عودلاجان",
+   "service_pois": 38
+  }
+ ],
+ "top_cells": [
+  {
+   "neighbourhood": "فردوسی",
+   "service_pois": 60,
+   "per_km2": 1500
+  },
+  {
+   "neighbourhood": "فردوسی",
+   "service_pois": 45,
+   "per_km2": 1455
+  },
+  {
+   "neighbourhood": "بهارستان",
+   "service_pois": 54,
+   "per_km2": 1350
+  },
+  {
+   "neighbourhood": "بهارستان",
+   "service_pois": 53,
+   "per_km2": 1325
+  },
+  {
+   "neighbourhood": "پامنار",
+   "service_pois": 52,
+   "per_km2": 1300
+  }
+ ]
+}

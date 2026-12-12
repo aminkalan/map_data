@@ -1,0 +1,981 @@
+name,category,official_neighborhood,lat,lon,osm_status,confidence,sources,overture_id
+Brand Center بام فرمانیه,party and event planning,آبشار,35.674725,51.438602,نزدیک رکورد OSM، نام متفاوت,0.47,meta;Overture,ef70acca-75d4-4a01-a013-ce18dec28de2
+Rey Overpass | پل ری,bridge,آبشار,35.6746374,51.4446479,نزدیک رکورد OSM، نام متفاوت,0.483,meta;Overture,6d4c4baa-55ca-4fba-a52b-6ecc1db4aafc
+بيمارستان بازرگانان,hospital,آبشار,35.6744682,51.4391076,تکراری با OSM,0.516,meta;Overture,5e5c9a66-1e3b-4be7-a7a3-cd759271df66
+دروازه دولاب,arts and entertainment,آبشار,35.6802837,51.4389004,جدید,0.7,meta;Overture,9497aab1-e7bd-40ac-a631-5d074d036dc2
+Ark Mosque | مسجد ارک,muslim place of worship,ارگ,35.6792908,51.4190162,نزدیک رکورد OSM، نام متفاوت,0.547,meta;Overture,8b48f9f3-f131-46ab-9533-6b6e923e0daa
+City Park Aquarium,aquarium,ارگ,35.6815363,51.4169521,نزدیک رکورد OSM، نام متفاوت,0.541,meta;Overture,ee37be57-5113-446d-a7bc-7e8e5cdfcd0e
+Courthouse of Tehran,historic site,ارگ,35.6815694,51.418875,نزدیک رکورد OSM، نام متفاوت,0.782,meta;Overture,77f31794-4f3c-48b2-a863-a6f695312753
+Diorse Gallery,jewelry store,ارگ,35.677802,51.421901,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,2d05b786-5069-4c3b-8f0f-3d235ad7690a
+Golestan Palace,history museum,ارگ,35.6797817,51.4204867,نزدیک رکورد OSM، نام متفاوت,0.898,meta;Overture,7148cb15-fde0-4982-810c-3e7e2427b716
+Hajeboddole Timche | تیمچه حاجب الدوله,costume store,ارگ,35.6759992,51.4205302,نزدیک رکورد OSM، نام متفاوت,0.473,meta;Overture,79946c45-4057-46bd-8cd3-f64fe50e6a77
+HenzaGoldgallery,,ارگ,35.676777,51.4210096,نزدیک رکورد OSM، نام متفاوت,0.706,meta;Overture,9bd976a0-595c-4759-b64d-13cdb3775ecb
+Kashtiaray jewellery,jewelry store,ارگ,35.6779452,51.4212694,نزدیک رکورد OSM، نام متفاوت,0.689,meta;Overture,12631d18-2a3e-412b-bd2d-a8bbfe931d88
+Kasra Group,,ارگ,35.678856,51.4177158,نزدیک رکورد OSM، نام متفاوت,0.564,meta;Overture,4e1aa5f1-3fa1-4bae-8b29-fb4666bfdfdb
+Maral Tours Iran,tour operator,ارگ,35.6781106,51.4162409,نزدیک رکورد OSM، نام متفاوت,0.527,meta;Overture,a72b8f73-cedd-49cf-8829-c237ef974d70
+Marvi Mosque,muslim place of worship,ارگ,35.6789875,51.4238904,نزدیک رکورد OSM، نام متفاوت,0.367,meta;Overture,877508ee-eefb-4bf8-af6b-1ab73ae98c52
+Ministry of Economic Affairs and Finance,government office,ارگ,35.6809747,51.4209413,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,75607833-9855-4f54-ad39-6c3a0af4262e
+Ministry of Justice (Iran),government office,ارگ,35.67825,51.419117,نزدیک رکورد OSM، نام متفاوت,0.728,meta;Overture,0de69a19-614f-46be-bdf2-58ad5fed60b3
+Miry Jewelry,jewelry store,ارگ,35.6780813,51.4217282,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,716c6c26-96b7-4d7e-b1c2-52789454aca5
+Moslem Restaurant,persian restaurant,ارگ,35.6775456,51.4194634,نزدیک رکورد OSM، نام متفاوت,0.836,meta;Overture,0196ae86-2b71-4e49-b503-99f545e317c3
+Nayeb Restaurant | رستوران نایب,persian restaurant,ارگ,35.6772985,51.4205896,نزدیک رکورد OSM، نام متفاوت,0.62,meta;Overture,4e370fa8-454b-42bb-8c4d-bbfc600e60a9
+Panzdah-e-Khordad Metro Station,train station,ارگ,35.678162,51.417378,نزدیک رکورد OSM، نام متفاوت,0.957,meta;Overture,ae394c14-f9d7-4159-86ec-1d907f034e36
+RIWALD - Bazaar Retail Store,flowers and gifts store,ارگ,35.676215,51.420912,نزدیک رکورد OSM، نام متفاوت,0.374,meta;Overture,544dad29-6e2d-4a2d-93e8-bfcf65e4cbc9
+Rezvan_jewellery,jewelry store,ارگ,35.6771258,51.4197063,نزدیک رکورد OSM، نام متفاوت,0.523,meta;Overture,c9253a0e-7e70-4c0a-bc24-95a6a5014575
+Sabzeh Meydan | سبزه میدان,public plaza,ارگ,35.6768905,51.4212513,نزدیک رکورد OSM، نام متفاوت,0.534,meta;Overture,ee4ccbd9-9e7d-4ede-b52c-478a4aab4c95
+Sharaf Al-Eslami Restaurant,persian restaurant,ارگ,35.6764279,51.4214818,نزدیک رکورد OSM، نام متفاوت,0.639,meta;Overture,d74bc9e7-85d5-49d9-a2f0-ce184883a6ff
+TaghaviGarments,shopping,ارگ,35.6765915,51.4202,نزدیک رکورد OSM، نام متفاوت,0.707,meta;Overture,060531c1-0e04-407e-b550-4a35b83a83f2
+Tehran Radio | رادیو تهران,radio station,ارگ,35.6789113,51.4187295,نزدیک رکورد OSM، نام متفاوت,0.387,meta;Overture,08a9f629-cd9a-44dc-9e22-7b7cfdfc3c31
+Tekyeh Dowlat,theatre venue,ارگ,35.6797,51.4203,نزدیک رکورد OSM، نام متفاوت,0.775,meta;Overture,17476c6e-23de-4a12-a2b5-55807d6485f6
+The Windcatcher Building | عمارت بادگیر,historic site,ارگ,35.6792104,51.4218082,نزدیک رکورد OSM، نام متفاوت,0.51,meta;Overture,76ad07dd-5c4e-4362-8896-2bbe746d6b4f
+Zafaranieh Plaza,shopping mall,ارگ,35.6773168,51.4218979,نزدیک رکورد OSM، نام متفاوت,0.941,meta;Overture,c7e03bdf-a3b9-4918-a8c1-5cd58d162ddf
+Zarnegar Gold Group گالری طلای زرنگار,jewelry store,ارگ,35.6772653,51.4220613,نزدیک رکورد OSM، نام متفاوت,0.884,meta;Overture,8753a090-0781-44ac-8188-9014d5aec092
+jewellery howmsalar,fashion and apparel store,ارگ,35.6765113,51.421524,نزدیک رکورد OSM، نام متفاوت,0.268,meta;Overture,3b87803c-709d-4af9-87df-e7d95b92dc6c
+بازار كفاشها,shoe repair,ارگ,35.677652,51.420034,نزدیک رکورد OSM، نام متفاوت,0.412,meta;Overture,e68a7a0a-eba3-43b5-8b27-1251acc0b7d4
+تالار الماس,history museum,ارگ,35.68138,51.420615,نزدیک رکورد OSM، نام متفاوت,0.48,meta;Overture,a1879535-a6e8-4007-8659-d2ff2e51d3a4
+تالار الماس,history museum,ارگ,35.6790456,51.421085,تکراری با OSM,0.505,meta;Overture,2bf527e2-83f0-4c7e-a866-a0a8bc5b0e16
+تکیه دولت,jewelry and watches manufacturer,ارگ,35.6781475,51.418976,نزدیک رکورد OSM، نام متفاوت,0.593,meta;Overture,856d77a7-dccb-4c33-8bca-db7eef2e15da
+جواهری کوه نور(بازار زرگرها) - Koohenoor Jewellery Bazzar,jewelry store,ارگ,35.676697,51.421116,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,a054b431-8b15-4d1c-870e-ef287d854217
+دکه مهندس جواهریان(Dakkeh Mohandes Javaherian),jewelry store,ارگ,35.6772173,51.4215142,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,b84d04c5-bf4a-485a-888f-4f2a39e2b532
+رستوران شمس العماره,persian restaurant,ارگ,35.6803397,51.4224817,نزدیک رکورد OSM، نام متفاوت,0.597,meta;Overture,5ce6c1d2-8007-4a28-8bae-885f970cd2b5
+سازمان سرمایه گذاری و کمکهای اقتصادی ایران,government office,ارگ,35.6806068,51.4194489,نزدیک رکورد OSM، نام متفاوت,0.313,meta;Overture,13adbd19-505c-45f3-8bb5-221e6976aeb8
+سراى روشن,costume store,ارگ,35.680886,51.42268,نزدیک رکورد OSM، نام متفاوت,0.325,meta;Overture,817bd3e6-e240-407d-b81c-00eddd2449be
+شرکت مهندسی بازرگانی صنعت پالايش آدان,industrial equipment manufacturer,ارگ,35.6809952,51.4176307,نزدیک رکورد OSM، نام متفاوت,0.625,meta;Overture,a59f2158-f1ff-4fc4-aa62-00791626d825
+طلا فروشی ساعتچی | Saatchi Jewelry,jewelry store,ارگ,35.6767841,51.4212105,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,6e157c62-ef80-4c40-b030-f571ec267057
+طلا و جواهر بهساگلد,jewelry and watches manufacturer,ارگ,35.6765725,51.42106,نزدیک رکورد OSM، نام متفاوت,0.881,meta;Overture,06b4a13c-5d41-45b0-8ad5-59257e9f1e34
+كاخ ابيض (موزه ى مردم شناسى),history museum,ارگ,35.680008,51.419601,نزدیک رکورد OSM، نام متفاوت,0.404,meta;Overture,8d9b6974-39f3-4d19-bacb-c56fa014d3e1
+كافه طهران قديم,cafe,ارگ,35.6808,51.418777,نزدیک رکورد OSM، نام متفاوت,0.391,meta;Overture,da6c7235-089c-4ba1-b8a8-ea76ee13516d
+مرکز استیل ۱۱۰,shopping,ارگ,35.68164,51.41801,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,345c26c2-aece-42c5-a1f5-eaef5facc90c
+ورودي بازار بزرگ |Great Bazzar Entrance,shopping mall,ارگ,35.6776756,51.4212207,نزدیک رکورد OSM، نام متفاوت,0.353,meta;Overture,f21dff83-d614-4f35-b175-f8a50713fd02
+پاساژ ارديبهشت | Ordibehesht shopping center,jewelry store,ارگ,35.6774909,51.4209849,نزدیک رکورد OSM، نام متفاوت,0.381,meta;Overture,e27f33ce-fe07-4848-9f38-013ee95aac8b
+پاساژ صوراسرافیل,clothing store,ارگ,35.6824907,51.419401,نزدیک رکورد OSM، نام متفاوت,0.351,meta;Overture,54ab09f1-fdbe-44c1-9b14-68fa51fa7645
+کاخ گلستان,tour operator,ارگ,35.679722,51.420278,نزدیک رکورد OSM، نام متفاوت,0.751,meta;Overture,39695b38-7429-404a-a4fd-831b3a945456
+گالري جواهريان,jewelry store,ارگ,35.677142,51.421019,نزدیک رکورد OSM، نام متفاوت,0.279,meta;Overture,103f1b08-8328-41a2-9160-0883ba1f7245
+AbuShima Falafel | فلافل ابوشيماء,middle eastern restaurant,امامزاده یحیی,35.6777291,51.4362158,نزدیک رکورد OSM، نام متفاوت,0.512,meta;Overture,fc1e1e1a-6ce3-4ce9-ae42-b08a9e2e8bd2
+Arian-Hostel,hostel,امامزاده یحیی,35.6805863,51.4330612,نزدیک رکورد OSM، نام متفاوت,0.939,meta;Overture,a5f174b6-d8a1-42fd-ab74-bc0561441120
+Dr. Sapir Hospital,hospital,امامزاده یحیی,35.6790939,51.430968,نزدیک رکورد OSM، نام متفاوت,0.535,meta;Overture,4e2f5c49-93cf-4b1d-9c54-5b8fe5fca1a3
+Fakhr ol-Molouk Naan & Namak | نان و نمک فخرالملوک,persian restaurant,امامزاده یحیی,35.6821785,51.433659,نزدیک رکورد OSM، نام متفاوت,0.891,meta;Overture,a10a9796-e8fc-4a28-8aac-5c3aa16ab811
+Gas Station پمپ بنزین مصطفی خمینی,gas station,امامزاده یحیی,35.680965,51.431267,نزدیک رکورد OSM، نام متفاوت,0.67,meta;Overture,6db16f46-617e-47f2-a0fc-f2cfce0e1dd7
+Imamzadeh Yahya,christian place of worship,امامزاده یحیی,35.6777199,51.4348307,نزدیک رکورد OSM، نام متفاوت,0.598,meta;Overture,a6f5a1ea-e3d3-4265-9c62-e083737c4033
+Imamzadeh Yahya Cultural Center | خانه‌ی فرهنگ امام زاده یحیی,historic site,امامزاده یحیی,35.6813387,51.4362414,نزدیک رکورد OSM، نام متفاوت,0.557,meta;Overture,cd6fd15e-8cd2-4478-9e88-3ca58162bf7f
+Iran ICOMOS | ایکوموس ایران,travel service,امامزاده یحیی,35.6848861,51.4338471,نزدیک رکورد OSM، نام متفاوت,0.361,meta;Overture,15af6424-acc1-4315-8ef6-27f0b6ea4f09
+Kazemi House and Museum of Old Tehran | خانه کاظمی و موزه تهران قدیم,history museum,امامزاده یحیی,35.6776875,51.4342566,نزدیک رکورد OSM، نام متفاوت,0.556,meta;Overture,2b47d474-f323-4793-a0bb-bc2d746a351e
+Meigoon | میگون,hookah bar,امامزاده یحیی,35.6799024,51.4315195,نزدیک رکورد OSM، نام متفاوت,0.522,meta;Overture,09458980-a61b-43ea-9d12-d212f6c6637d
+Memarbashi Islamic School | حوزه علمیه معمارباشی,religious school,امامزاده یحیی,35.678997,51.43573,نزدیک رکورد OSM، نام متفاوت,0.582,meta;Overture,e2835cb0-2f0e-44a7-a081-589596cef8f2
+Modarres House Museum | دارالقرآن خانه موزه آیت الله مدرس,historic site,امامزاده یحیی,35.6814247,51.4340104,نزدیک رکورد OSM، نام متفاوت,0.549,meta;Overture,b573b403-331c-4a03-b3c3-68fa2d6c288e
+Navab Public Bath Handicraft and Art Center | مجموعه تاریخی و هنری حمام نواب,historic site,امامزاده یحیی,35.679783,51.43616,نزدیک رکورد OSM، نام متفاوت,0.533,meta;Overture,da74e879-8fc5-4b1c-aece-20256bbbc0dd
+Qanbar Ali Khan Mosque & Islamic School | مسجد و حوزه علمیه قنبر علی خان,religious school,امامزاده یحیی,35.678505,51.43171,نزدیک رکورد OSM، نام متفاوت,0.388,meta;Overture,ead5e446-2573-4e26-bc76-6bf38d5c4929
+Razaz Boutique Hotel,hotel,امامزاده یحیی,35.6805863,51.4330612,نزدیک رکورد OSM، نام متفاوت,0.887,meta;Overture,2c6c7696-d76e-4626-8e59-149c42e7cd21
+Sadat Akhavi hosseiniyeh | حسینیه سادات اخوی,muslim place of worship,امامزاده یحیی,35.680542,51.4320476,نزدیک رکورد OSM، نام متفاوت,0.901,meta;Overture,92351ada-a0f6-4757-9460-11f12ab01377
+Sarayeabrisham سرای ابریشم,carpet store,امامزاده یحیی,35.6769515,51.4313118,نزدیک رکورد OSM، نام متفاوت,0.761,meta;Overture,c9f707e2-f7eb-411e-8704-e740984a369e
+Sarcheshmeh Cultural Center | خانه‌ی محله‌ی سرچشمه,cultural center,امامزاده یحیی,35.6846466,51.4331169,نزدیک رکورد OSM، نام متفاوت,0.401,meta;Overture,df027c52-e9d5-4918-b82e-8c14cda0f127
+The House of Nassiroddowleh | خانه نصیرالدوله,historic site,امامزاده یحیی,35.6811482,51.4344982,نزدیک رکورد OSM، نام متفاوت,0.445,meta;Overture,d08f9252-5b8f-4311-8f32-fae4ed9c1725
+بازار فرش سرای ابریشم,carpet store,امامزاده یحیی,35.6762957,51.43477,نزدیک رکورد OSM، نام متفاوت,0.396,meta;Overture,559542f2-2b86-4f84-8c7c-ac0b37951cfc
+بازارچه امامزاده يحيي,onsen,امامزاده یحیی,35.6777853,51.4348245,نزدیک رکورد OSM، نام متفاوت,0.436,meta;Overture,186ad854-7090-46c3-b1ae-f36da154e823
+تهران - پاساژ الغدير,real estate service,امامزاده یحیی,35.6783413,51.4316343,نزدیک رکورد OSM، نام متفاوت,0.5,meta;Overture,1bb12e6b-d2eb-4c74-8c80-fcc0ea9895dd
+حسينبه بني فاطمه,real estate service,امامزاده یحیی,35.684495,51.432986,نزدیک رکورد OSM، نام متفاوت,0.392,meta;Overture,6a959aae-6f04-494e-b031-ad372f5b2000
+خانه ای برای اینده,school,امامزاده یحیی,35.681847,51.433605,نزدیک رکورد OSM، نام متفاوت,0.305,meta;Overture,533f02c8-439f-40f2-81c5-a1171ff7cdcd
+رنگار | Rangarshop,fashion boutique,امامزاده یحیی,35.6792186,51.4339599,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,addc304c-ac6b-44c2-b782-bd1145872c05
+کنیسه ملاحنينا,jewish place of worship,امامزاده یحیی,35.67822,51.431202,تکراری با OSM,0.355,meta;Overture,a10341a4-b1ed-42b8-839a-f505ae8bc695
+Amin Hozour Shopping Center,shopping mall,امین‌حضور,35.6830709,51.4371305,نزدیک رکورد OSM، نام متفاوت,0.525,meta;Overture,c52c0a6e-aa2d-41e7-893a-6a62dac5514c
+Dabir-ol-Molk House | عمارت دبیرالملک,historic site,امین‌حضور,35.6823563,51.4354127,نزدیک رکورد OSM، نام متفاوت,0.944,meta;Overture,f0009218-3ed8-489b-8bf3-fc751bfc5c65
+Escaperoom | اتاق فرار,escape room,امین‌حضور,35.6822938,51.4351559,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,0a00c958-42b6-456e-ba35-39c5cb95e5d6
+Ghavam-od-Doleh House | خانه قوام الدوله,historic site,امین‌حضور,35.683654,51.4344521,نزدیک رکورد OSM، نام متفاوت,0.491,meta;Overture,f6d80dff-4240-4c25-a7f0-284216b742fd
+Ghavam-od-Doleh House | خانه قوام الدوله,historic site,امین‌حضور,35.684289,51.434447,نزدیک رکورد OSM، نام متفاوت,0.52,meta;Overture,70d35f5a-829f-4be3-ad65-0f882fff863a
+فروشگاه لوازم خانگی سهند,appliance store,امین‌حضور,35.6836312,51.4385065,نزدیک رکورد OSM، نام متفاوت,0.747,meta;Overture,e7806447-598c-41ce-bc8b-35c08aba6e85
+Dream Fastfood,fast food restaurant,ایران,35.688215,51.439446,نزدیک رکورد OSM، نام متفاوت,0.348,meta;Overture,d8b32223-5432-4ebf-b02e-7b4799d918d4
+Haj Abdollah Kabab House | کبابی حاج عبدالله,persian restaurant,ایران,35.6876287,51.4392484,نزدیک رکورد OSM، نام متفاوت,0.424,meta;Overture,16dd7ee8-d947-4af4-988d-0e1ea3dc60e2
+Refah Cultural Institute | مجموعه فرهنگی رفاه,cultural center,ایران,35.68835,51.436175,نزدیک رکورد OSM، نام متفاوت,0.494,meta;Overture,4391eed0-02aa-49ee-a1d3-8e58e03417f3
+Samen Alhojaj Educational Complex | مجتمع آموزشی ثامن الحجج(ع),school,ایران,35.6850281,51.4466362,نزدیک رکورد OSM، نام متفاوت,0.326,meta;Overture,ad97196f-b01a-4e1b-bee2-af467c1e1c84
+Shafa Yahyaiyan Hospital | بیمارستان شفا یحیاییان,outpatient care facility,ایران,35.6920013,51.4382395,نزدیک رکورد OSM، نام متفاوت,0.699,meta;Overture,104834a6-9896-4a6f-9254-1c5fb3f6c80a
+Shahid Rajaei House & Museum,museum,ایران,35.68991,51.437992,نزدیک رکورد OSM، نام متفاوت,0.41,meta;Overture,0cddfdeb-fe63-4203-91a9-958880ab3353
+Shokhoufeh Cinema | سينما شكوفه,movie theater,ایران,35.6889257,51.4469734,نزدیک رکورد OSM، نام متفاوت,0.436,meta;Overture,3e6a341d-3ecc-44e9-895c-eb6518f847c1
+اداره ورزش و جوانان جنوب شرق تهران,party and event planning,ایران,35.6829657,51.4455542,جدید,0.309,meta;Overture,d23efeab-0653-4085-be26-fcc49cc24bff
+ساندويچ ماركت,sandwich shop,ایران,35.687803,51.439145,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,92d3cedf-43bc-49ed-b1c5-373d70091c24
+نمایندگی تایر مکسس,tire dealer and repair,ایران,35.6855423,51.4335944,نزدیک رکورد OSM، نام متفاوت,0.581,meta;Overture,bc343755-d802-4f24-9d9b-42e6d68cd57d
+هیوا هوم,furniture store,ایران,35.6859646,51.439102,نزدیک رکورد OSM، نام متفاوت,0.81,meta;Overture,da847254-188b-4de7-a5a6-6b8b32fd3b48
+AmirKabir | سرای امیرکبیر,grocery store,بازار,35.674122,51.4205012,نزدیک رکورد OSM، نام متفاوت,0.32,meta;Overture,85d58965-362e-4e02-afd4-b06a6febc169
+Arad Shoes Central,shoe store,بازار,35.6760757,51.4171323,نزدیک رکورد OSM، نام متفاوت,0.291,meta;Overture,021b959a-2640-4f62-b4fd-4d50a7325df5
+Arzanchi,,بازار,35.6750472,51.4208221,نزدیک رکورد OSM، نام متفاوت,0.73,meta;Overture,4ef7ba36-87a4-4606-b371-220b60e95736
+Azerbaijani mosque / مسجد اذربايجانى ها,palace,بازار,35.674445,51.419163,نزدیک رکورد OSM، نام متفاوت,0.334,meta;Overture,0669f6e0-4ce1-4756-957e-f7bd594497bc
+Azizollah Mosque | مسجد عزیز اللّه,muslim place of worship,بازار,35.6751,51.4221,نزدیک رکورد OSM، نام متفاوت,0.573,meta;Overture,694e169f-9358-41fb-a9fb-f07aa613368f
+Baradaran-e Karim Restaurant | رستوران مجلل برادران کریم,persian restaurant,بازار,35.6759786,51.4178428,نزدیک رکورد OSM، نام متفاوت,0.302,meta;Overture,42d8b508-df3d-47bc-a6da-e549676d8481
+Barmaan Cargo,freight and cargo service,بازار,35.673869,51.4167847,نزدیک رکورد OSM، نام متفاوت,0.762,meta;Overture,4524f3a5-b13a-48be-9395-7c420e9c7a47
+Carpet Market | بازار فرش,carpet store,بازار,35.6735149,51.4191499,نزدیک رکورد OSM، نام متفاوت,0.586,meta;Overture,a771e46f-55e3-4cbe-a7ba-8c14eac788eb
+Carpet bazar,arts crafts and hobby store,بازار,35.6732356,51.4187116,نزدیک رکورد OSM، نام متفاوت,0.644,meta;Overture,af98d5ac-42f4-4c46-9b34-bf3bd7faeae9
+Daneshsar International Institute Of Science & Development  تحصيلات تكميلي,education,بازار,35.6719,51.4244,جدید,0.53,meta;Overture,a5b4aa3a-cd39-40a7-8c64-1ec1bde90521
+Decorima,furniture store,بازار,35.673531,51.421407,نزدیک رکورد OSM، نام متفاوت,0.317,meta;Overture,c005a72a-05d8-40af-b4e8-21be6c130929
+Donyayefarsh/دنیای فرش,carpet store,بازار,35.6733162,51.4298248,نزدیک رکورد OSM، نام متفاوت,0.539,meta;Overture,c9ed9cdd-a4c0-4314-987e-0c68b358dcfb
+"Grand Bazaar, Tehran",historic site,بازار,35.6713474,51.4226675,نزدیک رکورد OSM، نام متفاوت,0.826,meta;Overture,93ca1fdb-fd3e-4d17-9448-53191ec1f375
+Hani Restaurant,persian restaurant,بازار,35.6698687,51.4361705,نزدیک رکورد OSM، نام متفاوت,0.507,meta;Overture,6efe30a0-6f22-4243-8c39-24eea2d4c922
+Imam Khomeini Mosque,muslim place of worship,بازار,35.6762031,51.4220147,نزدیک رکورد OSM، نام متفاوت,0.668,meta;Overture,f1b9bdf6-a696-49af-abf0-7921c653a021
+Imamzadeh Zaid,christian place of worship,بازار,35.6748835,51.4199321,نزدیک رکورد OSM، نام متفاوت,0.542,meta;Overture,294dc9d4-0076-486e-b871-2fba82d52fca
+Iman Khomeini Mosque,muslim place of worship,بازار,35.6762031,51.4220147,نزدیک رکورد OSM، نام متفاوت,0.804,meta;Overture,8baf66fb-d7bf-4057-9857-3e6023338aa1
+Khayyam Traditional Restaurant,persian restaurant,بازار,35.6723699,51.4165562,نزدیک رکورد OSM، نام متفاوت,0.575,meta;Overture,239a77b1-6768-4cbe-a384-71d0cd2b49e3
+Mohammadiyeh Square | میدان محمدیه,public plaza,بازار,35.6677493,51.4159207,نزدیک رکورد OSM، نام متفاوت,0.538,meta;Overture,dda84105-f2f0-483b-8756-353122b92417
+Molavi Metro Station,metro station,بازار,35.6677392,51.4157888,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,e1da0ae6-abe0-4e7c-9910-69b81cb10c9f
+Molavi Square | میدان مولوی,public plaza,بازار,35.6676867,51.415844,نزدیک رکورد OSM، نام متفاوت,0.552,meta;Overture,6da0d547-d094-4b37-b598-8b9b1315deaf
+Payam Plastic,professional service,بازار,35.6742585,51.4288151,نزدیک رکورد OSM، نام متفاوت,0.544,meta;Overture,48a28165-85e8-42b1-b61c-c64eb9ef8186
+Philsoof-od-Dowleh Islamic School | مسجد و حوزه علمیه فیلسوف الدوله,religious school,بازار,35.6725408,51.4284487,نزدیک رکورد OSM، نام متفاوت,0.54,meta;Overture,9511c5b2-456d-4619-a5ad-9a21fea728a5
+Satin Shoes store,shoe store,بازار,35.6760685,51.4173096,نزدیک رکورد OSM، نام متفاوت,0.268,meta;Overture,de570342-fa84-4cc9-8abf-c2dc4f656e82
+Sheykh Abdolhoseyn Mosque | مسجد شیخ عبدالحسین,muslim place of worship,بازار,35.6749001,51.4191208,نزدیک رکورد OSM، نام متفاوت,0.571,meta;Overture,e01a5ab5-fe2d-4164-9e92-a92db4a5bee2
+TPscarf,,بازار,35.674441,51.4222158,نزدیک رکورد OSM، نام متفاوت,0.534,meta;Overture,87947b98-bacf-4f03-b71f-79fd61d8074b
+Technic Plastic,packing supply store,بازار,35.6730505,51.4372858,نزدیک رکورد OSM، نام متفاوت,0.618,meta;Overture,83e028e2-94f4-4670-a8e0-5234fab2a2ea
+Tehran carpet gallery,carpet store,بازار,35.6741835,51.4186978,نزدیک رکورد OSM، نام متفاوت,0.541,meta;Overture,9c3057e5-1e7b-40ae-abab-1fc798960bdd
+alvanbaft.co,fabric store,بازار,35.6733006,51.4209102,نزدیک رکورد OSM، نام متفاوت,0.836,meta;Overture,2ce50188-4736-499e-a705-3e77a1420de2
+bidabadicarpet,carpet store,بازار,35.6703946,51.4163734,نزدیک رکورد OSM، نام متفاوت,0.55,meta;Overture,ae5a843d-37ab-4ed3-98d8-512f1de3f6cd
+mangop,clothing store,بازار,35.6713605,51.4215236,نزدیک رکورد OSM، نام متفاوت,0.182,meta;Overture,da1c75d2-4df3-4031-b817-98101df7a32c
+اتحادیهٔ صنف فروشندگان فرش دستباف تهران,corporate or business office,بازار,35.672695,51.416909,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,59a3d4f6-9cf9-45cf-abd5-2b415b1741cd
+ایران ما,insurance agency,بازار,35.6739656,51.4357171,نزدیک رکورد OSM، نام متفاوت,0.308,meta;Overture,411f4229-2bb5-4d01-9241-0d828ec537ba
+بازار بزرگ تهران,womens clothing store,بازار,35.673222,51.4231505,تکراری با OSM,0.441,meta;Overture,68b65b23-64d3-4e69-9bbf-afd18d677877
+بازار سرپولک,shopping mall,بازار,35.6736836,51.4287767,نزدیک رکورد OSM، نام متفاوت,0.453,meta;Overture,1c975a8d-1e6a-4a8c-9203-3fd6987bfdd8
+بازار پاچنار,shopping,بازار,35.6750491,51.4174347,نزدیک رکورد OSM، نام متفاوت,0.448,meta;Overture,d24cbf41-6d97-4d8b-98be-4dbe832f83ac
+بانک سامان شعبه مولوی / Saman Bank Molavi Branch,bank or credit union,بازار,35.668404,51.42089,نزدیک رکورد OSM، نام متفاوت,0.42,meta;Overture,89de2b67-613b-4fc3-a354-0a447841c4b7
+تولید و پخش پوشاک جین,clothing store,بازار,35.6732525,51.4201185,نزدیک رکورد OSM، نام متفاوت,0.603,meta;Overture,7042472c-86dd-4ec4-a33b-6e3ccdbb7137
+حمام قبله(حمام خانوم),history museum,بازار,35.674277,51.4344686,نزدیک رکورد OSM، نام متفاوت,0.434,meta;Overture,0280a155-cf2b-4530-8efc-bc0c8c568c49
+حمام چال,astrological advising,بازار,35.673255,51.421555,نزدیک رکورد OSM، نام متفاوت,0.335,meta;Overture,d1560c96-0639-436e-a2e5-d1e4d5ca9b14
+ریحان تکس,textile manufacturer,بازار,35.6738227,51.4223671,نزدیک رکورد OSM، نام متفاوت,0.565,meta;Overture,8f424ca4-98a2-49c7-a727-4ca4f827c53e
+سرای رحیمیه,carpet store,بازار,35.674378,51.419056,نزدیک رکورد OSM، نام متفاوت,0.327,meta;Overture,b3ecf7d0-fb85-4d3a-b7f2-0918f0f5ce3b
+فرش دستباف مجدمی,carpet store,بازار,35.6734348,51.4173359,نزدیک رکورد OSM، نام متفاوت,0.748,meta;Overture,c9246f36-46e4-4db8-b21c-5344f92ecd5d
+فروشگاه اینترنتی هایزون,womens clothing store,بازار,35.6718128,51.4193149,نزدیک رکورد OSM، نام متفاوت,0.281,meta;Overture,b2089d90-1646-4568-8fe0-127153097ce1
+فروشگاه تاروپود,carpet store,بازار,35.6754612,51.4195883,نزدیک رکورد OSM، نام متفاوت,0.548,meta;Overture,3a2459ce-fda8-4b71-b241-70e0e34608ea
+فروشگاه یخچالی,clothing store,بازار,35.6732875,51.42661,نزدیک رکورد OSM، نام متفاوت,0.871,meta;Overture,8f3373ba-0252-4b2d-8f00-84add70d59e7
+قهوه بازار,cafe,بازار,35.674034,51.420654,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,f8cd3e0b-2edc-4442-97c7-256f5ac7e9d0
+مت کالا,warehouse club store,بازار,35.6758251,51.4174989,نزدیک رکورد OSM، نام متفاوت,0.658,meta;Overture,8721ad56-3d4e-447b-9818-5982de752160
+مرکز پشتیبانی انفورماتیک ایران,computer hardware company,بازار,35.6719,51.4244,جدید,0.603,meta;Overture,edad9c52-c010-43b0-848d-01e1c90fc10a
+مسجد شاه,muslim place of worship,بازار,35.6763759,51.4220113,نزدیک رکورد OSM، نام متفاوت,0.831,meta;Overture,d9e8b2cb-4e26-4acc-a1fb-c78824ef984d
+نمايندگي حوله ماندگار سبز,professional service,بازار,35.674385,51.422904,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,a9386457-e940-40ab-963f-9ec899cc61a2
+نورافشانی پیروز,fireworks store,بازار,35.6756856,51.4304942,نزدیک رکورد OSM، نام متفاوت,0.521,meta;Overture,1c7117a2-9245-4db3-a08f-85c70af7b135
+چایخانه حاج علی درویش,tea room,بازار,35.6760729,51.4212754,نزدیک رکورد OSM، نام متفاوت,0.691,meta;Overture,43f2e66e-bc2e-413b-b7cb-5eaa74b6aaa6
+"گالری جواهرات ""محمد جعفر مظفریان"" بازار تهران - شاهرخ مظفریان",jewelry and watches manufacturer,بازار,35.6761584,51.4217019,نزدیک رکورد OSM، نام متفاوت,0.529,meta;Overture,a074e511-c88f-43a3-ae2d-8541d4cdb1cc
+Azar Tahrir Paper and Paperboard Store | فروشگاه کاغذ و مقوا آذر تحریر,arts crafts and hobby store,بهارستان,35.6933507,51.4295263,نزدیک رکورد OSM، نام متفاوت,0.842,meta;Overture,6e30398d-8099-42ca-91d1-d3f056b5bb8c
+Baharestan Metro Station,train station,بهارستان,35.691667,51.432778,نزدیک رکورد OSM، نام متفاوت,0.955,meta;Overture,18deabec-d343-4621-9e01-49f91608cc29
+Baharestan Square,public plaza,بهارستان,35.6906587,51.4314713,نزدیک رکورد OSM، نام متفاوت,0.755,meta;Overture,44557346-fc03-4f75-ad21-cdd69e329029
+Bazar Farsh,furniture store,بهارستان,35.6868468,51.4289408,نزدیک رکورد OSM، نام متفاوت,0.342,meta;Overture,f2a5b87c-aa94-4e01-a90c-c423b46dec5d
+Bhai Ganga Singh Sabha,sikh place of worship,بهارستان,35.6971406,51.4299437,نزدیک رکورد OSM، نام متفاوت,0.42,meta;Overture,eba2e8a6-b286-40de-a5b0-8f015e916882
+Car In Shop,auto parts store,بهارستان,35.6912606,51.4302868,نزدیک رکورد OSM، نام متفاوت,0.551,meta;Overture,cf5bd358-2b1e-4b7c-8307-8e1487eac8a3
+Dafineh Traditional Café | سرای سنتی دفینه,buffet restaurant,بهارستان,35.69912,51.436996,نزدیک رکورد OSM، نام متفاوت,0.472,meta;Overture,70246018-e084-4d37-9f01-8c4759e6e97d
+Darvazeh Shemiran Metro Station,travel and transportation,بهارستان,35.7016667,51.4261111,نزدیک رکورد OSM، نام متفاوت,0.814,meta;Overture,ed4b1378-72ab-4bbe-8d6d-347fc868ffc7
+Delaram Music,music and dvd store,بهارستان,35.6940903,51.4340642,نزدیک رکورد OSM، نام متفاوت,0.322,meta;Overture,2a5d2bd4-b614-4187-93e5-3e731a42ad5a
+Delshad Music Store | موسيقي دلشاد,music and dvd store,بهارستان,35.691019,51.432604,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,55d1074a-6f06-4a5c-87c1-747787223f6b
+Fedra | فدرا,sandwich shop,بهارستان,35.696226,51.4354453,نزدیک رکورد OSM، نام متفاوت,0.451,meta;Overture,defaa882-e552-43df-8bc9-bd154f830d69
+Firouzeh Hotel,hotel,بهارستان,35.6867643,51.4291393,نزدیک رکورد OSM، نام متفاوت,0.485,meta;Overture,f135bc59-a39f-43a6-805d-f6ec12299f82
+Golabdare Park پارک گلابدره,park,بهارستان,35.6895038,51.4325039,نزدیک رکورد OSM، نام متفاوت,0.522,meta;Overture,c1d43e23-0f50-4e34-bfea-f6dd2f89220b
+Hafez Cinema,movie theater,بهارستان,35.6923565,51.4261705,نزدیک رکورد OSM، نام متفاوت,0.558,meta;Overture,22acf144-623d-40f8-9b00-de7e9ab69a2d
+Heritage Hostel,hostel,بهارستان,35.6918371,51.4317237,نزدیک رکورد OSM، نام متفاوت,0.976,meta;Overture,aa5940e9-5b35-4c34-8851-690b730587c2
+Ill Cafe | کافه ایل,cafe,بهارستان,35.699368,51.430474,نزدیک رکورد OSM، نام متفاوت,0.437,meta;Overture,c6ca5b2d-af6b-4d8a-b35c-3be6b6bad068
+Kalaboroodatco,shopping,بهارستان,35.7016352,51.4300798,نزدیک رکورد OSM، نام متفاوت,0.723,meta;Overture,fde9dd1e-7358-4ec3-950f-c74adbedea69
+Kamalolmolk Museum | موزه کمال الملک,art museum,بهارستان,35.6947667,51.4328889,نزدیک رکورد OSM، نام متفاوت,0.643,meta;Overture,225e2b7b-f795-4dd0-b3cd-9d371a36ecb7
+Kendriya Vidyalaya,education,بهارستان,35.6977456,51.4297076,نزدیک رکورد OSM، نام متفاوت,0.453,meta;Overture,3bcf8bd8-571b-41f7-8a25-4d7c320565d7
+Management & Planning Organization of Iran | سازمان مدیریت و برنامه ریزی کشور,government office,بهارستان,35.6931091,51.4328576,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,5960dab7-99f4-4cc4-a079-2c69d10d085f
+Mastan Cafe | مستان کافه,hookah bar,بهارستان,35.691182,51.42991,نزدیک رکورد OSM، نام متفاوت,0.37,meta;Overture,82573e03-99f5-4309-9972-b66630b72f13
+MatinTurk,clothing store,بهارستان,35.6976134,51.4305327,نزدیک رکورد OSM، نام متفاوت,0.535,meta;Overture,5cec5c57-95d1-4501-b5e4-c1b3f4fb0098
+Mehr Hotel,hotel,بهارستان,35.6869164,51.427859,نزدیک رکورد OSM، نام متفاوت,0.677,meta;Overture,4c7dd831-9032-4645-be0f-b7ff11f72347
+Mescafe,coffee shop,بهارستان,35.6913378,51.4296231,نزدیک رکورد OSM، نام متفاوت,0.682,meta;Overture,5dc8e2cb-84cd-4505-8b71-37b5143cd687
+Ministry of Culture & Islamic Guidance | وزارت فرهنگ و ارشاد اسلامی,movie theater,بهارستان,35.6919128,51.4321764,نزدیک رکورد OSM، نام متفاوت,0.894,meta;Overture,eec451e0-7ac9-41b2-9b78-e771e4e6cc66
+Ministry of Finance & Economy | وزارت امور اقتصادی و دارایی,government office,بهارستان,35.6868182,51.4291664,نزدیک رکورد OSM، نام متفاوت,0.403,meta;Overture,25aee1ba-961f-4f5a-b12a-255af2e68a8a
+Monir Museum,art museum,بهارستان,35.694514,51.433264,نزدیک رکورد OSM، نام متفاوت,0.524,meta;Overture,ab9e4d1e-d286-4f1b-b4ef-d7db740f4616
+Motahari University   مدرسه عالي (دانشگاه) مطهري,college university,بهارستان,35.6884478,51.4321227,نزدیک رکورد OSM، نام متفاوت,0.66,meta;Overture,dfade2ba-7b71-43bd-bfd2-98c704f9b362
+Motiee Far Kabab & Halim | کباب خانه و حلیم پزی مطیعی فر,persian restaurant,بهارستان,35.6972869,51.4358774,نزدیک رکورد OSM، نام متفاوت,0.436,meta;Overture,c12e58de-e730-4908-b2da-7e7fbadae579
+Mrm Leather,fashion accessories store,بهارستان,35.693309,51.425804,نزدیک رکورد OSM، نام متفاوت,0.265,meta;Overture,e30534ce-4db0-4063-bf70-13562499a3dd
+Mrshoes company آقای کفش مسترشوز,,بهارستان,35.6957676,51.426804,نزدیک رکورد OSM، نام متفاوت,0.382,meta;Overture,d0a5350a-c309-4bef-a81d-56d3f1dbc812
+Negarestan Garden | باغ نگارستان,arts and entertainment,بهارستان,35.695154,51.4325749,نزدیک رکورد OSM، نام متفاوت,0.62,meta;Overture,981b8666-2e83-4722-aebb-56b89e80fc23
+Nezamiyeh Boutique Hotel,hotel,بهارستان,35.6894515,51.4302953,نزدیک رکورد OSM، نام متفاوت,0.954,meta;Overture,d4c075bf-1fa4-4350-83ae-0a652a0d9484
+Rayka Teb رایکا طب,shoe store,بهارستان,35.694161,51.4248185,نزدیک رکورد OSM، نام متفاوت,0.294,meta;Overture,fe71c596-6b1b-4c0c-a7ea-882efdcf0f78
+RooBeRoo Hostel,hostel,بهارستان,35.6919192,51.4301447,نزدیک رکورد OSM، نام متفاوت,0.948,meta;Overture,6ad794d1-6a16-4e9c-8eab-4e929d427d0b
+Rouhi Cafe,cafe,بهارستان,35.6952976,51.4325297,نزدیک رکورد OSM، نام متفاوت,0.776,meta;Overture,c1496301-e66a-47f9-8115-361269c50972
+Rsoilco,automotive repair,بهارستان,35.6857529,51.4240309,نزدیک رکورد OSM، نام متفاوت,0.743,meta;Overture,53d17522-0d26-44ef-9c48-9e34e1986247
+Saadi Metro Station,train station,بهارستان,35.6928938,51.4247412,نزدیک رکورد OSM، نام متفاوت,0.796,meta;Overture,a4a59570-3179-4747-9219-a10b75c26a62
+Saba Home Museum | خانه موزه ابولحسن صبا,museum,بهارستان,35.694023,51.429703,نزدیک رکورد OSM، نام متفاوت,0.419,meta;Overture,d67e6ae7-80b4-4d47-8970-a4c722d87f31
+Safialishah Khanqah | خانقاه صفی‌علیشاه,religious organization,بهارستان,35.6959399,51.431141,نزدیک رکورد OSM، نام متفاوت,0.691,meta;Overture,cf17b92c-07b4-4a20-aac6-49a4df51a457
+School of Accounting and Economics    دانشکده اقتصاد و حسابداری,college university,بهارستان,35.7016,51.431137,نزدیک رکورد OSM، نام متفاوت,0.465,meta;Overture,68f75e90-f1fa-4e53-908b-5e41ba7e434b
+Sepah Salar Plaza | باغ سپه سالار,public plaza,بهارستان,35.6937624,51.4258752,نزدیک رکورد OSM، نام متفاوت,0.637,meta;Overture,1f402f5a-5f80-4cc5-a151-fede7b808e99
+Seraj-ol-Molk Mosque | مسجد سراج الملک,muslim place of worship,بهارستان,35.686369,51.4273224,نزدیک رکورد OSM، نام متفاوت,0.569,meta;Overture,3514938f-d505-423c-a017-375d874c86db
+Shabadcafe شابادکافه,coffee shop,بهارستان,35.6914357,51.42787,نزدیک رکورد OSM، نام متفاوت,0.695,meta;Overture,be08c417-7d03-4987-8328-efbd9f859239
+Shekari Leather,,بهارستان,35.6933323,51.4265889,نزدیک رکورد OSM، نام متفاوت,0.71,meta;Overture,1b710cc9-07c6-4db6-91f3-fc02b3a84e35
+Shıraz Hotel,hotel,بهارستان,35.6957926,51.4253216,نزدیک رکورد OSM، نام متفاوت,0.527,meta;Overture,b16ea311-7870-4262-b596-bc1792d4fe16
+Somagh Restaurant | رستوران سماق,persian restaurant,بهارستان,35.6974842,51.4256445,نزدیک رکورد OSM، نام متفاوت,0.624,meta;Overture,b2728a29-80b0-4a5d-86fa-68103d5f6b6a
+Tamirat,professional service,بهارستان,35.6878448,51.4308214,نزدیک رکورد OSM، نام متفاوت,0.578,meta;Overture,d489cb6d-4a43-4ce1-b0fc-daf9b2b91f03
+Tanin Print چاپ طنين,printing service,بهارستان,35.6959054,51.4275504,نزدیک رکورد OSM، نام متفاوت,0.72,meta;Overture,37bd7943-0a21-40f3-bc9a-bffef722401d
+Tavankar Company,electronic equipment supplier,بهارستان,35.6955582,51.4251759,نزدیک رکورد OSM، نام متفاوت,0.606,meta;Overture,d6681b40-f130-440c-8eab-2061e6dfcaa1
+Torfeh Hospital | بیمارستان طرفه,hospital,بهارستان,35.6957035,51.434673,نزدیک رکورد OSM، نام متفاوت,0.927,meta;Overture,f998cebe-1639-41c9-837a-19dee3bea767
+Vizland | ویزلند,shoe store,بهارستان,35.6947486,51.4281859,نزدیک رکورد OSM، نام متفاوت,0.539,meta;Overture,3c28f6e4-e846-42aa-98b7-090905e49780
+Zahir-ol-Eslam House | خانه ظهیرالاسلام,historic site,بهارستان,35.6992055,51.4318169,نزدیک رکورد OSM، نام متفاوت,0.409,meta;Overture,23cf3e26-6e3c-4de2-8085-dde1d32bc044
+armin_bethooven,musical instrument store,بهارستان,35.6941521,51.4341057,نزدیک رکورد OSM، نام متفاوت,0.692,meta;Overture,9d44745c-790d-4b77-9bf6-6384a36f61b1
+onchino,cafe,بهارستان,35.6909627,51.4326,نزدیک رکورد OSM، نام متفاوت,0.866,meta;Overture,31aef516-5dca-456d-8c30-26833e6ede65
+انتشارات سحر,bookstore,بهارستان,35.7010657,51.4300841,نزدیک رکورد OSM، نام متفاوت,0.302,meta;Overture,aaf5329e-3b09-4860-8e8b-89b9e4342499
+ایستگاه متروی سعدی,train station,بهارستان,35.6928938,51.4247412,نزدیک رکورد OSM، نام متفاوت,0.607,meta;Overture,b478add5-78ba-42a2-8bcf-c9adba2e7fec
+بانك ملي,bank or credit union,بهارستان,35.694074,51.431187,تکراری با OSM,0.409,meta;Overture,f37f7c0c-91e4-41e2-815d-7f57c35fe4f6
+بانک ملت - شعبه مرکزی,real estate service,بهارستان,35.6991807,51.4324577,نزدیک رکورد OSM، نام متفاوت,0.362,meta;Overture,40224c2b-c498-4ed7-a935-59ec5c0e41c5
+برج بهارستان,printing service,بهارستان,35.6915219,51.4292212,تکراری با OSM,0.701,meta;Overture,2bb35968-a796-48bc-8775-7828b064536e
+تالار اسفرجانی | Asfarjani Hall,art museum,بهارستان,35.695183,51.432648,نزدیک رکورد OSM، نام متفاوت,0.429,meta;Overture,73900306-9834-414c-a84f-fbad8a7913c6
+درخشش الكتريك بين الملل - IDE,corporate or business office,بهارستان,35.698696,51.426219,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,fbfadf28-c2c7-4960-bd89-b5904bb0ec64
+طلافروشی مقصودی,jewelry store,بهارستان,35.6920613,51.4278257,نزدیک رکورد OSM، نام متفاوت,0.35,meta;Overture,d795c883-4f63-428c-a23f-abef3e3415d0
+فلافل سعدى,sandwich shop,بهارستان,35.692646,51.426062,نزدیک رکورد OSM، نام متفاوت,0.344,meta;Overture,f80a4970-9581-4b8f-9dad-423f7897bcb8
+قهوه خانه سنگلج,hookah bar,بهارستان,35.7013969,51.4263496,نزدیک رکورد OSM، نام متفاوت,0.366,meta;Overture,6a5a1eed-9fef-49aa-a1f6-a0d40e5260ed
+كافه كايوت  coyot cafe,cafe,بهارستان,35.7014466,51.4353114,نزدیک رکورد OSM، نام متفاوت,0.722,meta;Overture,a534b266-ebd7-4eaa-a998-42f09fe2bd24
+مجموعه فرهنگی شهدای انقلاب اسلامی (سرچشمه),cultural center,بهارستان,35.6871929,51.4300174,نزدیک رکورد OSM، نام متفاوت,0.851,meta;Overture,c5d1de14-6491-45bf-a4e4-687e3d89bd62
+مدرسه راهنمایی دانش تهران,school,بهارستان,35.6963454,51.4263189,نزدیک رکورد OSM، نام متفاوت,0.595,meta;Overture,81e75393-9cab-4148-ab70-7af3f5906e6f
+میدان بهارستان,bus station,بهارستان,35.6930086,51.4249525,نزدیک رکورد OSM، نام متفاوت,0.445,meta;Overture,739214f4-7e20-43b9-92e9-60d312e1b323
+نقره بابک | Babak Silver Gallery,jewelry store,بهارستان,35.6928582,51.4246371,نزدیک رکورد OSM، نام متفاوت,0.594,meta;Overture,18b2347a-446f-4e56-b504-e1c7bef55134
+هتل شیراز,real estate service,بهارستان,35.6956046,51.4253626,تکراری با OSM,0.38,meta;Overture,0afa1d9a-2ef3-43e9-8019-ffb0f0407ead
+هنرستان هنرهاى تجسمى | Fine Arts artschool,campus building,بهارستان,35.7011924,51.4307351,نزدیک رکورد OSM، نام متفاوت,0.404,meta;Overture,cd18d562-a9bc-4833-b9de-e7645bf52830
+پارك بهارستان,park,بهارستان,35.693241,51.433198,نزدیک رکورد OSM، نام متفاوت,0.441,meta;Overture,a00b3079-0280-4cf1-bb23-5fb16e9545b3
+پاساژ شقايق,printing service,بهارستان,35.6918092,51.4291613,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,a1aef943-77ed-42f1-8b58-a013053be023
+چاپ تخت جمشید,b2b advertising and marketing service,بهارستان,35.6962596,51.4311388,نزدیک رکورد OSM، نام متفاوت,0.755,meta;Overture,1b5bdc07-f63e-473a-9d31-e6e201c10c3c
+چرم نیکلاس,shoe store,بهارستان,35.6943916,51.4286569,نزدیک رکورد OSM، نام متفاوت,0.539,meta;Overture,ae87fae1-f1bd-4918-a6a4-d4994865657c
+چوب فروشی حاج جعفر مسجدی,grocery store,بهارستان,35.700374,51.437791,نزدیک رکورد OSM، نام متفاوت,0.457,meta;Overture,233c8a56-34a5-4c51-84f8-b6226a2a21ee
+کاغذ محسن,manufacturer,بهارستان,35.6938269,51.4299247,نزدیک رکورد OSM، نام متفاوت,0.284,meta;Overture,ba9d7632-8ded-4e2e-9e20-a07171e001e5
+کافه رستوران ایل بختیاری,persian restaurant,بهارستان,35.698925,51.43034,نزدیک رکورد OSM، نام متفاوت,0.436,meta;Overture,e8eed202-fe0e-4eb2-93c7-c9c4d07d576b
+کتابخانه سازمان برنامه و بودجه,library,بهارستان,35.693626,51.432785,نزدیک رکورد OSM، نام متفاوت,0.429,meta;Overture,984fee73-9bb7-4e97-871f-2e493acd1ba6
+کفش سایز بزرگ زنانه ونوس,shopping,بهارستان,35.6934756,51.425903,تکراری با OSM,0.799,meta;Overture,15b4cd05-aa16-42a3-adbb-507ea8e2ff98
+کلانتری ۱۰۹ بهارستان,police station,بهارستان,35.690905,51.43156,تکراری با OSM,0.366,meta;Overture,1d75979e-03e6-44a4-adb2-c08c8e98ad6c
+کوچه ذغالی‌ها - بورس لاستیک خودرو,auto dealer,بهارستان,35.6864716,51.4317448,نزدیک رکورد OSM، نام متفاوت,0.371,meta;Overture,ec3d4c1e-59fd-4ad2-8c4c-d323f893a735
+یازده قدیم (۱۱قدیم),persian restaurant,بهارستان,35.697247,51.426086,نزدیک رکورد OSM، نام متفاوت,0.372,meta;Overture,dc58e48d-371a-465d-82e5-bdae83b2f88b
+یدک شاپ,auto parts store,بهارستان,35.6884604,51.4300778,نزدیک رکورد OSM، نام متفاوت,0.606,meta;Overture,b82ddf31-17d3-4767-a2e1-fd230c6c2ba8
+Orchin decor,fashion and apparel store,تختی,35.6612755,51.414246,نزدیک رکورد OSM، نام متفاوت,0.598,meta;Overture,7e5afafb-500e-41f8-93f1-a9f44a6ebb0d
+بازرگانی سالار معرفتی | بورس مواد غذایی خارجی,chocolatier,تختی,35.6638356,51.4146614,نزدیک رکورد OSM، نام متفاوت,0.463,meta;Overture,b045747c-9e26-450f-9b38-0c6aaf6b21ad
+مجموعه كارخانجات راه آهن جمهوري اسلامي ايران,manufacturer,تختی,35.6620457,51.4086992,جدید,0.308,meta;Overture,c3a1ec90-b0fe-41f2-aebf-fd8952d98535
+Ambasada României în Republica Islamică Iran,embassy,دروازه شمیران,35.6977578,51.4373365,نزدیک رکورد OSM، نام متفاوت,0.592,meta;Overture,91c7ec97-ae56-46d2-9587-0e40afabd21e
+Darvazeh Dowlat Metro Station,train station,دروازه شمیران,35.698889,51.437222,نزدیک رکورد OSM، نام متفاوت,0.701,meta;Overture,6ea03458-1d94-4d83-b1a8-59c0f7b59d0e
+Faculty of Industrial Engineering | دانشکده مهندسی صنایع,campus building,دروازه شمیران,35.6975203,51.4437918,نزدیک رکورد OSM، نام متفاوت,0.456,meta;Overture,08e8f5d8-9f1f-4de6-8018-228f805937a2
+Ghaem Shopping Center | پاساژ قائم,shopping mall,دروازه شمیران,35.70019,51.438656,نزدیک رکورد OSM، نام متفاوت,0.552,meta;Overture,264f7cf3-371f-44e0-bd17-f3a2083119d7
+Khorshid Supermarket,grocery store,دروازه شمیران,35.6982016,51.4382843,نزدیک رکورد OSM، نام متفاوت,0.352,meta;Overture,609c87a8-4e46-4aa6-8189-4d54d47be639
+Pol-e Choobi | پل چوبی,bridge,دروازه شمیران,35.7017047,51.4386342,نزدیک رکورد OSM، نام متفاوت,0.821,meta;Overture,f1a34930-e50d-4580-859d-86b44912d6c9
+elistafood,fast food restaurant,دروازه شمیران,35.6979951,51.4403801,جدید,0.859,meta;Overture,ea5ee2df-0fba-4fe2-ae78-dafca2afc5f0
+بازار ابن سینا,carpet store,دروازه شمیران,35.699326,51.43757,نزدیک رکورد OSM، نام متفاوت,0.329,meta;Overture,d7ede4b6-3d07-426c-9076-b5ad7dc76b7d
+دروازه شمیران,travel and transportation,دروازه شمیران,35.699113,51.437546,تکراری با OSM,0.507,meta;Overture,d267d75d-4d52-4fe7-b996-d9a03c3c522d
+سفارت کشور تایلند,embassy,دروازه شمیران,35.6959976,51.4360024,نزدیک رکورد OSM، نام متفاوت,0.943,meta;Overture,e0877a9e-838c-45ca-90f8-411ad04582d2
+شرکت تکوین الکترونیک | Techwin Electronics Company,party and event planning,دروازه شمیران,35.6923034,51.4393844,نزدیک رکورد OSM، نام متفاوت,0.367,meta;Overture,d40e7c40-652b-4596-8cc5-f5bc701bf757
+هنرستان تکنیکوم نفيسى,school,دروازه شمیران,35.6959076,51.4365441,نزدیک رکورد OSM، نام متفاوت,0.826,meta;Overture,e6bad0c5-7501-4144-a8d2-5517cd94f67d
+ActiveAlarm,professional service,سعدی,35.6869069,51.4274154,نزدیک رکورد OSM، نام متفاوت,0.531,meta;Overture,ab2b8b83-a7dc-461b-b544-ebb56aad76fa
+Alamut Kalesi,castle,سعدی,35.6858931,51.4249115,نزدیک رکورد OSM، نام متفاوت,0.515,meta;Overture,6cb17708-80c0-4fe4-a5a3-9129b43fb3d6
+Atlasstore,electric utility provider,سعدی,35.6881786,51.4235239,نزدیک رکورد OSM، نام متفاوت,0.76,meta;Overture,0bf12e94-d1ee-4afa-9eab-8d12f97284d4
+Bartar Barber,beauty salon,سعدی,35.689408,51.4268766,نزدیک رکورد OSM، نام متفاوت,0.85,meta;Overture,97b74630-c598-4a5e-98c2-4f008e2d2d6e
+Deep Sea Electronics Plc,,سعدی,35.6885776,51.423492,نزدیک رکورد OSM، نام متفاوت,0.521,meta;Overture,b697cbba-23bf-4d68-b75d-adf77fa4e0d4
+Fahim Store,auto parts store,سعدی,35.6888955,51.4266007,نزدیک رکورد OSM، نام متفاوت,0.813,meta;Overture,c3175a23-fdb8-4ffc-9df7-da8a95829a81
+Fazeli Yadak - لوازم یدکی فاضلی,auto parts store,سعدی,35.6880634,51.4266723,نزدیک رکورد OSM، نام متفاوت,0.72,meta;Overture,88bb8c8c-823a-4100-97ac-2700031c3680
+Jahanxantia,car stereo store,سعدی,35.6922627,51.4240569,نزدیک رکورد OSM، نام متفاوت,0.591,meta;Overture,751b1af6-f747-406d-8023-db07cf3bff62
+Javaheri Passage,shopping mall,سعدی,35.692213,51.422876,نزدیک رکورد OSM، نام متفاوت,0.329,meta;Overture,bc7d6ec6-80ff-4831-9cd8-1906ecc0262b
+KHODROiD.com,auto company,سعدی,35.6868305,51.4275231,نزدیک رکورد OSM، نام متفاوت,0.67,meta;Overture,da6ae91f-2f04-4e32-acf9-35a9bd21b9ab
+Kamkar Machine Asia Co. | شركت كامكار ماشين آسيا,commercial industrial,سعدی,35.68827,51.423764,نزدیک رکورد OSM، نام متفاوت,0.843,meta;Overture,793431a1-f8ec-4e9f-abd1-02a6dda5dd65
+Kashani Auto Shop | پاساژ بزرگ کاشانی,auto dealer,سعدی,35.6862712,51.4253065,نزدیک رکورد OSM، نام متفاوت,0.905,meta;Overture,2abbcb4c-d6e5-4a09-99b8-95e601389912
+Maleki Automotive Shop | پاساژ لوازم اتومبیل مالکی,auto dealer,سعدی,35.6886252,51.4264186,نزدیک رکورد OSM، نام متفاوت,0.546,meta;Overture,f899ab7a-1600-4968-8d19-c21193ffa654
+Masoudieh Palace,history museum,سعدی,35.6894635,51.4279391,نزدیک رکورد OSM، نام متفاوت,0.843,meta;Overture,589ac750-bc41-4da0-a34f-f79c9464e461
+Mellat Metro Station,train station,سعدی,35.688889,51.426944,نزدیک رکورد OSM، نام متفاوت,0.812,meta;Overture,a58e3b51-2362-4351-92a1-788322df97da
+"Nikafil Trading Ltd.,",auto parts store,سعدی,35.6873818,51.4279883,نزدیک رکورد OSM، نام متفاوت,0.961,meta;Overture,57f6dcd9-9763-42c1-9fc1-06cc71998eba
+PHSP Automotive Spare Parts,industrial company,سعدی,35.6878371,51.4266022,نزدیک رکورد OSM، نام متفاوت,0.77,meta;Overture,c31b800e-51a8-4a10-8e54-8d94e0313fff
+Shater Abbas Restaurant | رستوران شاطر عباس,persian restaurant,سعدی,35.6883778,51.4237835,نزدیک رکورد OSM، نام متفاوت,0.571,meta;Overture,763eb93b-3cc6-4d21-afb1-6bc2852c33bb
+Tarighat Restaurant,persian restaurant,سعدی,35.6860803,51.4250048,نزدیک رکورد OSM، نام متفاوت,0.444,meta;Overture,c63c350a-233d-4ee5-870b-080cc8e6cbef
+Yadakz auto part,auto parts store,سعدی,35.6889434,51.4266442,نزدیک رکورد OSM، نام متفاوت,0.422,meta;Overture,cedda058-0d30-485e-9fa9-71e955aeb03f
+Zerobam Auto,automotive service,سعدی,35.6869477,51.4275164,نزدیک رکورد OSM، نام متفاوت,0.691,meta;Overture,e161ab09-0fed-4d8f-a883-49a320ac6a50
+ansco.automotive,auto parts store,سعدی,35.6870205,51.4273288,نزدیک رکورد OSM، نام متفاوت,0.657,meta;Overture,e27c526f-1b81-4276-8084-f08b1e7aa27a
+ansco.automotive,auto parts store,سعدی,35.6873979,51.4269727,نزدیک رکورد OSM، نام متفاوت,0.669,meta;Overture,2f5d83b1-34e4-4f9c-a2fe-4f940787c1ca
+بازرگانی الکترواتّکال,,سعدی,35.6896224,51.424588,نزدیک رکورد OSM، نام متفاوت,0.62,meta;Overture,d171e186-aff6-44ab-bf12-2da37e370df6
+خیابان ملت,auto parts store,سعدی,35.6875026,51.4255612,نزدیک رکورد OSM، نام متفاوت,0.454,meta;Overture,34c17c48-448a-420a-9dc3-c5c4e8217789
+رنو استور,,سعدی,35.6881084,51.42618,نزدیک رکورد OSM، نام متفاوت,0.656,meta;Overture,1865d1b5-2aa5-423f-8e5a-c940d1b590b6
+سازمان تامين اجتماعى شعبه ٨ تهران,government office,سعدی,35.691998,51.425149,نزدیک رکورد OSM، نام متفاوت,0.391,meta;Overture,2a924858-7312-4ab8-9d90-0c4f5a1c0336
+طراحی سایت جانلی,web designer,سعدی,35.6896786,51.4260718,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,32f6e87c-3b27-4b18-bbf8-69fc5df8895c
+عكاسخانه مسعوديه,history museum,سعدی,35.6893316,51.4280716,نزدیک رکورد OSM، نام متفاوت,0.754,meta;Overture,97a1757a-a89a-46a3-868c-4db977049a9d
+فروشگاه لوازم یدکی برلیانس آقازاده,auto parts store,سعدی,35.6888123,51.4262881,نزدیک رکورد OSM، نام متفاوت,0.963,meta;Overture,55f56e6c-c742-443e-be03-719d0e543d87
+فروشگاه لوازم یدکی مزدا (تاپ مزدا),auto parts store,سعدی,35.6862261,51.424993,نزدیک رکورد OSM، نام متفاوت,0.38,meta;Overture,ea36dfdd-dba6-4d67-bd16-b5a89952bfc0
+فروشگاه موسیقی عارف | Aref Music Store,music and dvd store,سعدی,35.6913551,51.4260034,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,57de2bee-6304-4f08-a39e-ed0f0b41e48d
+قفل وی ام ان,auto parts store,سعدی,35.6867576,51.42735,نزدیک رکورد OSM، نام متفاوت,0.534,meta;Overture,574a09ea-a420-43da-9700-452478b9e44b
+لوازم یدکی پیروز,shopping,سعدی,35.687204,51.4261523,نزدیک رکورد OSM، نام متفاوت,0.361,meta;Overture,2689f830-a45d-4714-902c-5a6f00e2be13
+پارکینگ مخوف,parking,سعدی,35.6923312,51.4228713,نزدیک رکورد OSM، نام متفاوت,0.321,meta;Overture,5b63bdc0-bdb1-4c3c-85c3-4c5d509b4e16
+پاساژ آهنين | Ahanin Trade centre,auto dealer,سعدی,35.688919,51.426576,نزدیک رکورد OSM، نام متفاوت,0.666,meta;Overture,d96d7708-76b1-4598-a4bb-dc25ce696313
+پاساژ رسالت,shopping mall,سعدی,35.6868774,51.4245711,تکراری با OSM,0.288,meta;Overture,a4510638-b3f2-4d07-b502-e812f77a4e61
+پاساژ ملت,auto parts store,سعدی,35.6872322,51.4256959,نزدیک رکورد OSM، نام متفاوت,0.296,meta;Overture,9d5bd544-3795-4f32-878e-6014e2ee5efc
+Abzar Tejarat | ابزار تجارت,hardware store,سنگلج,35.6857272,51.4132692,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,fcfbf61a-5b95-49d5-9f93-33cde8dd3b08
+Abzar_Noandishan,hardware store,سنگلج,35.6856992,51.4130189,نزدیک رکورد OSM، نام متفاوت,0.568,meta;Overture,54fe5e05-d98e-41e5-984d-11286682890f
+Arya Plast Machine Group,industrial company,سنگلج,35.6855037,51.4176126,نزدیک رکورد OSM، نام متفاوت,0.857,meta;Overture,a98bc792-4cd4-41e3-ae03-d45ed7e52881
+Bazaretraffici,professional service,سنگلج,35.6851292,51.411366,نزدیک رکورد OSM، نام متفاوت,0.522,meta;Overture,744f57bd-788e-4186-adcb-1050e78640ad
+City Council of Tehran | شورای اسلامی شهر تهران,town hall,سنگلج,35.681272,51.4140388,نزدیک رکورد OSM، نام متفاوت,0.936,meta;Overture,d9d688ec-68ec-4d8e-b338-823cfa416ec6
+Dr. Hesabi Park | بوستان دکتر حسابی,park,سنگلج,35.6733411,51.4121747,نزدیک رکورد OSM، نام متفاوت,0.544,meta;Overture,b9ec2cf1-aef5-4466-824e-267bc1d5da85
+H&M negar tower,womens clothing store,سنگلج,35.67939,51.4096627,نزدیک رکورد OSM، نام متفاوت,0.368,meta;Overture,7bd20e49-a421-456f-811a-4b5c8edf1742
+Iran Intellectual Property Office | مركز مالكيت معنوی,government office,سنگلج,35.683469,51.417448,نزدیک رکورد OSM، نام متفاوت,0.587,meta;Overture,37419c84-6fa4-4afd-a146-ec126e7782a3
+Khayam Metro Station,train station,سنگلج,35.6731583,51.4164639,نزدیک رکورد OSM، نام متفاوت,0.833,meta;Overture,5e3eb951-e0bc-44b2-9c61-1a2929287983
+Majd Telephone Store / دکان تلفن فروشی مجد,antique store,سنگلج,35.679321,51.411307,نزدیک رکورد OSM، نام متفاوت,0.619,meta;Overture,fed6c92c-3006-44e5-bbbf-3e980a4f8a35
+Meydan-e Mohammadiyeh Metro Station,historic site,سنگلج,35.6683194,51.4155944,نزدیک رکورد OSM، نام متفاوت,0.802,meta;Overture,c62851a7-0c79-41e3-964f-df40eff9f8fa
+Mostofi-ol-Mamalek House | خانه مستوفی الممالک,historic site,سنگلج,35.6765643,51.4146659,نزدیک رکورد OSM، نام متفاوت,0.505,meta;Overture,3d180d79-af8b-4d1b-bc7e-2c2a44faa74b
+NovaFab - Emzy,jewelry store,سنگلج,35.67749,51.413454,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,029819d0-f459-4428-ba7e-423fce316c89
+Park e Shahr,park,سنگلج,35.6829744,51.414036,نزدیک رکورد OSM، نام متفاوت,0.822,meta;Overture,4e7e936e-5c71-45a8-879c-1559e6e6680c
+Peace Museum | موزه صلح,history museum,سنگلج,35.684295,51.4143625,نزدیک رکورد OSM، نام متفاوت,0.65,meta;Overture,b8eda34c-a94f-49c3-bd04-9df332b63ae8
+Razi Hospital | بیمارستان رازی,hospital,سنگلج,35.6712324,51.4092422,نزدیک رکورد OSM، نام متفاوت,0.694,meta;Overture,b73606f3-ee4e-4be3-9094-9d8de4294b6a
+Sangelaj Theater   تماشاخانه سنگلج,theatre venue,سنگلج,35.6816787,51.4101069,نزدیک رکورد OSM، نام متفاوت,0.766,meta;Overture,31f43c74-43f5-4858-bf59-c7dd7d25eac1
+Shohadaye 7th Tir Stadium,stadium arena,سنگلج,35.6847857,51.4161214,نزدیک رکورد OSM، نام متفاوت,0.663,meta;Overture,3d3914e8-bdc9-441c-a50d-39a8fd8157b4
+St. George Church,christian place of worship,سنگلج,35.6737715,51.4120766,نزدیک رکورد OSM، نام متفاوت,0.744,meta;Overture,d6562130-0703-47a7-b9d3-6711908307f8
+Tehran Municipality,government office,سنگلج,35.6807703,51.4140691,نزدیک رکورد OSM، نام متفاوت,0.965,meta;Overture,5cc3e1b1-1fbc-4cf1-961f-7bf78dc4aa5f
+Tehran Peace Museum,museum,سنگلج,35.68435,51.414611,نزدیک رکورد OSM، نام متفاوت,0.803,meta;Overture,c5ba46f3-ea0b-4d14-9cb8-ab33ed4ae0a2
+Vakil-ol-Tojjar Restaurant | رستوران وکیل التجار,persian restaurant,سنگلج,35.6680921,51.4152476,نزدیک رکورد OSM، نام متفاوت,0.954,meta;Overture,e3d27bbd-97ed-44fc-97f1-42ee116257e7
+ابزار رضوان شاهپوری,grocery store,سنگلج,35.6857835,51.4104898,نزدیک رکورد OSM، نام متفاوت,0.327,meta;Overture,41c88efc-11da-4c6e-8114-31040c10c1e7
+ارایشی عمده ارزان اجیگل,cosmetics and fragrance store,سنگلج,35.6716773,51.4148836,جدید,0.77,Foursquare;Overture,815493ad-53b7-4d82-bc15-c0841bd6bf22
+ایستگاه متروی مولوی,train station,سنگلج,35.668319,51.415594,نزدیک رکورد OSM، نام متفاوت,0.711,meta;Overture,6bbbee59-a320-4523-9498-829a9b6b9efb
+بازار بزرگ دلگشا | Delgosha Grand Bazar,shopping mall,سنگلج,35.676923,51.41576,نزدیک رکورد OSM، نام متفاوت,0.348,meta;Overture,1830b86d-4fe4-4412-8812-f726ebe3a5cc
+بازار پانزده خرداد,furniture store,سنگلج,35.679508,51.410502,نزدیک رکورد OSM، نام متفاوت,0.364,meta;Overture,ed3f65dd-f2b7-43c2-80ee-51ec97f98e17
+بازارچه شاپور,grocery store,سنگلج,35.6727929,51.4083283,نزدیک رکورد OSM، نام متفاوت,0.416,meta;Overture,1820d6cf-54e8-4607-9fa4-c8ccb20f178e
+بانك ملى - شعبه خىابان سرهنگ سخايي Melli Bank Sarhang Sakhaye Street,bank or credit union,سنگلج,35.6807678,51.4091246,نزدیک رکورد OSM، نام متفاوت,0.356,meta;Overture,9fdffe72-cc00-40d2-bad8-e5421b7266da
+تكيه درخونگاه,palace,سنگلج,35.677936,51.412962,نزدیک رکورد OSM، نام متفاوت,0.518,meta;Overture,f220172d-61c3-43ba-a53d-d77f7ee168c6
+دادسرای عمومی و انقلاب ناحیه 12 امام خمینی,courthouse,سنگلج,35.6845541,51.415444,نزدیک رکورد OSM، نام متفاوت,0.462,meta;Overture,57e8b513-7167-46bb-83ef-9efd0e453ece
+دریل مگنت,hardware store,سنگلج,35.685761,51.411297,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,80c065a6-32d2-4934-9209-5d6c398d417e
+رستوران خوان باشی | Khan Bashi Resturant,restaurant,سنگلج,35.675358,51.4168,نزدیک رکورد OSM، نام متفاوت,0.532,meta;Overture,51f464ac-4813-486f-92af-ee2026d53fa2
+سازمان بهزیستی کل کشور,government office,سنگلج,35.6856387,51.4121843,نزدیک رکورد OSM، نام متفاوت,0.427,meta;Overture,c1557846-2bfa-410b-8ea7-554550b94bd7
+ساندويچ خاندايى,sandwich shop,سنگلج,35.685569,51.410108,نزدیک رکورد OSM، نام متفاوت,0.373,meta;Overture,346f2369-be22-4dd2-8b0a-be3e49c977c0
+لوستر تندیس,shopping,سنگلج,35.6796488,51.4100781,نزدیک رکورد OSM، نام متفاوت,0.572,meta;Overture,b19b9f04-ce93-4963-b8e6-d8b284984f41
+لوستر مهر و ماه,lighting store,سنگلج,35.6791968,51.4108821,نزدیک رکورد OSM، نام متفاوت,0.252,meta;Overture,4fef1a20-8c60-4bcf-8c73-31fb18cf02c5
+میانبر بهشت,party and event planning,سنگلج,35.6802406,51.4151115,نزدیک رکورد OSM، نام متفاوت,0.484,meta;Overture,a1040dd4-a834-41cd-a213-f2afeb686f8c
+پارك شهر|سفره خانه سنتي سنگلج,persian restaurant,سنگلج,35.6826808,51.4152441,نزدیک رکورد OSM، نام متفاوت,0.387,meta;Overture,e8942ef3-8228-4ae5-88b2-6bc11c5468c5
+پاساژ علائدّين,mobile phone store,سنگلج,35.6858424,51.410329,نزدیک رکورد OSM، نام متفاوت,0.486,meta;Overture,758087c7-b0f4-4f33-aee7-bb6226cab2af
+کلبه دوستان (R.f.a),hookah bar,سنگلج,35.676434,51.415363,جدید,0.335,meta;Overture,ed4368a7-0fca-4a1d-a2c7-2fb8af4f6261
+Baazaar farsh iranian (بازار فرش ايرانيان),carpet store,عودلاجان,35.6753762,51.4298408,نزدیک رکورد OSM، نام متفاوت,0.485,meta;Overture,39c07978-9f8d-46f9-9117-f959c57b4c92
+Dizi Timche Akbarian   ديزي تيمچه اكبريان,musical instrument store,عودلاجان,35.6781565,51.4277821,نزدیک رکورد OSM، نام متفاوت,0.544,meta;Overture,56ddd262-7502-4b5a-8e35-e3a9c2af0b4e
+Ezra Yaghoub Synagogue,jewish place of worship,عودلاجان,35.6776965,51.4291382,نزدیک رکورد OSM، نام متفاوت,0.562,meta;Overture,e4cdb18f-c95d-47c8-9af7-45cdd1e0f730
+Garekani Steel Trading Co.,party and event planning,عودلاجان,35.6797762,51.4260695,نزدیک رکورد OSM، نام متفاوت,0.42,meta;Overture,cd1a386f-3d9f-46fd-b318-a55d782cf142
+Hadash Synagogue,jewish place of worship,عودلاجان,35.6794371,51.4286299,نزدیک رکورد OSM، نام متفاوت,0.569,meta;Overture,71ae2eeb-6371-45a3-808f-114938736988
+Oodlajan Bazaar | بازارچه عودلاجان,grocery store,عودلاجان,35.6774966,51.4272316,نزدیک رکورد OSM، نام متفاوت,0.722,meta;Overture,e4f1408f-f83d-4be1-bd46-2bf8f8c5071e
+Selena-co,industrial company,عودلاجان,35.6760194,51.4285845,نزدیک رکورد OSM، نام متفاوت,0.53,meta;Overture,71070f7c-f94c-4c73-b450-1cd77d140c68
+Shahid Chamran House Museum | خانه موزه شهید چمران,museum,عودلاجان,35.6746057,51.4286127,نزدیک رکورد OSM، نام متفاوت,0.498,meta;Overture,227b83b6-6bd2-4aa4-be6f-c79f32593834
+بازار کیف - bazarkif,,عودلاجان,35.6781516,51.4299293,نزدیک رکورد OSM، نام متفاوت,0.628,meta;Overture,265e09d3-e52f-49e2-b3e5-6c39a389b754
+کافه گالری صراحی | Sorahi Cafe Galley,cafe,عودلاجان,35.676996,51.42737,نزدیک رکورد OSM، نام متفاوت,0.527,meta;Overture,2cdf0a33-a639-452e-a98e-f59231038a9d
+"""Goldiran ""Nofel Loshato"" Office""",party and event planning,فردوسی,35.697334,51.413082,نزدیک رکورد OSM، نام متفاوت,0.401,meta;Overture,0c751eab-0cf0-4e80-8d8c-31866e7e4f56
+123kif,luggage store,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.703,meta;Overture,dd44c949-2d0b-430e-bfd1-cb82e5231c72
+305eservice,professional service,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.692,meta;Overture,5f36ddde-fff1-4cef-a8db-c81ed5c08026
+5dari_restaurant,restaurant,فردوسی,35.6963231,51.4218092,نزدیک رکورد OSM، نام متفاوت,0.533,meta;Overture,88474d81-90f9-4865-a384-4876a01c9422
+60's Art House,cultural center,فردوسی,35.700434,51.414214,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,dc00cf93-dd80-4f8a-9bd9-8b709f100d1f
+AHK Iran,social or community service,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.601,meta;Overture,ed0071c4-6dbd-40fc-8bdd-49bd69a6fce3
+AMBA France Téhéran Culture | بخش فرهنگی سفارت فرانسه,cultural center,فردوسی,35.7004818,51.4145576,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,1d3842f0-3e44-468e-a566-f2c53e3bbe1e
+AREND Lighting,electronic equipment supplier,فردوسی,35.7012594,51.424154,نزدیک رکورد OSM، نام متفاوت,0.528,meta;Overture,400b2dd2-f0d3-464f-9cf7-10da7ac6292b
+ATRY,industrial company,فردوسی,35.6975638,51.4207826,نزدیک رکورد OSM، نام متفاوت,0.564,meta;Overture,347898fc-0ee6-4b4f-a5d8-3e598b4bf475
+Ab-o-Atash Flower Shop | بازار گل پارک آب و آتش,flowers and gifts store,فردوسی,35.7013898,51.4173456,نزدیک رکورد OSM، نام متفاوت,0.423,meta;Overture,a5a59993-88bf-4af8-8714-efbf86450dad
+AbanMart,shopping,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.531,meta;Overture,905f38c5-0ff9-4c29-9a67-000e78d1a34f
+Abgineh Museum of Tehran,museum,فردوسی,35.693395,51.414305,نزدیک رکورد OSM، نام متفاوت,0.795,meta;Overture,2b287307-b12b-4fdd-ace6-352c4f1511df
+Abhar Cable,commercial industrial,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.692,meta;Overture,fab8fb08-8485-4d5a-b840-1252606d61a5
+Abin.ir,b2b water treatment service,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.537,meta;Overture,f38a3b1c-6722-449a-b914-ebb5d85e8814
+Abtin Group,engineering service,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.567,meta;Overture,e3736b54-92fb-4576-9030-1842e227be42
+Abzarmarket | ابزار مارکت,hardware store,فردوسی,35.687077,51.411568,نزدیک رکورد OSM، نام متفاوت,0.393,meta;Overture,2eb6fae5-6ec0-4af3-b72f-aae30d4a429e
+Afshar europen store,shopping,فردوسی,35.6946283,51.4196384,نزدیک رکورد OSM، نام متفاوت,0.69,meta;Overture,494d2f76-a124-4552-9c7c-43f77525c40b
+Agor Café,cafe,فردوسی,35.7012709,51.4168831,نزدیک رکورد OSM، نام متفاوت,0.837,meta;Overture,5cda7881-58f4-46a4-a155-061983059e95
+Albasco | البسکو,clothing store,فردوسی,35.6993402,51.4230917,نزدیک رکورد OSM، نام متفاوت,0.405,meta;Overture,d65adea2-ca96-451b-b934-fdfaae66da3d
+Ali Akbar Sanati Museum,museum,فردوسی,35.6862178,51.4203145,نزدیک رکورد OSM، نام متفاوت,0.578,meta;Overture,fc96c921-5ea0-4888-a19b-fe68d296b1fa
+Alive cafe,cafe,فردوسی,35.6984327,51.4198351,نزدیک رکورد OSM، نام متفاوت,0.926,meta;Overture,854c7b83-2b26-43d3-98f9-0f2846c20889
+Alive cafe,cafe,فردوسی,35.700661,51.415966,نزدیک رکورد OSM، نام متفاوت,0.906,meta;Overture,5c87ea77-c049-421f-afe9-057d57f70f81
+Amin IB,financial service,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.854,meta;Overture,b411638d-3a50-4e63-b921-30d29d91f361
+Amir A'lam Hospital | بیمارستان امیر اعلم,hospital,فردوسی,35.6997672,51.4252834,نزدیک رکورد OSM، نام متفاوت,0.617,meta;Overture,9d2a1348-f3b8-43b4-a14a-38c1ccc3c04b
+Amir TECH Computer Store,computer store,فردوسی,35.6947244,51.4121584,نزدیک رکورد OSM، نام متفاوت,0.638,meta;Overture,6eeec78b-868d-4c5b-988b-d6fa90b967a0
+Amir TECH Computer Store,computer store,فردوسی,35.6927541,51.4135728,نزدیک رکورد OSM، نام متفاوت,0.644,meta;Overture,aa0cb693-6fea-4953-a043-07eabeded401
+Amjad Shopping Center | پاساژ امجد,shopping mall,فردوسی,35.6947954,51.4129272,نزدیک رکورد OSM، نام متفاوت,0.609,meta;Overture,a66f0674-22c7-4bd2-93f2-ae08fefb1ed8
+Amore Café,cafe,فردوسی,35.700514,51.418795,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,301c55f2-3312-4bcc-ae45-d3d5a9ea1574
+Apadana Plastic,plastic manufacturer,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.625,meta;Overture,90d1afde-c3d0-42ef-b70a-74d84d8922d8
+Apam Decor,art gallery,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.57,meta;Overture,32aab53f-da52-4574-9c70-e148c06f541e
+Arayeshi  آرایشی,beauty supply store,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.611,meta;Overture,2ae4e868-fa79-4501-b22a-2f30b94df4b9
+Aref Chemical Industrial Co.,chemical plant,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.757,meta;Overture,aaa8d24a-a991-4b89-bfdc-c7487611c0ed
+Argo Factory,art museum,فردوسی,35.6992701,51.4215555,نزدیک رکورد OSM، نام متفاوت,0.984,meta;Overture,49c07b3b-cd8c-431b-896d-6efac08b695b
+Aria dentists,dental clinic,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.545,meta;Overture,dccfedb7-403c-4a27-b492-dcebf125230c
+Ariam Antique Gallery,antique store,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.871,meta;Overture,c8ade3fa-ceff-43e9-999a-cae78c1bc511
+Arian Asansor Co.,elevator service,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.822,meta;Overture,78e57c95-b61e-427d-9b7d-b98fff286382
+Armani Exchange,clothing store,فردوسی,35.6945525,51.4199206,نزدیک رکورد OSM، نام متفاوت,0.525,meta;Overture,a29f3b34-704e-43e3-98fa-cc4fb570c817
+Armin Pathobiology Laboratory,hospital,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.774,meta;Overture,47c69fbf-5e83-47a6-8dd0-233743ed9284
+Aroosha Lustre,lighting store,فردوسی,35.6941452,51.4234296,نزدیک رکورد OSM، نام متفاوت,0.703,meta;Overture,34cbffa8-a1da-4b48-b39e-4e9421eb4757
+Art University of Tehran   دانشگاه هنر تهران,college university,فردوسی,35.6898204,51.4164794,نزدیک رکورد OSM، نام متفاوت,0.91,meta;Overture,1d0c443c-22fc-4b8f-a293-2ce5bab8e25b
+Asre Ertebat Internet Cafe,internet cafe,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.573,meta;Overture,07212631-6aac-4baf-8d09-9df4710a4d05
+Atlas Mall,shopping,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.701,meta;Overture,b3b2df2a-8593-44be-b833-5fcddc3d1471
+Auto360,automotive service,فردوسی,35.68878,51.41503,نزدیک رکورد OSM، نام متفاوت,0.302,meta;Overture,1c1772b7-55f1-45f9-bdb9-6030427ad0f7
+Azadi Grand Hotel,hotel,فردوسی,35.68878,51.41503,نزدیک رکورد OSM، نام متفاوت,0.555,meta;Overture,1b064f18-1ce6-41ff-b093-68da59da319d
+BMI Hospital | بیمارستان بانک ملی,hospital,فردوسی,35.6929703,51.4204774,نزدیک رکورد OSM، نام متفاوت,0.583,meta;Overture,bebce961-c93b-4349-9cc8-12d1ad92033a
+Baba Aziz | بابا عزيز,persian restaurant,فردوسی,35.699312,51.425061,نزدیک رکورد OSM، نام متفاوت,0.458,meta;Overture,62edfeca-40b2-4aa9-83a4-513612dbc5ca
+Baba Taher Traditional Restaurant | سفره خانه سنتى باباطاهر - رفعتخواه,persian restaurant,فردوسی,35.694733,51.416864,نزدیک رکورد OSM، نام متفاوت,0.435,meta;Overture,4b045246-423f-4d53-8b1b-a311e01a78c9
+Baccarat lounge,lounge,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.718,meta;Overture,81d3cd2f-4955-4217-915b-d5c144da5abb
+Badavam Nilper Arvand Radsystem,furniture store,فردوسی,35.6996383,51.4237581,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,f855ad70-b2f3-4917-9de3-15200cc978a4
+Bahar Traffic | بهارترافیک,smoothie juice bar,فردوسی,35.6946965,51.4214155,نزدیک رکورد OSM، نام متفاوت,0.47,meta;Overture,cf46b406-fad7-4ddd-a303-b4288265e71c
+Baharan Restaurant / رستوران بهاران,persian restaurant,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.637,meta;Overture,64a64d7c-745b-419d-8d28-5b04f843899d
+Bamahas Sandwich | ساندویچ باماهاس,sandwich shop,فردوسی,35.6941782,51.4143425,نزدیک رکورد OSM، نام متفاوت,0.896,meta;Overture,558cb943-984a-4abb-be72-4f93a32ce1f7
+Banafsh Performance Center - پلاتو بنفش,performing arts venue,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.672,meta;Overture,3fc37c0d-9e2e-4633-bb73-85f9c7b78e12
+Barfab,appliance manufacturer,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.575,meta;Overture,aaa9513f-c22f-4e05-aa88-4c10a3d4c0c4
+Bazarganiapple,mobile phone store,فردوسی,35.6948609,51.4121232,نزدیک رکورد OSM، نام متفاوت,0.375,meta;Overture,7950941e-c6f6-4aa5-b8f9-624d69b33e45
+Bencoshoes,shoe store,فردوسی,35.70141,51.423233,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,eea31204-4653-40c6-8205-d3b2c4db38c2
+Bento,asian restaurant,فردوسی,35.694801,51.412328,نزدیک رکورد OSM، نام متفاوت,0.358,meta;Overture,ceac68d4-6fb6-48e6-82ae-4a3ec63ce3c5
+Bernburger,burger restaurant,فردوسی,35.68877,51.41503,نزدیک رکورد OSM، نام متفاوت,0.707,meta;Overture,272ea049-4e96-43cc-8308-144e960e4f0d
+Besat Pre-university School,school,فردوسی,35.69439,51.42151,نزدیک رکورد OSM، نام متفاوت,0.655,meta;Overture,4ae25250-f2e5-4d7a-86d0-92aec6f35153
+Binkral,sports and recreation,فردوسی,35.6961011,51.4230995,نزدیک رکورد OSM، نام متفاوت,0.544,meta;Overture,7a1fc3a2-38a1-4466-a05f-a768f404f8a7
+Biscotti Bakery Cafe',cafe,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.531,meta;Overture,fe983146-91fd-4a0b-8d72-268cad774d69
+Boomerang Advertising Agency,advertising agency,فردوسی,35.69962,51.4253101,نزدیک رکورد OSM، نام متفاوت,0.543,meta;Overture,860ee877-2fe4-4204-9874-a830056f7cbe
+Britain Embassy,embassy,فردوسی,35.6961077,51.4174517,نزدیک رکورد OSM، نام متفاوت,0.935,meta;Overture,f4a84af7-1c05-49f3-bcbc-057a8ef448ee
+Burger Zoghali,burger restaurant,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.587,meta;Overture,a2d14dc5-5b19-4829-a58d-a156cf84b648
+CATIA.IR,industrial company,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.695,meta;Overture,a7538a1d-68f4-49f1-82c1-8818a7a2d56c
+CTEG,telecommunications company,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.563,meta;Overture,fdc4ccbb-eb58-474b-ab2e-3fdbba5fff20
+Cafe & restaurant Herik,cafe,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.672,meta;Overture,5a4a6307-df6f-4b4f-b07f-9a3767a03ef7
+Cafe Loghante - کافه لوقانطه,cafe,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.584,meta;Overture,f9669bf7-dc7d-44a3-840a-a9770ac4a6e2
+Cafe Mugzzy,cafe,فردوسی,35.6939731,51.4225882,نزدیک رکورد OSM، نام متفاوت,0.547,meta;Overture,7144174d-f4e7-4acd-814c-d23deb8eee73
+Cafe Pargar,cafe,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.469,meta;Overture,bcf6cbd4-9cd4-4bb3-8612-f300c117fd55
+Cafe nikou کافه نیکو ایرانشهر,cafe,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.893,meta;Overture,73be504c-9eb0-4020-a768-eac21cc284df
+Cafe.Loghanteh,coffee shop,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.742,meta;Overture,db584088-7e8b-4a41-9f36-63b58edd28e4
+Cafenarcissus,cafe,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.547,meta;Overture,691ff002-e480-45c5-91bb-aa4c5f99dadd
+Caffe Kargah,cafe,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.53,meta;Overture,0539113c-43a8-4b69-9c07-b81cff015eb6
+Caffeina کافئینا,coffee shop,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.546,meta;Overture,fbcd5707-e942-4b1e-8721-3f367e2c175c
+Café Borna - کافه برنا,coffee shop,فردوسی,35.7013116,51.4173467,نزدیک رکورد OSM، نام متفاوت,0.366,meta;Overture,9aa44427-8000-40a8-bad3-fbd4e0fd5d0d
+Café Paradiso,cafe,فردوسی,35.6975986,51.4228425,نزدیک رکورد OSM، نام متفاوت,0.96,meta;Overture,ad3f1742-9f95-493a-857b-edcf2a2c0db5
+Carton Plast,industrial company,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.607,meta;Overture,d10d7084-04f6-4c18-9f14-4508c967788d
+Central Bank of Iran | بانک مرکزی ایران,government office,فردوسی,35.6939984,51.419765,نزدیک رکورد OSM، نام متفاوت,0.589,meta;Overture,bff26af2-bc06-41da-a8db-c9605732cb49
+Chamaanclinic,psychology,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.801,meta;Overture,1c1c1a1b-c46b-4fa8-a00a-ddb2c71088fb
+Char Café | کافه چار,cafe,فردوسی,35.694703,51.4121978,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,894743b2-9366-4735-bcee-35d75b421f69
+Charsou Food Court,food and drink,فردوسی,35.6946446,51.4122863,نزدیک رکورد OSM، نام متفاوت,0.568,meta;Overture,1daa7148-65a5-49c7-9acb-d0672b29ce3b
+CharsouBazar-پردیس سینمایی چارسو,movie theater,فردوسی,35.6946875,51.4121971,نزدیک رکورد OSM، نام متفاوت,0.986,meta;Overture,c9ab241b-31f6-4868-9971-c8b5e45eb8b5
+"Chitgar Park, Tehran, Iran",park,فردوسی,35.6961111,51.4230556,نزدیک رکورد OSM، نام متفاوت,0.754,meta;Overture,d8b6c9aa-e889-4a8f-9a27-abb4be564a1c
+ClassicCar Iran,auto dealer,فردوسی,35.6938856,51.422671,نزدیک رکورد OSM، نام متفاوت,0.606,meta;Overture,004255dd-9822-4779-87ff-d6f6f70fc3db
+Coffee Rio,antique store,فردوسی,35.694735,51.419366,نزدیک رکورد OSM، نام متفاوت,0.624,meta;Overture,3b4150b7-fc32-402b-8eb2-d843c9cccedb
+Coin Museum,museum,فردوسی,35.685978,51.41923,نزدیک رکورد OSM، نام متفاوت,0.575,meta;Overture,07ae894c-3d09-4039-91fd-00a6ad627275
+Coldon Store,outdoor store,فردوسی,35.6931528,51.4215015,نزدیک رکورد OSM، نام متفاوت,0.731,meta;Overture,59f2a05c-7026-42d3-968d-1e479e6677db
+Collage Cafe - کافه کلاژ,cafe,فردوسی,35.6964137,51.422585,نزدیک رکورد OSM، نام متفاوت,0.528,meta;Overture,cd87d5d0-5da5-4e9d-927e-6cbe96ca71a5
+Copy Yadak Pars,printing service,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.8,meta;Overture,c49b118b-dd74-430e-b7b8-07b3c6f08779
+DAYAN GAS international trading Co.,chemical plant,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.737,meta;Overture,0a79c9be-5f3c-4904-948a-a776ca6ee23c
+DEIOX CAFE,cafe,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.611,meta;Overture,4d28d787-3ad4-4997-8ef2-cae565aaa14b
+DGTahrir Dashtban Trading,b2b advertising and marketing service,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.622,meta;Overture,e62b63c8-f7d7-48ac-841c-fe74c84f9593
+DIBA STEEL,commercial industrial,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.83,meta;Overture,0b662c37-c730-426e-ae00-446413d01164
+DIPA International Law Office,attorney or law firm,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.553,meta;Overture,a16988b0-233a-41a9-bdc7-ef7f0b5e4453
+Danesh Teb Alborz Co. Ltd.,commercial industrial,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.666,meta;Overture,cf39ef8e-808a-441b-a0ff-4bf89ea37933
+Darmankala,pharmacy,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.539,meta;Overture,3fa1ece9-23de-4433-ae1d-c865363cff29
+Darobox,pharmacy,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.521,meta;Overture,8b4002c6-6016-4681-8c84-4b5b5915fe54
+Darvazeh Dolat Metro Station | ایستگاه مترو دروازه دولت,metro station,فردوسی,35.7015288,51.4258361,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,323f7fec-e401-4e43-8a4f-6573481cef48
+Dejahang Studio | استودیو دژآهنگ,music production,فردوسی,35.694302,51.416097,نزدیک رکورد OSM، نام متفاوت,0.339,meta;Overture,6ab63a8a-a629-4d2d-baa5-652d6d22f3ed
+Delta Laser,laser hair removal,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.788,meta;Overture,75430be1-5a8d-4cdb-a515-1cb450d8e71f
+Dent Arash Laboratory,doctors office,فردوسی,35.6961349,51.4231,نزدیک رکورد OSM، نام متفاوت,0.576,meta;Overture,0d5c95fc-bb2a-4a63-a272-9c2e1fdfc0ee
+Diba cafe restaurant,cafe,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.584,meta;Overture,dd3b6de3-3e92-44ae-9eff-ef7d456a8dcc
+Dinaro Italian Restaurant,italian restaurant,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.712,meta;Overture,75339287-ab8d-49e1-8972-d854b709cf68
+Douran Group,information technology company,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.74,meta;Overture,eb492f07-f5f3-461b-883a-c1e096e7ce9b
+Dr Hamze Akbari|دکترحمزه اکبری,doctors office,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.597,meta;Overture,6299c701-55b2-4375-9890-16d12a26ec85
+Dr Hossein Taghavi,ear nose and throat,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.739,meta;Overture,93c14213-956c-4d9c-9e5a-c3a1fbf0401b
+Dr Sasan Torabian,dental clinic,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.654,meta;Overture,4b0d0914-3f6b-469d-b9be-39c27e9dd8bd
+Dr. Kashani Beauty Clinic,hospital,فردوسی,35.69439,51.42151,نزدیک رکورد OSM، نام متفاوت,0.55,meta;Overture,3c387690-b1ee-421c-b62a-238a0c635e23
+Dr. Maryam Tehrani,dermatology,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.845,meta;Overture,d3763446-11f7-45e3-aa01-f955a815e72f
+Dr. Masoumeh Saeedi,ear nose and throat,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.608,meta;Overture,78a067e8-662e-4a3d-afeb-3cc5bc8fba73
+Dr. Mokaram Pet Clinic  کلینیک دامپزشکی دکتر مکرم,hospital,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.823,meta;Overture,a28dacb0-babd-4a99-8a89-9cb0f38cfcb0
+Dr. Shahriyar Pirani,hospital,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.706,meta;Overture,5841aad1-ac67-4979-892a-ca2ec7567e61
+Dr. Zeinab Rezaei دکتر زینب رضایی اسفهرود,periodontics,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.599,meta;Overture,8d127e0f-a57f-4922-8b81-16ebf111d8e1
+Dr.Einollahi دندانپزشکی زیبایی دکتر محمد جواد عین اللهی,dental clinic,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.665,meta;Overture,0e542c1a-90af-4028-92ee-d10bf1e4fea4
+Dr.Farshid Mehrabi,cosmetic dentistry,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.829,meta;Overture,716270f9-5fad-43fc-8b4b-8ee07d824044
+Echolac,luggage store,فردوسی,35.697458,51.423969,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,005d941b-1448-4fe6-a705-2b2f4048e489
+Eglo | نمايندگى محصولات اگلو اتريش,shopping,فردوسی,35.696548,51.419601,نزدیک رکورد OSM، نام متفاوت,0.332,meta;Overture,5db5bce9-c116-4f93-a460-9f15676a0af0
+"Electro Hava Niroo Co.,Ltd",industrial company,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.73,meta;Overture,d4411cad-dc47-47f2-93a1-38efa3b65c4e
+Emarat-e-Ferdous Traditional Restaurant,restaurant,فردوسی,35.7002932,51.4196596,نزدیک رکورد OSM، نام متفاوت,0.641,meta;Overture,469df3d6-a4a7-45e4-ba30-2ec153be2f3a
+Embajada de Bolivia en Irán,embassy,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.62,meta;Overture,d8201721-e4ae-4e18-92f0-d9a8253bdc31
+Embassy of the Federal Republic of Germany | سفارت جمهوری فدرال آلمان,embassy,فردوسی,35.6932093,51.4200545,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,aef3ae76-8ea2-4e54-8d5d-3cf7258bf58a
+Embassy of the Republic of Tajikistan in Tehran,embassy,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.741,meta;Overture,2f16e9df-642c-426e-9f1d-3c2e5a937a44
+Enerchimi,manufacturer,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.584,meta;Overture,22beecdf-a02d-46e5-ac08-a38dfdd10158
+EnergyGroup,professional service,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.761,meta;Overture,9c98bb56-1ee7-46ff-8a37-b405266ff0c9
+Eris Lighting Group,lighting store,فردوسی,35.6974916,51.423271,نزدیک رکورد OSM، نام متفاوت,0.752,meta;Overture,b94fc801-886d-4f5e-bc35-8236148d5f3a
+Erocafe,coffee shop,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.745,meta;Overture,893292ae-acb2-4f7f-b38a-56192a2d908f
+Escaperoom (Tehran 1346),escape room,فردوسی,35.69681,51.41508,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,37021250-4bc1-4a13-8472-f5abe9d67c5b
+Exir calendar,professional service,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.526,meta;Overture,a5915601-74ea-4f2b-9e6c-b2a7311ebc4c
+ExirPrint,t shirt printing service,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.667,meta;Overture,554bd1e2-f87f-4318-853d-cf9ba2c22b29
+Export Development Exchanger-صرافى توسعه صادرات,currency exchange,فردوسی,35.700566,51.419847,نزدیک رکورد OSM، نام متفاوت,0.33,meta;Overture,c77ff90a-1d27-4efa-a82f-2bf4455bdf62
+FalatArchitecture,interior design,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.715,meta;Overture,f7a1d202-892a-4ac7-a54c-0c0f4a9d20ca
+Fanavaran Jarah-Yar Sharif,b2b surgical appliances and supplies,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.752,meta;Overture,a806ca5f-64e6-4608-9a0c-34ba34ee6028
+Farabi Cinema Foundation | بنیاد سینمایی فارابی,real estate service,فردوسی,35.6927201,51.4149358,نزدیک رکورد OSM، نام متفاوت,0.403,meta;Overture,80e03032-98a2-4057-9a4d-b26eee0c98f6
+Farsi Food,restaurant,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.596,meta;Overture,9e9440a6-4412-4c21-9d5b-fbe6d10db6d0
+Femme Chic Patisserie | کافه شیرینی فم شیک,bakery,فردوسی,35.701286,51.415011,نزدیک رکورد OSM، نام متفاوت,0.91,meta;Overture,ecad28fd-5dc7-46f0-9a79-f85fbf285290
+FerdosFilm,movie television studio,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.341,meta;Overture,e8452228-87b3-4055-b2b5-d644a7c74016
+Ferdosi,high school,فردوسی,35.6883148,51.4195164,نزدیک رکورد OSM، نام متفاوت,0.795,meta;Overture,86bcb9e0-5292-48bd-a214-3310799f8b7d
+Ferdowsi Grand Hotel,hotel,فردوسی,35.6882745,51.41958,نزدیک رکورد OSM، نام متفاوت,0.967,meta;Overture,38db8409-e237-40b8-8962-0f4e2ae8979c
+Ferdowsi World Trade Center   مركز تجارت جهانی فردوسی,professional service,فردوسی,35.7004473,51.4194725,نزدیک رکورد OSM، نام متفاوت,0.63,meta;Overture,e8fe377a-6d55-4c2a-bad7-69729b0aed10
+Fiabci_Iran_Academy,educational camp,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.596,meta;Overture,2526c125-95cf-4e39-8543-a0afe46c86f7
+Film Acting Studio,school,فردوسی,35.69439,51.42151,نزدیک رکورد OSM، نام متفاوت,0.604,meta;Overture,138a4669-f7fc-4b93-8d4a-8e72d7e2311e
+Fine Electric,electronics store,فردوسی,35.6980492,51.4235097,نزدیک رکورد OSM، نام متفاوت,0.381,meta;Overture,35ea339a-855d-435a-b1c6-337e4db863bb
+Firouz Bahram High School | دبیرستان فیروز بهرام,high school,فردوسی,35.69539,51.41385,نزدیک رکورد OSM، نام متفاوت,0.683,meta;Overture,db88d9ba-dc7e-4e23-b9cc-0a24456eec52
+Flintstone Resturant   رستوران عصر حجر,fast food restaurant,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.533,meta;Overture,9de8155d-8539-4b0c-a48e-5a151563038e
+FunLand شهر شادی,party and event planning,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.294,meta;Overture,43507fe0-c21f-4bf6-84f8-ddaa389f6db6
+Future City Innovation Lab,media agency,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.467,meta;Overture,17552ee8-312f-4edd-b22d-b4b8bbb131bf
+Garden Grill,bar and grill restaurant,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.71,meta;Overture,885d4e46-6161-4d29-a0f3-6b47628a8827
+Ghadimi Visual Arts Academy - آموزشگاه آزاد هنرهای تجسمی قدیمی,art school,فردوسی,35.7013069,51.4255053,نزدیک رکورد OSM، نام متفاوت,0.638,meta;Overture,ccb1c690-cb7a-4531-b675-3c6613cc8235
+Ghaem Group,automotive service,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.556,meta;Overture,d6dbd599-afe4-4b1d-a572-f6dc04ca7216
+Ghannadbashi,b2b advertising and marketing service,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.556,meta;Overture,51363406-2e59-48e0-bb01-ed463754abad
+Ghavam Cafe|کافه قوام,cafe,فردوسی,35.69235,51.414272,نزدیک رکورد OSM، نام متفاوت,0.357,meta;Overture,0d8c45f9-d90e-4237-bd78-cf994c92b477
+Gilan cement | صنايع سيمان گيلان سبز,corporate or business office,فردوسی,35.7003949,51.4214257,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,f609666e-e859-41f2-9c1c-3a54578d4ac3
+Glassware and Ceramic Museum of Iran,museum,فردوسی,35.6934567,51.4144929,نزدیک رکورد OSM، نام متفاوت,0.947,meta;Overture,f0189caf-a0ec-419c-a46a-2f6c6226eabd
+GlobeTrotter - جهانگرد,tour operator,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.542,meta;Overture,dbc8c8de-3a5a-41f3-9ca8-6fb3fd93dc61
+Gol Rezaeieh | کافه رستوران گل رضاییه,cafe,فردوسی,35.6939448,51.4143339,نزدیک رکورد OSM، نام متفاوت,0.689,meta;Overture,d523462f-423f-4ae6-866b-30d56d65e729
+Golden Dolphin Diving School,sports and recreation,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.825,meta;Overture,0c8d6fd3-346c-4ff1-8a47-82f8b5b86a9c
+Goldis Language Institute,education,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.717,meta;Overture,a3672346-f9b4-46a1-ae2a-6cefb23dff16
+Golestan Hotel,hotel,فردوسی,35.6874058,51.410411,نزدیک رکورد OSM، نام متفاوت,0.584,meta;Overture,4ee9f958-989b-49c2-871a-a20d7fc0a20a
+Golkar Art Gallery,arts crafts and hobby store,فردوسی,35.6929583,51.4144068,نزدیک رکورد OSM، نام متفاوت,0.354,meta;Overture,f8f93d06-bf96-4827-8e92-6ed54447ca93
+Golpharm,pharmacy,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.563,meta;Overture,5c1e7b51-b30c-4238-90f7-2bb8a42e30ac
+Gonbad Hostel & Café,cafe,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.826,meta;Overture,b66f8bac-fab8-47dd-8a8e-8f40fe814601
+HAYK,coffee shop,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.553,meta;Overture,ca499d8b-7f77-4e75-a419-4e8663e2213c
+HI Tehran Hostel,hostel,فردوسی,35.7010803,51.4151359,نزدیک رکورد OSM، نام متفاوت,0.6,meta;Overture,bf0aad24-fbc4-4a5d-853d-a85d1603f463
+Hafez Hotel,hotel,فردوسی,35.6908512,51.418886,نزدیک رکورد OSM، نام متفاوت,0.861,meta;Overture,96938569-f2e8-4e13-a94a-dfe03aef0670
+Haim Synagogue and Jewish Museum,jewish place of worship,فردوسی,35.6927648,51.4131881,نزدیک رکورد OSM، نام متفاوت,0.45,meta;Overture,b52e3dcd-6f22-49ae-88d9-1b3243f136ca
+Hamahang Seir Pars,travel service,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.805,meta;Overture,28446853-b12e-41fd-8678-4c9497b09fb1
+Hasht Architects,architectural designer,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.673,meta;Overture,a278f01d-ec6a-40a2-89c0-70a925f71514
+Hermes Apply,legal service,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.559,meta;Overture,6bbfab39-da15-4780-9937-946e9e489974
+Hescokar,auto parts store,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.882,meta;Overture,c2f5c8ed-4bcb-461b-b907-c871adb760ba
+Holy Mother of God Church | کلیسا حضرت مریم,christian place of worship,فردوسی,35.6959496,51.4142946,نزدیک رکورد OSM، نام متفاوت,0.653,meta;Overture,5a0d8246-46a7-4700-aac9-6d02a8502742
+Homedish,shopping,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.756,meta;Overture,ed31db8e-2b28-4882-b703-3b92cd8b3197
+Honar Book Cafe | کافه کتاب هنر,cafe,فردوسی,35.6900509,51.4178936,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,46f88b1a-03ab-4f11-890f-56eff257f9c2
+Hostel Paradiso,hostel,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.863,meta;Overture,dbac55e9-6ca8-4e7f-b44d-d7720350a12e
+Hotel Ferdosi Tehran,hotel,فردوسی,35.6882523,51.4195342,نزدیک رکورد OSM، نام متفاوت,0.799,meta;Overture,72712ff3-f75d-4228-a040-0681f6e49d50
+Hotel vozara,hotel,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.837,meta;Overture,bcdf3da6-52cb-47a2-afa9-73445fcc7ca5
+IKAirportcity,airport,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.777,meta;Overture,f22f9aff-21d8-400d-acf1-8275f783ff9a
+INJA the middle of the town |اینجا میان شهر,cultural center,فردوسی,35.696705,51.412765,نزدیک رکورد OSM، نام متفاوت,0.889,meta;Overture,0e8b7c2a-a256-4f63-a2e5-3cb03bff298c
+Ikad Smart Equipments Engineering & Manufacturing تجهیزات هوشمند ایکاد,computer hardware company,فردوسی,35.69439,51.42151,نزدیک رکورد OSM، نام متفاوت,0.56,meta;Overture,b381aab6-d2bc-4149-b0fb-205242ce8bd6
+Imam Khomeini Metro Station | ایستگاه مترو امام خمینی,metro station,فردوسی,35.6858144,51.4209026,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,eb1ac413-79b8-4d1b-b317-4977ccc485d0
+Imam Khomeini Square | میدان امام خمینی,public plaza,فردوسی,35.6861667,51.4207377,نزدیک رکورد OSM، نام متفاوت,0.615,meta;Overture,ea36b60f-b95c-4d20-ae87-a2796a154239
+Inchlighting,lighting store,فردوسی,35.695821,51.423777,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,48ad427a-66cb-41aa-9d8d-c991edf3411a
+Inja Book Cafe,cafe,فردوسی,35.696711,51.412763,نزدیک رکورد OSM، نام متفاوت,0.693,meta;Overture,dc4be588-06cf-40f1-b7b1-8e2dc406451f
+Iran 5gates hostel,hostel,فردوسی,35.6999734,51.4224647,نزدیک رکورد OSM، نام متفاوت,0.707,meta;Overture,03ce5f17-f879-4909-8603-69d9c0d7caf0
+Iran Bastan Museum,museum,فردوسی,35.6925354,51.4114213,نزدیک رکورد OSM، نام متفاوت,0.731,meta;Overture,102ba7e7-2dab-4060-a8e2-ba3a79e2cde7
+Iran Canada Academy,school,فردوسی,35.6908022,51.4152036,نزدیک رکورد OSM، نام متفاوت,0.654,meta;Overture,9aa57d93-b6b5-417a-9f79-cc1111d5359a
+Iran Carpet Company | شرکت سهامی فرش ایران,furniture store,فردوسی,35.6975899,51.4197904,نزدیک رکورد OSM، نام متفاوت,0.904,meta;Overture,9a9927f8-9bc3-4d90-b3d2-01f89a55a017
+Iran Ebrat Museum,museum,فردوسی,35.6870936,51.4190638,نزدیک رکورد OSM، نام متفاوت,0.979,meta;Overture,1fac8a79-f168-4c5d-9892-a9818fa260c2
+Iran Export,professional service,فردوسی,35.6952775,51.4211226,نزدیک رکورد OSM، نام متفاوت,0.448,meta;Overture,f5060928-5260-41e7-aa19-aa3ca37343ff
+Iran Export,professional service,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.427,meta;Overture,8aec8a1c-9ab4-41d1-a357-1c41cc4db567
+Iran Mobile Market | بازار موبایل ایران,mobile phone store,فردوسی,35.6912353,51.4117284,نزدیک رکورد OSM، نام متفاوت,0.883,meta;Overture,5123e5b6-b5c0-4dfb-887b-001d76805e29
+Iran Negin Travel,tour operator,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.546,meta;Overture,a5b1b669-76fc-438b-b77e-25e60c63d6e0
+Iran science & Technology Museum | موزه علوم و فناوری,science museum,فردوسی,35.6881149,51.4143634,نزدیک رکورد OSM، نام متفاوت,0.61,meta;Overture,436962c3-b8bd-414b-96c4-9c94597ffd34
+Iran toys museum,museum,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.906,meta;Overture,3ea87232-3338-4400-9761-f392971dab96
+Ittakit,home goods store,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.554,meta;Overture,cba6546b-046f-453e-ad4f-3bdaf28055aa
+JIBIT,information technology company,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.313,meta;Overture,e050fa55-7978-4b94-bceb-3fd9f8c66c26
+Jahanam,community and government,فردوسی,35.68878,51.41503,نزدیک رکورد OSM، نام متفاوت,0.268,meta;Overture,390f5ab7-0c70-485e-bcda-7c3bc14c1626
+Jahesh Innovation,professional service,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.803,meta;Overture,2648eff1-31c7-46f0-93ed-860f10328d12
+Jaryan Electronic,electronics store,فردوسی,35.6947278,51.4140545,نزدیک رکورد OSM، نام متفاوت,0.779,meta;Overture,cdf7a8e1-8366-4eac-9a6f-d9104ae399f1
+KKM Intl Co.,energy company,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.582,meta;Overture,00cd5a3b-584f-4981-92cc-e1a393aca674
+Karenlab,laboratory testing,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.73,meta;Overture,0123b7b4-360e-483b-8b84-1661da1a5a6b
+KargadanHostel,hostel,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.854,meta;Overture,a0e1059c-573b-4a17-9265-b8699ff303a2
+KaroonKhozestan,industrial equipment manufacturer,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.648,meta;Overture,f9e75c45-a359-4fe9-85c1-86673c50c325
+Keymode,clothing store,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.702,meta;Overture,aebdafbe-fbdc-417e-a1f4-67c9a37f19c0
+Khatonegar,arts crafts and hobby store,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.61,meta;Overture,55b2bf45-2fc2-48d9-b98e-d2e889ec0113
+KhorshidStudio,music production,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.825,meta;Overture,ee9b65f0-426a-421f-8812-56c1576ff555
+Kiamax Digital Agency,advertising agency,فردوسی,35.696891,51.415135,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,6da17f73-8367-4060-a6fa-22d1d4416c37
+Kian Digital,financial service,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.707,meta;Overture,937345c0-c84d-42c7-9163-b0f883d63360
+Kirchner Solar Group Iranian,b2b energy and utility service,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.756,meta;Overture,e361138f-f310-471f-97c1-907febf0377b
+Konjstudio Archiectecture and ID corporation,automotive service,فردوسی,35.68878,51.41503,نزدیک رکورد OSM، نام متفاوت,0.53,meta;Overture,11435588-6be2-46d6-b975-7f41de51dbb8
+Koohski climbing gym,rock climbing spot,فردوسی,35.7012807,51.4184403,نزدیک رکورد OSM، نام متفاوت,0.778,meta;Overture,a30e8f75-8043-4c5b-9d98-3f8e8916f6f6
+Koole Baar,luggage store,فردوسی,35.69713,51.42313,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,41dc5834-c380-46c5-8349-ae0c6d381636
+Kowsar Academy,college university,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.645,meta;Overture,b9d759e2-e451-4ac8-b21b-f9fea176f7f0
+Kuwaitis Shopping Center | پاساژ کویتی‌ها,shopping mall,فردوسی,35.6950533,51.4204886,نزدیک رکورد OSM، نام متفاوت,0.695,meta;Overture,79699269-920a-4732-835c-c8fa2f19fb20
+Lemito cafe,cafe,فردوسی,35.699365,51.419457,نزدیک رکورد OSM، نام متفاوت,0.454,meta;Overture,0e0cb2e1-152b-4230-b989-e226ec1ad582
+LilitGallery® گالری هنری لیلیت,art gallery,فردوسی,35.68877,51.41503,نزدیک رکورد OSM، نام متفاوت,0.702,meta;Overture,377d32ad-7b32-4aa5-87b1-c1fa0caf61e5
+Lomana / لومانا,chocolatier,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.465,meta;Overture,a96f980d-f0e5-4915-9511-7c5ce63193ec
+Lucky Clover Cafe',cafe,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.46,meta;Overture,0c44602c-4a18-4fef-9bb1-3d27dd34115d
+MSN Company,beauty salon,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.522,meta;Overture,cc0efcfe-408e-437a-9f28-48d90143393d
+Madar Restaurant,food and drink,فردوسی,35.6883052,51.419559,نزدیک رکورد OSM، نام متفاوت,0.748,meta;Overture,62e2db09-517d-4889-8905-ea7579e68c9c
+Madresah_sokhan,art school,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.713,meta;Overture,46bbd45c-ed13-46b2-8f25-3980508618af
+Mahi Mahi Restaurant,asian restaurant,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.68,meta;Overture,a5b53506-12ba-4d37-9a1c-62a7ec68b157
+Malek Cafe & Restaurant,cafe,فردوسی,35.68865,51.41911,نزدیک رکورد OSM، نام متفاوت,0.812,meta;Overture,9cd8a002-7b2e-4de5-954e-18be96434d7f
+Malek Museum | کتابخانه و موزه ملی ملک,art museum,فردوسی,35.6871291,51.4165823,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,c6481315-fd36-4c8e-a993-b158cb085086
+Malek National Library and Museum,museum,فردوسی,35.6870269,51.4165603,نزدیک رکورد OSM، نام متفاوت,0.722,meta;Overture,10ce1905-c50a-44ce-8877-e64683784c86
+Manouchehri Bazaar | بازار منوچهری,grocery store,فردوسی,35.6971868,51.4233802,نزدیک رکورد OSM، نام متفاوت,0.578,meta;Overture,b841c6af-88e5-49ee-aed0-cff000cf221f
+Markiz Food Center,restaurant,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.708,meta;Overture,032338be-8a56-4fb2-ba05-80783ba93b48
+Maryam Medical Cosmetic Center,hospital,فردوسی,35.69439,51.42151,نزدیک رکورد OSM، نام متفاوت,0.525,meta;Overture,a2fd3e78-62fe-4557-9776-ef5916b02739
+Maryam Skincare Clinic,beauty salon,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.68,meta;Overture,dd780734-9148-4b17-a858-584c4a8dc982
+Mashq Square | میدان مشق,public plaza,فردوسی,35.6860987,51.4165204,نزدیک رکورد OSM، نام متفاوت,0.553,meta;Overture,13b56c7f-8fdb-4e8a-92a4-fab1958c72d1
+Mediteranean Restaurant,mediterranean restaurant,فردوسی,35.694576,51.41217,نزدیک رکورد OSM، نام متفاوت,0.543,meta;Overture,d0cc134e-6723-4287-90a0-a0196decfd6b
+Mehrseta Travel Co.,tour operator,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.622,meta;Overture,220c8897-4be0-4edd-b6a2-91d5926bc089
+Mescafe,coffee shop,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.682,meta;Overture,983b5152-1113-426f-bc65-e1f293a5ee0a
+Milakoy Restaurant,restaurant,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.816,meta;Overture,5ea57d35-f2d2-4fa9-8599-d4cda278344e
+Ministry of Foreign Affairs (Iran),government office,فردوسی,35.6875611,51.4172944,نزدیک رکورد OSM، نام متفاوت,0.729,meta;Overture,77c9fc4b-1b1a-4b06-a1f9-1e73c80e4f9a
+Ministry of Foreign Affairs | وزارت امور خارجه,government office,فردوسی,35.6899222,51.4143472,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,1188575a-33bb-4319-94e6-c511e9efddf6
+Moalem High School,high school,فردوسی,35.6948453,51.4234433,نزدیک رکورد OSM، نام متفاوت,0.767,meta;Overture,b7472fd8-0075-499b-af0f-28ff724a6b0f
+Moghadam Museum خانه و موزه ی مقدم,history museum,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.944,meta;Overture,0017de68-7921-46bb-b378-50c7a7be75cc
+Mohsen restaurant,asian restaurant,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.447,meta;Overture,832c39a0-4023-42d8-999b-0914bda0d1ea
+Mood Café,cafe,فردوسی,35.6947461,51.4123552,نزدیک رکورد OSM، نام متفاوت,0.559,meta;Overture,596bfad5-1fd3-4ad4-89dd-cb1c647362fb
+Mountain_ir,rock climbing spot,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.675,meta;Overture,756848be-56e4-4edb-b02f-f8b4879bf0a3
+Mr. Diag,automotive repair,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.702,meta;Overture,a081251c-6a5f-46d7-b1fc-fa637e0f7819
+Musée du verre et de la céramique de Téhéran,museum,فردوسی,35.693431,51.41505,نزدیک رکورد OSM، نام متفاوت,0.801,meta;Overture,5ceee0d6-986f-4dde-b6c3-16c6279fd4b4
+NESKO,architectural designer,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.588,meta;Overture,4a01a108-245a-4bc4-bde3-7cd61bca47ba
+NIOC Hospital | بیمارستان شرکت نفت,hospital,فردوسی,35.6914773,51.4130701,نزدیک رکورد OSM، نام متفاوت,0.89,meta;Overture,e2873573-8790-40fc-84f1-53ef67117a02
+Naderi Café | کافه نادری,cafe,فردوسی,35.694669,51.4163388,نزدیک رکورد OSM، نام متفاوت,0.922,meta;Overture,57d56399-6be9-4367-8ef0-453ea0528061
+Naghshe zaman watch gallery,jewelry store,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.529,meta;Overture,17e8ab7f-c1a9-4cc1-9c25-5a8f61a38a35
+Naghshineh Group,advertising agency,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.56,meta;Overture,50f66217-bf1a-49fd-8b8a-2a98dd9351b6
+Nakojagah,escape room,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.529,meta;Overture,1b061643-61b2-4e2c-9c1d-8c1ed65dd8f8
+National Garden | باغ ملی,government office,فردوسی,35.6895023,51.4168074,نزدیک رکورد OSM، نام متفاوت,0.581,meta;Overture,6191e3bb-9645-439b-8766-1cc0acced137
+"National Garden, Tehran",historic site,فردوسی,35.68615,51.4179583,نزدیک رکورد OSM، نام متفاوت,0.82,meta;Overture,7c6162e1-daca-421e-ab8a-b620625dc738
+National Jewelry Museum of Iran | موزه جواهرات ملی ایران,history museum,فردوسی,35.6933731,51.4197258,نزدیک رکورد OSM، نام متفاوت,0.599,meta;Overture,799af4fd-22dc-446f-8635-8b6618766989
+National Museum of Iran,museum,فردوسی,35.6868557,51.4145118,نزدیک رکورد OSM، نام متفاوت,0.941,meta;Overture,14089d93-c946-45e6-834f-e32f47c74b56
+New Naderi Hotel,hotel,فردوسی,35.6966929,51.4164192,نزدیک رکورد OSM، نام متفاوت,0.8,meta;Overture,383e36fc-425b-47f4-9686-25cf4a603878
+"Nikafil Trading Ltd.,",auto parts store,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.95,meta;Overture,aa5f7d5a-2569-4c93-bed4-eaf6b61c2fff
+Nikaram Psychological Center,psychology,فردوسی,35.696236,51.42138,نزدیک رکورد OSM، نام متفاوت,0.545,meta;Overture,02e6bc2f-d3ab-4da5-8b5e-aef932a798c7
+Niniland,childrens clothing store,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.555,meta;Overture,0f6f0f9b-8420-4a58-b7f7-3cf05643463a
+Novin Graphic,outpatient care facility,فردوسی,35.69439,51.42151,نزدیک رکورد OSM، نام متفاوت,0.265,meta;Overture,8dd442b2-74d4-4eb3-8fa2-45b217e7799d
+ORBEL Coffee,coffee shop,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.599,meta;Overture,d4b12db3-343c-483a-8e39-019e12d6388d
+Olympic Currency Exchange | صرافی المپیک,currency exchange,فردوسی,35.6942141,51.4199905,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,1d5051bc-ea06-4894-93a1-e18b87af87c8
+Omid.spa,spa,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.596,meta;Overture,47088138-9646-4ddc-abc5-3f546ead5dd8
+Online Shopping,shopping mall,فردوسی,35.69439,51.42151,نزدیک رکورد OSM، نام متفاوت,0.186,meta;Overture,af7d2d81-bb0b-41c9-b499-9db8e76c1ada
+Ovan cafe,american restaurant,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.703,meta;Overture,a0fb3d80-0c04-4363-9252-e047e8b60126
+Pakistan Embassy Iran,embassy,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.941,meta;Overture,d0c46362-49b2-49fa-a1e9-7f35e614fefd
+Parasto Hotel,hotel,فردوسی,35.6956445,51.4131547,نزدیک رکورد OSM، نام متفاوت,0.406,meta;Overture,697f1274-0877-4d3d-b6a4-e3948bea1b43
+Pardis Noor Medical Imaging Center,hospital,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.42,meta;Overture,47a28b54-37a8-42b8-ac16-6c4175642132
+Parker Latifi | پارکر لطیفی,shopping mall,فردوسی,35.6950036,51.4170487,نزدیک رکورد OSM، نام متفاوت,0.901,meta;Overture,393300b0-f157-41d6-8d20-4880379e405a
+Parking parvane,flowers and gifts store,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.571,meta;Overture,cfac011b-a511-401a-bd85-2d30eac6f9d2
+ParsPalad Travel Agency آژانس مسافرتی پارس پالاد,travel service,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.599,meta;Overture,a4f463a6-e516-4032-9b52-15d8eb9a1366
+Parvaneh Parking | پارکینگ پروانه,parking,فردوسی,35.6939801,51.4216958,نزدیک رکورد OSM، نام متفاوت,0.53,meta;Overture,c004fe66-3a84-452c-ae17-8d13cc192c9f
+Parvaz Shaily,tour operator,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.647,meta;Overture,646a37fd-355c-4a24-a463-30d8dd262672
+Pasargad Battery Shope | فروشگاه پاسارگاد باتری,electronics store,فردوسی,35.6949468,51.4129088,نزدیک رکورد OSM، نام متفاوت,0.301,meta;Overture,ad70fc83-ecc7-406d-80ec-fa4b86bba243
+Pasaria,party and event planning,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.598,meta;Overture,a9978410-8f9a-437f-a072-12c6e48edec3
+Pejman Foundation / Kandovan,cultural center,فردوسی,35.699588,51.415786,جدید,0.919,meta;Overture,ad9bd6b6-8663-42bb-83c6-55852af61aaa
+Persian Hostel,hostel,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.502,meta;Overture,945ac5f2-3d31-4720-a409-09586168edd4
+Persisleather,outlet store,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.568,meta;Overture,e6816d19-2df3-476e-ab5b-308b1e8c1865
+Pizza Dart,pizza restaurant,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.637,meta;Overture,bcac2da0-3950-441f-84df-b8667259cdb8
+Plasco Building,real estate service,فردوسی,35.6941868,51.4211363,نزدیک رکورد OSM، نام متفاوت,0.572,meta;Overture,7ad97550-9344-40ec-b0d4-d50d2b255750
+Polimer tehran,party and event planning,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.545,meta;Overture,98964373-e9ac-47ef-a71c-5f33b4c4a6e4
+Post and Communications Museum,museum,فردوسی,35.68623,51.4179059,نزدیک رکورد OSM، نام متفاوت,0.911,meta;Overture,01e94751-1f4c-4f10-844f-3f844290bce3
+Power challenge Gym,gym,فردوسی,35.6937098,51.4216356,نزدیک رکورد OSM، نام متفاوت,0.542,meta;Overture,5ecb6bde-4788-44d0-bc6b-b2dae72f653c
+Qualima,car stereo store,فردوسی,35.6872589,51.4202937,نزدیک رکورد OSM، نام متفاوت,0.67,meta;Overture,08be8a70-4318-4746-905d-53fd603d152f
+RAJA,real estate service,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.356,meta;Overture,b86b6816-98f0-4ca1-be5f-bb08768f27fa
+RTA Instrument,industrial equipment manufacturer,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.944,meta;Overture,dfe26f63-8b80-4ed5-abbe-febff29c1a79
+Radelect,electronics store,فردوسی,35.6873376,51.420433,نزدیک رکورد OSM، نام متفاوت,0.595,meta;Overture,e872c8a0-aa30-4c62-a939-41d02558883c
+Rahnema Ventures,financial service,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.495,meta;Overture,a8256019-8d16-407a-a7e1-f3494009365a
+Rahrocyclet,motorsports store,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.72,meta;Overture,d361d2f5-bd0f-45ec-9094-076198e3a7c4
+Raiphone رایفون,mobile phone store,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.697,meta;Overture,ce5c26e0-517c-41ca-84d9-22cde20dcee3
+Remis,computer hardware company,فردوسی,35.69439,51.42151,نزدیک رکورد OSM، نام متفاوت,0.526,meta;Overture,4c430126-77e4-47ad-a9cb-015633da246a
+Republic of Fritz Hansen Tehran,furniture store,فردوسی,35.6901431,51.4183921,نزدیک رکورد OSM، نام متفاوت,0.553,meta;Overture,5ed464b9-0adb-4951-a4c4-771bfbedd749
+Rider cafe & restaurant,cafe,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.652,meta;Overture,e8de126a-e333-4e62-8b9c-61e3e896f56a
+Romance Café | کافه رومنس,cafe,فردوسی,35.700507,51.419144,نزدیک رکورد OSM، نام متفاوت,0.657,meta;Overture,c37da6e8-d2f6-4732-9507-a23202a307a1
+Romance café کافه رومنس,cafe,فردوسی,35.7011995,51.4151455,نزدیک رکورد OSM، نام متفاوت,0.665,meta;Overture,660e7de7-d485-4250-9c04-fe965c084137
+Rope Access co. | شرکت دسترسی طناب ایمن,hardware store,فردوسی,35.699313,51.418376,نزدیک رکورد OSM، نام متفاوت,0.842,meta;Overture,dfbbf8b2-8149-4c34-800b-b1a53dfccf29
+Rosehaam Hotel,hotel,فردوسی,35.6864068,51.4203482,نزدیک رکورد OSM، نام متفاوت,0.772,meta;Overture,7e7167d9-d073-418a-98d2-36f1aaf9f658
+Roshanics,electronics store,فردوسی,35.6983794,51.4237833,نزدیک رکورد OSM، نام متفاوت,0.834,meta;Overture,44c9d184-5438-49f4-80a2-5aa2b5189030
+Rush Cafe,cafe,فردوسی,35.692755,51.4143312,نزدیک رکورد OSM، نام متفاوت,0.561,meta;Overture,2ed29f98-64ce-4f2d-8fb4-fb88178ae541
+Saadabad Palace,history museum,فردوسی,35.68878,51.41503,نزدیک رکورد OSM، نام متفاوت,0.738,meta;Overture,87754a8d-4ed1-41cb-b604-40f7fcb70494
+Saadi Hotel,hotel,فردوسی,35.6940601,51.4232387,نزدیک رکورد OSM، نام متفاوت,0.712,meta;Overture,111ef509-bc3e-449f-ae23-1acfb0b8ae41
+Sabz Dental Clinic,health care,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.789,meta;Overture,b2b4fa6c-5111-42bb-ab73-939485a86317
+Sadr Electronic Dena,electronic equipment supplier,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.558,meta;Overture,85c6ed0f-7d3c-4d08-aa9e-857376cdaab7
+Saka Peak,mountain,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.727,meta;Overture,1e6f427a-4b57-4abf-8268-741a384e1d11
+Salar antiques,antique store,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.749,meta;Overture,cb1a1227-44f6-4056-aa5e-db2e019a2c38
+Sam Health Club,gym,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.715,meta;Overture,50df3395-5488-49af-a2a7-a416b5307821
+Samar,hospital,فردوسی,35.69439,51.42151,نزدیک رکورد OSM، نام متفاوت,0.681,meta;Overture,94a89d71-65cb-4097-bdcc-8b62a76af66d
+Samia Dental Clinic کلینیک دندانپزشکی سامیا,dental clinic,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.766,meta;Overture,204049af-f873-4f44-93f6-32eeb2a750f2
+Samsung | سامسونگ,electronics store,فردوسی,35.694687,51.41234,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,e97f0aa7-fddb-4199-b2f2-e115c1a5b6cd
+Sandevichiye- ساندویچیه,food and drink,فردوسی,35.6929836,51.4137987,نزدیک رکورد OSM، نام متفاوت,0.417,meta;Overture,ca947220-80e9-47a2-bcf3-ab43e93dc187
+Sanjesh gostar kaveh calibration lab,industrial company,فردوسی,35.69439,51.42151,نزدیک رکورد OSM، نام متفاوت,0.526,meta;Overture,057b1510-fa56-4d11-871a-57d74eccad7d
+Saran Manufacturing Group,hvac service,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.56,meta;Overture,ee9ea83f-e8be-4d22-b6e9-dce94b32871c
+Sardar-e Bagh Melli,historic site,فردوسی,35.6861015,51.4169103,نزدیک رکورد OSM، نام متفاوت,0.626,meta;Overture,e4cd5174-d128-4fe2-a0cb-147f3350c470
+Sarhang House,cafe,فردوسی,35.7000899,51.4178914,نزدیک رکورد OSM، نام متفاوت,0.405,meta;Overture,2ded65b9-14ab-441a-b3c4-564563de3e3c
+Sari Tejarate Mehr.Co,merchandising service,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.596,meta;Overture,c4844c5f-b20d-4d58-9b48-17b567f84dbe
+Sazcenter.guitar,musical instrument store,فردوسی,35.6987998,51.4182338,نزدیک رکورد OSM، نام متفاوت,0.573,meta;Overture,d51513f9-8274-46c9-96aa-52bb8b1a23a6
+SeCafe,cafe,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.901,meta;Overture,d5704cd5-f2a1-4d8b-b319-08bb69f97284
+Sepidfam,dental clinic,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.448,meta;Overture,dbb4c2ca-6bf2-4a54-93ce-ca19661314d5
+Set Coffee | قهوه سِت,cafe,فردوسی,35.701387,51.4152248,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,77b3e83a-c97e-44d8-be1b-58edd3413c5b
+Setareh Farhang-co,,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.292,meta;Overture,dafd4ba5-1dde-48f7-b334-32eabd24c444
+Setareh Restaurant,restaurant,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.609,meta;Overture,e854ce33-3630-4793-ba3c-890652a892c2
+Setayesh Optic Central,,فردوسی,35.6956086,51.4128399,نزدیک رکورد OSM، نام متفاوت,0.666,meta;Overture,bf20d028-dd7f-4efd-8b07-d920bd83b21f
+Sh fashandi beauty saloon (فشندى),beauty salon,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.659,meta;Overture,e1e2f13e-5b14-44c7-bc17-6f55293adb0b
+Shabdar Boutique,clothing store,فردوسی,35.6936917,51.4215517,نزدیک رکورد OSM، نام متفاوت,0.672,meta;Overture,881bab4a-0fd6-4778-a4c1-c1402c8ff4aa
+Shabestari Restaurant - رستوران شبستری,persian restaurant,فردوسی,35.6864244,51.4203715,نزدیک رکورد OSM، نام متفاوت,0.382,meta;Overture,b52211da-7555-427c-b411-3a262c22f0a6
+Shahin store,computer store,فردوسی,35.696811,51.4241803,نزدیک رکورد OSM، نام متفاوت,0.597,meta;Overture,de4da10b-6e24-4d6c-ab27-ee8b00897d88
+Shahrbani Palace | کاخ شهربانی,government office,فردوسی,35.68723,51.417263,نزدیک رکورد OSM، نام متفاوت,0.509,meta;Overture,e91a2ddc-6d85-4d5a-8b40-81adc4aba447
+Shahrmaftool,metal supplier,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.561,meta;Overture,67eb1069-7e36-4c85-9373-bc5061c973ca
+Shaina clinic,dental clinic,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.745,meta;Overture,f02840a4-b6f0-42e5-a57e-ba4ddd6e0134
+Shohaday e haftom e tir,school,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.626,meta;Overture,3dcf8f84-9028-4b01-9595-f12e98f18c8c
+Sib Talaayi Houshmand Store,electronics store,فردوسی,35.694971,51.412154,نزدیک رکورد OSM، نام متفاوت,0.339,meta;Overture,d9d67dca-6ec7-440c-8e39-455a22b85636
+Sina Hospital | بیمارستان سینا,hospital,فردوسی,35.6863198,51.4119709,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,5055162b-af6f-4a86-bb45-6b1cd9e21490
+Sina Shopping Center | پاساژ سينا,shopping mall,فردوسی,35.6963901,51.4207645,نزدیک رکورد OSM، نام متفاوت,0.45,meta;Overture,4dcf5781-457d-4343-a2ca-1dde2a02abc9
+Siren Pet Clinic/کلینیک تخصصی و مرکز جراحی سیرن,veterinarian,فردوسی,35.69439,51.42151,نزدیک رکورد OSM، نام متفاوت,0.571,meta;Overture,5f49be70-fb07-489f-9465-f8ac50215e34
+Siro Cafe Restaurant,coffee shop,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.85,meta;Overture,809abe07-1819-46f2-8cbb-4b9eb34961cc
+SnappGroup,party and event planning,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.427,meta;Overture,65878530-0eb5-4d88-85af-124a5e64bb9f
+Sniper Paintball Club,paintball,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.582,meta;Overture,08cfe738-79df-4251-b3eb-d8d3fc147628
+Sniper Paintball Club,paintball,فردوسی,35.6975136,51.4188694,نزدیک رکورد OSM، نام متفاوت,0.582,meta;Overture,604bafc0-3a8f-4663-855c-919d1d02da98
+Sofia Italian Restaurant | رستوران ایتالیایی سوفیا,italian restaurant,فردوسی,35.6947054,51.4123469,نزدیک رکورد OSM، نام متفاوت,0.482,meta;Overture,0b443dfd-75f0-4bc6-b569-14b7054fddac
+St. Abraham Church | كلیسای حضرت ابراهیم,christian place of worship,فردوسی,35.695975,51.414834,نزدیک رکورد OSM، نام متفاوت,0.497,meta;Overture,2c76dd39-415d-453e-8e4d-1169abf95f95
+St. Peter Evangelical Church | کلیسای انجیلی حضرت پطرس,christian place of worship,فردوسی,35.6919,51.4143,نزدیک رکورد OSM، نام متفاوت,0.632,meta;Overture,acee770c-5b94-4557-9cb6-1bd59adb680a
+Style Company,,فردوسی,35.7003659,51.4196849,نزدیک رکورد OSM، نام متفاوت,0.586,meta;Overture,ac607eef-4218-45a6-a602-e95823c83e4f
+Sweet Dream - رویای شیرین,cafe,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.628,meta;Overture,8eb65767-0b04-4b5f-a806-026a8278909c
+TBGYM,gym,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.714,meta;Overture,b1ea5b7a-83be-4670-9bb7-ed47f32f77b1
+Tabdealplatform,financial service,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.539,meta;Overture,10514cd9-88c3-440a-871f-03d44431aa59
+Tahran Büyükelçiliği İlköğretim Okulu,elementary school,فردوسی,35.6936921,51.4200086,نزدیک رکورد OSM، نام متفاوت,0.727,meta;Overture,cad18f07-f53c-4055-acde-4d2b6cfd130c
+Tamasha Cafe,cafe,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.537,meta;Overture,cc2cf37e-4981-472a-9fc6-d256a8090fdb
+Tan Avar orthotics and prosthetics clinic,disability services and support organization,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.681,meta;Overture,ba6d4b38-8b5b-419b-9445-5083ead84775
+TanpooshStore,clothing store,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.686,meta;Overture,b8f6bc68-43f5-49c2-9772-50a875c555c5
+Tavankar Company,electronic equipment supplier,فردوسی,35.6991357,51.4237189,نزدیک رکورد OSM، نام متفاوت,0.601,meta;Overture,e36b8853-b75b-4380-9c3f-9d0035e18388
+Technic_machine,industrial equipment manufacturer,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.658,meta;Overture,98967ea1-eeab-4045-b20b-00fc841c5564
+Techno Tahvieh | تکنو تهویه,furniture store,فردوسی,35.698565,51.425456,نزدیک رکورد OSM، نام متفاوت,0.379,meta;Overture,5720cf8c-4418-4ed2-a03e-508bf1186bff
+Tehran Ghadim Traditional Restaurant | سفره خانه سنتی طهران قدیم,persian restaurant,فردوسی,35.698842,51.41703,نزدیک رکورد OSM، نام متفاوت,0.468,meta;Overture,160c5e00-2847-4495-bfa2-1596390e93c9
+Tehran ICH Center | مرکز مطالعات میراث فرهنگی ناملموس,cultural center,فردوسی,35.6993127,51.4218973,نزدیک رکورد OSM، نام متفاوت,0.475,meta;Overture,501771bb-621e-4895-be0e-2296a223b8c4
+Tehran Laleh International Hotel,hotel,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.892,meta;Overture,f5422a69-42c0-4730-989d-f8466665fad5
+Tehran Respina Hotel,hotel,فردوسی,35.699211,51.4204625,نزدیک رکورد OSM، نام متفاوت,0.857,meta;Overture,e63212ae-b7de-475c-8c71-0fea32c78d7d
+"Tehran Twin Towers, Tower 1",real estate service,فردوسی,35.68878,51.41503,نزدیک رکورد OSM، نام متفاوت,0.683,meta;Overture,c1abdd8d-e2a9-4ee7-8982-e051a2cb45a2
+Tehran Urban & Suburban Railway Operation Co. | شرکت بهره برداری راه آهن شهری تهران و حومه,party and event planning,فردوسی,35.7011225,51.4132401,نزدیک رکورد OSM، نام متفاوت,0.446,meta;Overture,fa2f56b9-de86-4b71-9ea8-b11dbe203c68
+Tehran Vocational School | هنرستان پسرانه صنعتی تهران,school,فردوسی,35.6888514,51.4144599,نزدیک رکورد OSM، نام متفاوت,0.459,meta;Overture,a49b3c68-083a-41ae-a22d-f2e98e9167a0
+Terminal of freight transportation,,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.614,meta;Overture,9bb3cf62-8b1c-401d-adc8-d64263836301
+The National Jewelry Treasury,history museum,فردوسی,35.6937294,51.4195518,نزدیک رکورد OSM، نام متفاوت,0.85,Microsoft;Overture,01b1d5f0-4f04-4d33-a4ff-fcf28c14285c
+Toopkhaneh Square,historic site,فردوسی,35.6856656,51.4215486,نزدیک رکورد OSM، نام متفاوت,0.8,meta;Overture,e228b6ed-f51b-4497-8487-e451d92dcc3b
+Tooraj Alamuti/Esmaeili Alamouti,commercial industrial,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.523,meta;Overture,a329acd7-b08b-48a1-bbf1-4f0ec006efad
+Toushghanian Trading Firm,home goods store,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.558,meta;Overture,154b2993-e26f-4813-b284-e0d9d369ad11
+Towhid Prison,jail or prison,فردوسی,35.687039,51.418747,نزدیک رکورد OSM، نام متفاوت,0.769,meta;Overture,5143176f-30db-4b76-a9a6-f280cb6772b2
+Toyotacar-co,,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.841,meta;Overture,dc68948b-ffb9-4244-9f49-45b44f4d502c
+Travel Artin,travel service,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.568,meta;Overture,28d3e2a7-ec83-49c8-a2db-2514294170a0
+Travel agency in iran,tour operator,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.697,meta;Overture,b6a86597-c112-4c66-8589-9ebc51493fcd
+Treata Hospital,hospital,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.881,meta;Overture,549223d9-37ed-4560-ad3e-a6fb9dd35e63
+Turkish Embassy Residence,monument,فردوسی,35.6951044,51.420011,نزدیک رکورد OSM، نام متفاوت,0.605,meta;Overture,7fa87b56-9eef-4cfb-aaed-6e8efdca3b12
+Turkish Restaurant,turkish restaurant,فردوسی,35.69439,51.42151,نزدیک رکورد OSM، نام متفاوت,0.559,meta;Overture,3b050180-6393-4d11-a5a4-401385aa3e0a
+Unique Smile - دکتر لیلا عطایی - دندانپزشک,cosmetic dentistry,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.647,meta;Overture,fddda709-798b-4dab-8984-aea3945376dd
+Uyku Bedding,mattress store,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.549,meta;Overture,dd19d10f-a240-434a-b2a0-b7a25e900ad8
+V.I.P Golestan Gym,gym,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.905,meta;Overture,b8ae2fe6-0def-4f11-91bb-7841937d1d95
+Vazin Teb Mandegar,health care,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.551,meta;Overture,4475dfd1-1eb4-4edd-8f7c-434d82ac14b8
+VisaSmart Migration Services Tehran,immigration law,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.546,meta;Overture,afd3454c-d575-4fb0-8939-8a914f306728
+Vista Technology,advertising agency,فردوسی,35.6952427,51.4121532,نزدیک رکورد OSM، نام متفاوت,0.664,meta;Overture,829b1b4c-16fa-4f23-93aa-c0c699a4e303
+Vista art Gallery,art gallery,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.864,meta;Overture,2d3e1d98-ae6d-4b90-a5b9-0646622d3458
+Yas Leather,shopping,فردوسی,35.6982004,51.4186088,نزدیک رکورد OSM، نام متفاوت,0.542,meta;Overture,5611ebb8-0d58-47a4-a387-ec7772faa52d
+Younes Sadeghi,attorney or law firm,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.593,meta;Overture,59d7ef67-7137-4a84-8493-198d25bcc172
+Zafaranieh,real estate agent,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.703,meta;Overture,c1816e44-b5c1-4a13-a827-a028f960cae3
+Zava Boutique,clothing store,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.295,meta;Overture,e4b73c69-3e47-417c-94fb-44460ae6ef46
+Zeitoon Restaurant | رستوران زیتون,persian restaurant,فردوسی,35.68823,51.41954,نزدیک رکورد OSM، نام متفاوت,0.508,meta;Overture,c629065d-8d16-46e3-81d4-23408b092afb
+digmayatejarat,professional service,فردوسی,35.6977864,51.423878,نزدیک رکورد OSM، نام متفاوت,0.632,meta;Overture,17f0575b-a189-4f04-bbff-67e75ab2deec
+jamhospitalipd,health care,فردوسی,35.68877,51.41503,نزدیک رکورد OSM، نام متفاوت,0.595,meta;Overture,fa492cff-2a23-42bd-b260-78f2122006c0
+sazforoosh,musical instrument store,فردوسی,35.695319,51.4126594,نزدیک رکورد OSM، نام متفاوت,0.744,meta;Overture,398b18ea-829f-4a53-8063-0927ee912ef5
+wadi.iran,youth organization,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.536,meta;Overture,33f116fd-ba5a-4ede-bb99-a047ecaaa947
+yasin_dabestan,school,فردوسی,35.6961011,51.4230995,نزدیک رکورد OSM، نام متفاوت,0.597,meta;Overture,3084a580-291a-495d-b19a-40429823986a
+|پژوهشگاه میراث فرهنگی و گردشگری گردشگری| Cultural and Tourism research center,cultural center,فردوسی,35.6872797,51.4137936,نزدیک رکورد OSM، نام متفاوت,0.46,meta;Overture,9c5ba767-d51f-4164-b73a-2a1ba158127e
+Թեհրանի Թեմի Առաջնորդարան - Tehran Prelacy,christian place of worship,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.627,meta;Overture,4f581ce0-9d3a-49b2-82af-0f54cd2f2975
+آب میوه و بستنی پالیزنو | Palizno juice bar,smoothie juice bar,فردوسی,35.693974,51.42186,نزدیک رکورد OSM، نام متفاوت,0.319,meta;Overture,ae333cc2-a0f6-49ab-91b4-9868e29dc869
+آتشکده آدوریان تهران,christian place of worship,فردوسی,35.6956898,51.4139884,نزدیک رکورد OSM، نام متفاوت,0.27,meta;Overture,fe5282fc-4740-4f8f-91bd-829d8324775f
+آرایشگاه زنانه تیریژ,beauty salon,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.545,meta;Overture,dcd8b4ee-90b9-4a75-af94-81788ba557df
+آموزشگاه حریق,fire protection service,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.833,meta;Overture,c8187550-f435-432a-9ee6-f275d100e4a8
+آموزشگاه موسیقی ناقوس,music school,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.618,meta;Overture,771124de-ad42-4323-8118-088cc7f69db6
+آژانس هواپيمايي طاها - Taha Travel Agency,travel service,فردوسی,35.6905415,51.411026,نزدیک رکورد OSM، نام متفاوت,0.385,meta;Overture,d6ecbca7-b378-49b8-beed-d86a7eef4e21
+ابزار ماركت,shopping,فردوسی,35.6872439,51.4117487,نزدیک رکورد OSM، نام متفاوت,0.642,meta;Overture,e03324a0-e221-4f90-b6d7-859d1d9eaf38
+ابزار و یراق توسن,industrial company,فردوسی,35.6869124,51.4126897,نزدیک رکورد OSM، نام متفاوت,0.587,meta;Overture,245eedb2-7d68-4c3d-91ad-e7a951011f34
+استخر چهارفصل بانوان Block Blue,swimming pool,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.521,meta;Overture,7f0f1bf7-b5bd-47ad-81bb-2fc6ad3a009a
+اسکیت پارک,stadium arena,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.372,meta;Overture,e1533517-ee3a-477a-a914-ca2336ce5d91
+السیاحة الطبیة حیاة,fertility clinic,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.613,meta;Overture,4d66747c-79b8-4cd4-883a-fd706c222037
+الكتريكى كاشانى. تأسيس ١٣٥٢,shopping,فردوسی,35.6978348,51.4235097,نزدیک رکورد OSM، نام متفاوت,0.644,meta;Overture,7d5677b1-8efa-48c1-b304-c2248568ac93
+اميرفرهاد حنيف زادگان,attorney or law firm,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.542,meta;Overture,3398b4ea-d9e0-4178-9f7e-276cca9eca0c
+انجمن زرتشتين تهران,social or community service,فردوسی,35.695895,51.414289,نزدیک رکورد OSM، نام متفاوت,0.327,meta;Overture,3ff82df6-36d9-427a-8749-cccae1a9504c
+اپتیک امیر,eyewear store,فردوسی,35.695595,51.413406,نزدیک رکورد OSM، نام متفاوت,0.385,meta;Overture,e64c3579-4aba-40bf-95d9-0cb09178e6b3
+بازار ابزار و يراق,professional service,فردوسی,35.685918,51.413046,نزدیک رکورد OSM، نام متفاوت,0.371,meta;Overture,fb482498-135e-4f6c-8e33-64aac756e7a3
+بازار چرم تمدن,shopping mall,فردوسی,35.700462,51.419003,نزدیک رکورد OSM، نام متفاوت,0.533,meta;Overture,8d5ef70c-5cd6-4c6f-8163-bb8dd1f7f496
+بازار کامپیوتر رضا,electronics store,فردوسی,35.6947812,51.4163776,نزدیک رکورد OSM، نام متفاوت,0.598,meta;Overture,0018c8e9-9be8-4e59-a74c-107d36dac0a0
+باشگاه بدنسازى دنياى قدرت-Power World,gym,فردوسی,35.698514,51.4182941,نزدیک رکورد OSM، نام متفاوت,0.632,meta;Overture,c4d19c9e-beba-414e-967e-1c139f5f93e7
+باغ سپه سالار,shoe store,فردوسی,35.6941621,51.4238905,نزدیک رکورد OSM، نام متفاوت,0.663,meta;Overture,be0764d1-0e32-4686-850c-89922a6a407c
+بانک تجارت شعبه سعدی شمالی Tejarat babk,bank or credit union,فردوسی,35.6998832,51.4233736,نزدیک رکورد OSM، نام متفاوت,0.364,meta;Overture,476eb57e-26fe-422b-a623-def8b3fc7881
+برنا نیرو کاران - Bornika,,فردوسی,35.6898577,51.4185047,نزدیک رکورد OSM، نام متفاوت,0.558,meta;Overture,89a09ddc-e67a-4edc-bf0c-352a8d25bbc5
+بیمه سرمد,insurance agency,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.365,meta;Overture,dfa0ed56-0c74-4fab-b9be-634d76ec2a74
+تالار امام حسين - بيمارستان سينا,medical school,فردوسی,35.6864196,51.4142628,نزدیک رکورد OSM، نام متفاوت,0.303,meta;Overture,ffc77073-e9d9-40e7-9974-6f7e096756e5
+جاده ابریشم رایانه,computer hardware company,فردوسی,35.69439,51.42151,نزدیک رکورد OSM، نام متفاوت,0.544,meta;Overture,b75891fe-38ed-45e2-aa2f-f6c75f962589
+جشنگاه خسروی|Khosravi,party and event planning,فردوسی,35.6959592,51.4137731,نزدیک رکورد OSM، نام متفاوت,0.419,meta;Overture,1f976243-5a14-4002-99dd-a0de04e0796b
+جمهوری، چارسو,movie theater,فردوسی,35.694717,51.412422,نزدیک رکورد OSM، نام متفاوت,0.431,meta;Overture,d903c427-99d9-4a1e-9e18-0bbaa95e691d
+جنرال تولز,,فردوسی,35.69439,51.42151,نزدیک رکورد OSM، نام متفاوت,0.586,meta;Overture,fe7c1348-43e9-44f0-b701-7d224168eb0a
+خانه صادق هدایت,historic site,فردوسی,35.6995172,51.4245749,تکراری با OSM,0.318,meta;Overture,a6d5dc26-c864-45a5-88df-e197cbfbdfff
+خانه هوشنگ ابتهاج,historic site,فردوسی,35.7000194,51.4205287,نزدیک رکورد OSM، نام متفاوت,0.421,meta;Overture,3a73fc6e-6b61-4c17-8791-4af18d56cc6d
+دارالترجمه رسمی رنسانسRenaissance Translation,translating and interpreting service,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.393,meta;Overture,50a37145-f511-4d03-b880-a375aeeafee9
+دكتر نازيلا نوري متخصص و جراح بيماريهاي زنان ، زايمان و نازايي,doctors office,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.755,meta;Overture,9c2d81e3-ab5d-45bc-83e8-24eed4bdd1ed
+دلفیناریوم برج میلاد تهران,arts and entertainment,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.646,meta;Overture,f5bf312b-09dd-44ff-b4fe-a8762dba696b
+دندانپزشکی دکتر عظیمی Doctor Azimi Dentistry,dental clinic,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.302,meta;Overture,2c7a15b1-47b2-4686-8871-7de7235f4724
+دکتر شبنم شریفی میلانی - متخصص دندانپزشکی زیبایی و ترمیمی,cosmetic dentistry,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.585,meta;Overture,76f66d6d-bef7-422d-bd3b-3d332ff6c787
+"دکتر علیرضا خدیوی، متخصص ارتودنسی - Dr. Khadivi, Orthodontist",dental clinic,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.746,meta;Overture,6aa656e1-bc71-4dcf-8a70-1998b7f67272
+دیزنی لند,arcade,فردوسی,35.700325,51.419594,نزدیک رکورد OSM، نام متفاوت,0.455,meta;Overture,e27c3abf-620d-4ed6-b4f2-4bf9b49d05a8
+رامیان,public fountain,فردوسی,35.69439,51.42151,نزدیک رکورد OSM، نام متفاوت,0.594,meta;Overture,ae31242f-f7e1-4e60-a7f3-5a1e5773dba4
+رداستار الکترونیک,home security,فردوسی,35.6949726,51.412518,نزدیک رکورد OSM، نام متفاوت,0.578,meta;Overture,a47cf3b8-1bb5-4c9d-ba8b-c409bdd893f0
+ردیاب دلتا,,فردوسی,35.6952536,51.4122123,نزدیک رکورد OSM، نام متفاوت,0.694,meta;Overture,bb04a4b7-a83d-4d86-b580-e72095076fff
+رستوران اختياري,fish and chips restaurant,فردوسی,35.693369,51.423547,نزدیک رکورد OSM، نام متفاوت,0.316,meta;Overture,e7b8b842-78bb-4d7f-83da-793f01e1982d
+رستوران ترکیه ای تبریز,turkish restaurant,فردوسی,35.700253,51.419662,نزدیک رکورد OSM، نام متفاوت,0.315,meta;Overture,c3cdccc6-b298-4e24-9e0b-a38600e2fdd6
+رستوران زیرزمین,indian restaurant,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.338,meta;Overture,ffdc3f50-d9a1-4e60-bddb-69aa4b5e4552
+رستوران سنتي ترمه,buffet restaurant,فردوسی,35.6880186,51.4193329,نزدیک رکورد OSM، نام متفاوت,0.58,meta;Overture,f34ecde5-b8fa-4f51-900e-b3f82c04bc9c
+رستوران مانو/Mano Food,pizza restaurant,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.579,meta;Overture,315b9388-61bb-4761-a9c5-26193f5dce66
+رستوران نیـمـکـت,restaurant,فردوسی,35.69392,51.42131,نزدیک رکورد OSM، نام متفاوت,0.254,meta;Overture,6b5a8ea8-10db-472d-ad9c-8d667d083761
+رضا لقمه,sandwich shop,فردوسی,35.69593,51.414364,تکراری با OSM,0.411,meta;Overture,59723f96-a531-4e72-9397-41ccba455d62
+ره نگار  - Rahnegar Co,party and event planning,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.584,meta;Overture,926868e5-cde8-4357-825a-7bfcd7cef4c5
+رولت کباب,doner kebab restaurant,فردوسی,35.693871,51.41424,نزدیک رکورد OSM، نام متفاوت,0.529,meta;Overture,bbe33149-808f-4c1a-91aa-0fce50c29a1e
+ساختمان شماره ۳ وزارت امور خارجه,government office,فردوسی,35.6859808,51.4165334,نزدیک رکورد OSM، نام متفاوت,0.461,meta;Overture,d5acf9c5-4d61-42be-b3b5-129a0638af64
+ساختمان مرکزی بانک ملی,government office,فردوسی,35.691967,51.419346,نزدیک رکورد OSM، نام متفاوت,0.43,meta;Overture,7028d64f-0e89-4152-806e-43d9dabf6bc8
+سازمان صدا و سیمای جمهوری اسلامی ایران,government office,فردوسی,35.686221,51.4193684,نزدیک رکورد OSM، نام متفاوت,0.584,meta;Overture,d149abe6-38e9-41ee-9d1e-049e80b6628d
+سالن زیبایی فرزانه فرح پور,beauty salon,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.671,meta;Overture,bf1bebf3-1540-4566-927e-be1fe050cc5d
+سالن پیرایش آس as barber,beauty salon,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.598,meta;Overture,ed317762-7e4c-4c89-81e7-edac36cb5ee2
+سالن چهارسو,art gallery,فردوسی,35.6912107,51.4186424,نزدیک رکورد OSM، نام متفاوت,0.535,meta;Overture,f4160049-5457-42f1-8199-40c9c24e2deb
+سامانه فناوری فرتاک,hardware store,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.75,meta;Overture,a1409f17-6b0f-422f-833a-fc409f7e293b
+سـفـره خـانه شـب های لاله زار,restaurant,فردوسی,35.7015045,51.4241341,نزدیک رکورد OSM، نام متفاوت,0.532,meta;Overture,83ba1280-d3de-418c-b50b-2d8558c4e049
+سفارت ترکیه,embassy,فردوسی,35.6940088,51.4199792,تکراری با OSM,0.861,meta;Overture,b8a36e1c-8dbb-4348-b446-f53bd1baf4e0
+سفارت کبرای جمهوری اسلامی افغانستان در ایران_تهران,government office,فردوسی,35.6960996,51.4231,نزدیک رکورد OSM، نام متفاوت,0.527,meta;Overture,dd48b380-6aa4-4965-8874-59d9c19aaef8
+سفره خانه سنتی خاتون,food and drink,فردوسی,35.6945282,51.4185905,نزدیک رکورد OSM، نام متفاوت,0.316,meta;Overture,9cb2b2cf-d360-4cd5-bfe0-52af64147941
+سپاهان الکتریک,industrial equipment manufacturer,فردوسی,35.7002962,51.4229465,نزدیک رکورد OSM، نام متفاوت,0.578,meta;Overture,0c1a47af-37c8-4152-9921-6af121462c14
+شركت فن آوران تهويه پيام -پمپ ليو,,فردوسی,35.697903,51.425444,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,63b6821c-cc53-49ac-9247-6af890ec047e
+شرکت تجهیز اندیش کاسپین,,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.68,meta;Overture,660d16d8-903d-4aa4-8820-28aadb5785a2
+شرکت مهندسی اهتمام,party and event planning,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.746,meta;Overture,729459fc-f7ec-4385-949c-2f684c51c047
+شمعدان سنتر,professional service,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.535,meta;Overture,b406c7f7-4e92-4680-9e3a-1918c812678b
+صرافي استانبول /istanbul doviz,betting center,فردوسی,35.6947508,51.4202081,نزدیک رکورد OSM، نام متفاوت,0.378,meta;Overture,7093107f-7033-4577-81c8-82e5696b23ca
+صفحه رسمي چرم بهپوشان,shopping,فردوسی,35.7008748,51.4192207,نزدیک رکورد OSM، نام متفاوت,0.502,meta;Overture,f7142643-1be3-4115-be0c-3d215289356f
+صنايع چوب بادوام,furniture store,فردوسی,35.699638,51.423758,نزدیک رکورد OSM، نام متفاوت,0.383,meta;Overture,473a9f5e-f5a4-487d-af4a-38db7140aad7
+عشق یعنی,b2b advertising and marketing service,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.377,meta;Overture,4311f4ea-250b-4faf-b235-013158d0f183
+عصربازی,shopping,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.533,meta;Overture,0771dcbb-f601-4848-8c87-fdad6e4b4856
+عمارت مشيرالدوله,history museum,فردوسی,35.696634,51.422761,نزدیک رکورد OSM، نام متفاوت,0.457,meta;Overture,26ca32f7-affb-458b-a3e7-aebfc8a4c018
+عمارت کوشک,historic site,فردوسی,35.6993528,51.4199341,نزدیک رکورد OSM، نام متفاوت,0.503,meta;Overture,f17ae90d-4814-4e79-82c9-c7caeb011172
+عینک آرمین,eyewear store,فردوسی,35.69609,51.41306,نزدیک رکورد OSM، نام متفاوت,0.321,meta;Overture,f250b903-2719-4d84-bdef-68137aca0b78
+فاطمی,health care,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.509,meta;Overture,f88345fb-34cc-45c5-ace3-e74966912bc8
+فروش خودرو,auto dealer,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.524,meta;Overture,65054dd9-ef9c-4aaa-8395-d52878c58bd1
+فروشگاه آسانترافیک عرضه کننده بهترین دوچرخه ها ولوازم دوچرخه سواری,bike store,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.511,meta;Overture,f0440897-30a7-4ed7-b5a5-5688b9e84fc9
+فروشگاه ابزار سازه فلزی,shopping,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.842,meta;Overture,ffe40d83-a213-41bf-8303-272bd8fb2ff0
+فروشگاه اینترنتی جانبی چارسو,mobile phone store,فردوسی,35.6947395,51.4123924,نزدیک رکورد OSM، نام متفاوت,0.217,meta;Overture,d8a4ddd4-a452-4095-952c-7618efa8e85b
+فروشگاه دی جی لند  DGland,electronics store,فردوسی,35.695,51.41231,نزدیک رکورد OSM، نام متفاوت,0.475,meta;Overture,0858d6b8-3868-440e-bd11-a8111886eb05
+فروشگاه دیزیبن (diziben shop),hardware store,فردوسی,35.686287,51.414163,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,75c01140-276f-44ce-ae84-550ff633c85d
+فروشگاه لیماک,shopping,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.773,meta;Overture,31f2cef8-3cf8-4c3f-9ef6-95535bc32bb2
+فروشگاه مهر نامی استامپ  Nami Stamp,shopping,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.537,meta;Overture,54fc1e34-96c2-4d7e-aaf7-5ebbefe08ce1
+فست فود پیانو,restaurant,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.597,meta;Overture,bcdff757-738e-4594-b3d7-b7070efe0d1f
+فست فود ۸و۷,fast food restaurant,فردوسی,35.695026,51.41998,نزدیک رکورد OSM، نام متفاوت,0.273,meta;Overture,62ef67e8-c454-4990-a5b7-47a11a0a7bc8
+قهوه دنيز,coffee shop,فردوسی,35.692016,51.420114,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,b6d718a8-6725-4ff8-91d3-0136e4a52a1f
+كافه دنج,cafe,فردوسی,35.699869,51.419309,نزدیک رکورد OSM، نام متفاوت,0.459,meta;Overture,465de6f0-253c-4026-b9da-a2a8a5ef7c22
+كافه هـ فردوسي,cafe,فردوسی,35.6998693,51.4193094,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,5111c8ab-ff3e-4f45-9776-e16bbb853ed5
+كباب باباكمال,restaurant,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.52,meta;Overture,38e1e1a0-d5fc-4cfc-bc3d-431b3b5c37bd
+للسياحة الطبية و السفر ir4t,health care,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.608,meta;Overture,6dea6960-68fd-40e7-a7d0-da830bbf5012
+لیون کامپیوتر,computer store,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.764,meta;Overture,c17e3f99-1140-4541-a141-210ca8a283f6
+مبلمان تخت خوابشو بادوام,furniture store,فردوسی,35.6995469,51.4222383,نزدیک رکورد OSM، نام متفاوت,0.623,meta;Overture,248badb2-970d-47fc-9659-f17dedf89953
+متخصص ارتودنسی - دکتر فرهاد گرجی دوز,orthodontics,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.733,meta;Overture,c66492b3-2131-4f8b-8dde-729b116e39fb
+مجتمع تجاري پروانه,flowers and gifts store,فردوسی,35.6939363,51.4218251,تکراری با OSM,0.383,meta;Overture,88be64aa-9c5c-4ee0-8f89-5a84670cd444
+مجموعه گیربکس اتوماتیک برتر,automotive repair,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.768,meta;Overture,21899839-d815-4307-b721-a3a61d0fef68
+مجموعهٔ فرهنگی سرچشمه  Sarcheshmeh Cultural Complex,community and government,فردوسی,35.696797,51.4218125,نزدیک رکورد OSM، نام متفاوت,0.604,meta;Overture,23bd174d-7afc-4399-8cf2-ef21a46fdcea
+مرکز اصلی هایفوتراپی,naturopathic medicine,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.721,meta;Overture,fec432eb-2e47-4e50-9272-b41741f3459c
+مرکز تجربه زندگی Experiential Life Center,counseling,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.51,meta;Overture,56778fea-c86d-4c28-9fc1-89b70cef8536
+مستر چرم,department store,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.631,meta;Overture,606ccc9a-f233-46ed-98a6-07b385794be6
+مشاوران آی تی برتر,information technology company,فردوسی,35.6994335,51.4182374,نزدیک رکورد OSM، نام متفاوت,0.161,meta;Overture,8e7fcd77-05e4-4ee0-9b59-ccf958f05495
+مطب دندانپزشکی دکتر مستوری,family practice,فردوسی,35.6961011,51.4230995,نزدیک رکورد OSM، نام متفاوت,0.57,meta;Overture,64cef6fb-5f7b-4fa6-a482-06a873e1b8e2
+موزه اسقف آرداک مانوکیان | Artak Manookian Museum,museum,فردوسی,35.695923,51.414974,نزدیک رکورد OSM، نام متفاوت,0.433,meta;Overture,f1980de5-4990-493f-a899-321eaa70c141
+موزه بانک سپه,museum,فردوسی,35.686012,51.41999,نزدیک رکورد OSM، نام متفاوت,0.428,meta;Overture,f837e276-9e16-40fa-a318-17a6f497deb8
+موزه عروسک‌ و فرهنگ ایران,art museum,فردوسی,35.70125,51.425743,نزدیک رکورد OSM، نام متفاوت,0.744,meta;Overture,cecaec0c-606e-425b-a27a-9e80e94511f1
+موزه مردم شناسی ارامنه,history museum,فردوسی,35.6959843,51.4144292,نزدیک رکورد OSM، نام متفاوت,0.464,meta;Overture,8ae930d2-ff71-4ab0-b368-c1b69c8034e9
+موزه پمپ بنزین دروازه دولت,history museum,فردوسی,35.701128,51.425903,نزدیک رکورد OSM، نام متفاوت,0.454,meta;Overture,88fc4824-757d-4c7c-bd4b-296dd8eb5ff6
+موسسه خدمات حسابداری محاسبان تلاشگر خبره,,فردوسی,35.68877,51.41503,نزدیک رکورد OSM، نام متفاوت,0.602,meta;Overture,0cb50aad-e747-462d-b721-3c1f565a69aa
+ميخ و چاشني,,فردوسی,35.6890248,51.4117355,نزدیک رکورد OSM، نام متفاوت,0.616,meta;Overture,4c668eff-6ede-4504-8b2e-4e07914e6b0c
+میدان توپخانه    Artillery Square,public plaza,فردوسی,35.68571,51.420883,نزدیک رکورد OSM، نام متفاوت,0.541,meta;Overture,2642f901-d97d-4d5a-b75f-dd8e58adc21c
+مینیاتور Miniature,womens clothing store,فردوسی,35.68877,51.41503,نزدیک رکورد OSM، نام متفاوت,0.386,meta;Overture,58d757bf-f416-4008-bb38-f49f029beddb
+ناوبران,travel service,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.524,meta;Overture,f30b282a-9ce6-49de-b5cb-10120744c2b2
+نمایندگی ظهیری سروری بیمه پارسیان,insurance agency,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.68,meta;Overture,3b3b3fb3-d472-4c30-aec4-807822a4a7d5
+هتل مرکزی|hotel markazi,hotel,فردوسی,35.6955935,51.4235922,نزدیک رکورد OSM، نام متفاوت,0.593,meta;Overture,f27948c7-07e2-40a5-a50b-dd6a5b2d163f
+هلدینگ ستاره آبی دریا,shipping center,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.568,meta;Overture,68c62507-ebe2-4da1-a8bc-c147b30be501
+همراه سیکلت جهان,motorcycle manufacturer,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.625,meta;Overture,7df9a8a7-c112-4ba2-80bf-49e09a8cbeb8
+هوما HUMA,information technology company,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.568,meta;Overture,dbd44da1-fbe5-4589-9cea-4cb1d54d7fba
+وزات بهداشت، درمان و آموزش پزشكى,real estate service,فردوسی,35.6948948,51.412005,نزدیک رکورد OSM، نام متفاوت,0.311,meta;Overture,7b902c3d-cc5b-4525-838c-4d8f1245cf16
+ٰVenus Safety,industrial equipment manufacturer,فردوسی,35.6861178,51.4109691,نزدیک رکورد OSM، نام متفاوت,0.38,meta;Overture,247e1172-2123-42e9-a468-6a207827ee87
+پاساژ سعید,party and event planning,فردوسی,35.69744,51.414204,نزدیک رکورد OSM، نام متفاوت,0.434,meta;Overture,6e4d5d7c-f47f-45ba-ab44-848edbaebb1c
+پاساژ سه دهنه,fabric store,فردوسی,35.6927451,51.4235959,نزدیک رکورد OSM، نام متفاوت,0.376,meta;Overture,3b0ea72a-ec10-4921-a66e-f2b1d2f5384e
+پاساژ مشیری | Moshiri Mall,electronics store,فردوسی,35.69812,51.423824,نزدیک رکورد OSM، نام متفاوت,0.348,meta;Overture,1d7e651a-ab48-4dd7-b910-87d16aa81b4c
+پاساژ کمپانی,womens clothing store,فردوسی,35.694077,51.421333,نزدیک رکورد OSM، نام متفاوت,0.507,meta;Overture,f1ae4dbc-d9e1-4d09-934a-eac88f256bfe
+پخشه,shopping,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.636,meta;Overture,5ad17310-d4ef-4b37-b38f-ea9329b8903f
+پرديس علم و فناوري,campus building,فردوسی,35.696675,51.415036,نزدیک رکورد OSM، نام متفاوت,0.852,meta;Overture,6658d464-e510-427d-86a5-c805cea792c0
+چایخانه استامبول,tea room,فردوسی,35.6945002,51.4210362,نزدیک رکورد OSM، نام متفاوت,0.531,meta;Overture,58f6dfea-af91-4363-889e-0812f73cab23
+چرچیل,mens clothing store,فردوسی,35.6962687,51.4175045,نزدیک رکورد OSM، نام متفاوت,0.547,meta;Overture,4656fe50-0990-4cf4-a4e2-01e29e060e65
+چهارراه استانبول Crossroads Istanbul,cafe,فردوسی,35.694477,51.419716,نزدیک رکورد OSM، نام متفاوت,0.589,meta;Overture,8d0c9980-c86a-4668-b61c-68e720abfb86
+چهارسو,financial service,فردوسی,35.69439,51.42151,نزدیک رکورد OSM، نام متفاوت,0.409,meta;Overture,eb8bf399-eaea-403b-b4b2-2486c16d185a
+کارخانجات تولیدی و بازرگانی روزا,,فردوسی,35.6866554,51.4107941,نزدیک رکورد OSM، نام متفاوت,0.543,meta;Overture,d0208e9b-22af-495c-851b-4f7d6d94bd07
+کارخانه آرگو,manufacturer,فردوسی,35.69924,51.421543,نزدیک رکورد OSM، نام متفاوت,0.528,meta;Overture,d1cc15d7-d0ba-4e67-a9d1-140b11e08c52
+کارگزاری بورس بانک ملی شعبه بانک ملی مرکزی,bank or credit union,فردوسی,35.693092,51.419727,نزدیک رکورد OSM، نام متفاوت,0.319,meta;Overture,2d596ac6-67b8-4823-91f9-1af741c854e9
+کافه سهیلا,hookah bar,فردوسی,35.694332,51.42327,نزدیک رکورد OSM، نام متفاوت,0.414,meta;Overture,3713667b-8cdf-4f53-b772-53dc2d3a0765
+کلیسای خلیفه گری ارامنه کاتولیک ایران,real estate service,فردوسی,35.7012112,51.4144856,نزدیک رکورد OSM، نام متفاوت,0.367,meta;Overture,7697556e-2d24-492a-bee5-20d229efadb7
+کلیسای گریگور مقدس,christian place of worship,فردوسی,35.700222,51.4136142,نزدیک رکورد OSM، نام متفاوت,0.536,meta;Overture,f681ae37-106e-41ba-80a7-f7de8fda3012
+کلینیک آسمان,doctors office,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.578,meta;Overture,c5bf391a-4274-460e-b3b5-08cc6175e551
+کلینیک تخصصی مغز و اعصاب دکتر معروفی  Dr Maroufi Neurology Clinic,neurology,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.556,meta;Overture,66a18598-0075-4056-8ced-729e99052fde
+کلینیک دندانپزشکی ایده آل,dental clinic,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.764,meta;Overture,c42bf86d-3ba7-404b-9497-a92193cbc583
+کلینیک دندانپزشکی بیمارستان بهمن,dental clinic,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.602,meta;Overture,f67bb1a2-4446-4699-9b9f-ba55d76a2ae0
+کلینیک دندانپزشکی کانسپتا,dental clinic,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.927,meta;Overture,828347b1-4c1e-48cd-9a1e-f91040ce122e
+کلینیک دندانپزشکی کریستال,dental clinic,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.714,meta;Overture,e4957f93-dc52-4454-b8a9-061358c6ce22
+کنیسه حیم,jewish place of worship,فردوسی,35.6929344,51.413235,نزدیک رکورد OSM، نام متفاوت,0.394,meta;Overture,3c65bca6-c6fe-4d56-b1b9-1a3323a538a9
+کورش اسپرت,shopping,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.547,meta;Overture,9e7728bc-314d-47ee-8a9f-73d93a0b30f9
+کوچه کیخسرو شاهرخ,public plaza,فردوسی,35.6953223,51.4129069,نزدیک رکورد OSM، نام متفاوت,0.454,meta;Overture,f1210d2c-7415-4ae3-8869-9930446da913
+کوچولو موچولو,toy store,فردوسی,35.6947106,51.418205,نزدیک رکورد OSM، نام متفاوت,0.333,meta;Overture,6e622eab-d904-4777-b818-e01d771e5e92
+گالرى پيانو دسلو,musical instrument store,فردوسی,35.6961,51.4231,نزدیک رکورد OSM، نام متفاوت,0.756,meta;Overture,b8b58ba5-59ca-4044-a3b7-2e84a24e5adf
+گالری گل کار,arts crafts and hobby store,فردوسی,35.6925966,51.414219,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,e41f92ef-2cad-4e86-a6b1-cbdacead70c1
+گروه معماری آرامش - Aramesh Architecture Group,interior design,فردوسی,35.6900512,51.4154564,نزدیک رکورد OSM، نام متفاوت,0.552,meta;Overture,9799710a-99aa-416b-a705-02a9dee477ac
+گلستان شعر و ادب,college university,فردوسی,35.68878,51.41503,نزدیک رکورد OSM، نام متفاوت,0.308,meta;Overture,eee8fa9b-d7b7-4c31-9097-5859dd24e816
+Bah Bah Zoolbia & Bamieh Shop | زولبیا و بامیه سرای به به,dessert shop,قیام,35.6698635,51.436666,نزدیک رکورد OSM، نام متفاوت,0.48,meta;Overture,51760bbc-b5d1-4989-8a27-6be220f66467
+Sevom-e-Shaban Hospital,hospital,قیام,35.6722434,51.4404834,نزدیک رکورد OSM، نام متفاوت,0.551,meta;Overture,742b3854-feb7-4521-88dd-997f3775e23a
+Zarnaz Gold,professional service,قیام,35.6683142,51.4393616,جدید,0.094,meta;Overture,972eca05-3233-46e9-81c2-c062d4f2cb1c
+حسینیه انصار الحسین علیه السلام,cultural center,قیام,35.673987,51.439461,نزدیک رکورد OSM، نام متفاوت,0.519,meta;Overture,b0e4bd59-7c71-4ad1-b579-06dd58245118
+Electrical goods Pourahmadi,electronics store,لاله‌زار,35.6912155,51.4225911,نزدیک رکورد OSM، نام متفاوت,0.727,meta;Overture,5adb3c42-bc01-47f3-b8ea-4b160301bdeb
+Ettehadiyeh Historical House,historic site,لاله‌زار,35.690894,51.42129,نزدیک رکورد OSM، نام متفاوت,0.712,meta;Overture,abde45c1-a88f-4312-b968-3d060013f207
+Khatoon Restaurant & Coffeeshop,persian restaurant,لاله‌زار,35.6880191,51.4202052,نزدیک رکورد OSM، نام متفاوت,0.552,meta;Overture,27c3ae63-9aba-492e-9cba-c7830c03d849
+Mountain_ir,rock climbing spot,لاله‌زار,35.6884646,51.4196265,نزدیک رکورد OSM، نام متفاوت,0.675,meta;Overture,a6cf9fe6-e982-4d18-9d06-88ca6c360bb2
+Part,electronics store,لاله‌زار,35.6899145,51.4229773,نزدیک رکورد OSM، نام متفاوت,0.204,meta;Overture,6c1736f5-023a-4da1-b3c0-93b8d8bc7fa5
+Tehran Central Hostel,hotel,لاله‌زار,35.687577,51.420949,نزدیک رکورد OSM، نام متفاوت,0.522,meta;Overture,97625aef-2f8e-4b45-9572-7bfbb178647d
+iraniancabletray,shopping,لاله‌زار,35.6899515,51.4225737,نزدیک رکورد OSM، نام متفاوت,0.599,meta;Overture,df300139-0409-4c22-a866-9a1b56e64254
+lalezare.ir,lighting store,لاله‌زار,35.6918998,51.4229764,نزدیک رکورد OSM، نام متفاوت,0.632,meta;Overture,ba43deea-5069-46a9-87a0-e54a49749412
+الکتروکارینا | تولید و پخش لوازم برق صنعتی,electronics store,لاله‌زار,35.687735,51.4225967,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,95719108-5ebb-47f6-9e35-a27a8dcbac08
+تئاتر تهران | Tehran Theatre,performing arts venue,لاله‌زار,35.6903243,51.4226978,نزدیک رکورد OSM، نام متفاوت,0.54,meta;Overture,dbb9b85a-f13d-45b5-9f09-1aaf7c5c8523
+دیدنی ها,antique store,لاله‌زار,35.686899,51.421763,نزدیک رکورد OSM، نام متفاوت,0.315,meta;Overture,2dee7318-9198-42a6-b20e-cdf85982135f
+سینما ایران,movie theater,لاله‌زار,35.691895,51.423058,نزدیک رکورد OSM، نام متفاوت,0.396,meta;Overture,4f8159d0-0ae2-4ee3-b612-f29d2e208aff
+لاله زار کالا,delicatessen,لاله‌زار,35.6884809,51.4223886,نزدیک رکورد OSM، نام متفاوت,0.588,meta;Overture,c3292fd1-f5a9-4add-9ec2-4d03933a4778
+پاساژ حضرت ابوالفضل,shopping mall,لاله‌زار,35.6869007,51.4217487,نزدیک رکورد OSM، نام متفاوت,0.385,meta;Overture,c1220dcf-28a3-456d-a513-152cd23a4160
+Ardestani St. | خیابان اردستانی,grocery store,مولوی,35.6670176,51.4265417,نزدیک رکورد OSM، نام متفاوت,0.411,meta;Overture,7cd46521-5670-41f0-bf84-939a5a52700e
+Imamzadeh Seyed Esmaeil | امامزاده سید اسماعیل,christian place of worship,مولوی,35.6717087,51.4285717,نزدیک رکورد OSM، نام متفاوت,0.595,meta;Overture,cf0c0fd0-3ce8-4360-99c8-c9f3066e5d6f
+Khanat Caravanserai,historic site,مولوی,35.6670334,51.4300279,نزدیک رکورد OSM، نام متفاوت,0.524,meta;Overture,8dff767d-1276-448d-8cc6-6dab8d62c4f9
+Khanat Traditional Restaurant | سفره خانه سنتی و كاروانسرای خانات,persian restaurant,مولوی,35.6671862,51.4297149,نزدیک رکورد OSM، نام متفاوت,0.457,meta;Overture,49bfc996-6653-48d9-8fc4-9a2b22b1a091
+حسينيه ي حاج شيخ مرتضي زاهد,real estate service,مولوی,35.670865,51.42979,نزدیک رکورد OSM، نام متفاوت,0.354,meta;Overture,2b51da12-9fd9-46b6-860a-ab81b39cbdf0
+شرکت وارش تجارت کاسپین,smoke and vape store,مولوی,35.669888,51.428123,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,7649c656-ab70-401f-913b-49d180245fb9
+Academi  MuayThai Ali Reza Kavoosi+اکادمی باشکاه یاس سفید,beauty supply store,هرندی,35.6671986,51.415844,نزدیک رکورد OSM، نام متفاوت,0.578,meta;Overture,980bd2f7-5c01-4871-9079-712f05a2cc4c
+Aroon Tire Shop فروشگاه رینگ و لاستیک آرون تایر,tire dealer and repair,هرندی,35.662955,51.432334,نزدیک رکورد OSM، نام متفاوت,0.917,meta;Overture,6674802f-076c-4f57-960f-7342c4ef8e18
+Ghiyam Square | میدان قیام,public plaza,هرندی,35.6696217,51.4363575,نزدیک رکورد OSM، نام متفاوت,0.557,meta;Overture,f92062dd-9c44-4cde-9c34-65c33d4019db
+Haghani Park | پارک حقانی,park,هرندی,35.6600725,51.4174994,جدید,0.5,meta;Overture,d2d275ac-18e9-422d-b87e-a504d22cea62
+Harandi Park پارک هرندی,park,هرندی,35.6606631,51.4227483,نزدیک رکورد OSM، نام متفاوت,0.562,meta;Overture,751f7f7f-b4aa-4c15-b6ca-9b0456deca18
+Hojjatieh Mosque | مسجد حجتیه,muslim place of worship,هرندی,35.6652841,51.4179269,نزدیک رکورد OSM، نام متفاوت,0.354,meta;Overture,ffa6563f-cfe7-4671-bb0e-779bfe5bd1a8
+Shoush Park | پارک شوش,park,هرندی,35.6618271,51.4195394,جدید,0.401,meta;Overture,db4a1c84-62a4-4811-af67-1dbe83288138
+انجمن حمايت از كودكان كار,campus building,هرندی,35.663614,51.426427,نزدیک رکورد OSM، نام متفاوت,0.33,meta;Overture,3664cb8d-3fbf-441a-95c5-45da0848a713
+بازار فرش تهران,carpet store,هرندی,35.6588594,51.4169868,جدید,0.407,meta;Overture,2ee59fe7-c9f0-4db0-b2d5-dded728bccfd
+خانه علم دروازه غار تهران,charity organization,هرندی,35.6661613,51.420157,جدید,0.631,meta;Overture,ee4493d1-2885-43a9-b0e3-6285e70d76af
+خانه محبت,abuse and addiction treatment center,هرندی,35.6638397,51.4322645,جدید,0.271,meta;Overture,9f52282d-e34f-4364-b808-79929ed2ae96
+سیتی سنتر تهران | Tehran City Center,shopping mall,هرندی,35.65971,51.428746,نزدیک رکورد OSM، نام متفاوت,0.513,meta;Overture,d80ae7c8-eeef-45eb-8fad-771b6eadf5de
+مدرسه کودکان کار صبح رویش (دروازه غار),elementary school,هرندی,35.66116,51.420998,نزدیک رکورد OSM، نام متفاوت,0.468,meta;Overture,e047d707-54e1-43fc-9c58-370a4003a2b0
+ورزشگاه هرندی Harandi Soccer Stadium,soccer field,هرندی,35.663467,51.418842,نزدیک رکورد OSM، نام متفاوت,0.502,meta;Overture,dc5da54f-f137-4a6e-8406-38ff2bbfe4e6
+Bab Homayoun   باب همایون,public plaza,پامنار,35.6832751,51.4207132,نزدیک رکورد OSM، نام متفاوت,0.397,meta;Overture,d58a547f-4965-4062-8142-556c18945d48
+Bazaar Cultural Center | خانه‌ فرهنگ بازار,historic site,پامنار,35.683567,51.4258347,نزدیک رکورد OSM، نام متفاوت,0.548,meta;Overture,cfcc19ff-1cf7-413c-889f-a46a93b0db0a
+Darolfonoon High School,college university,پامنار,35.6837246,51.4218049,نزدیک رکورد OSM، نام متفاوت,0.714,meta;Overture,21a34346-0f3b-4603-aa81-5c9e2e516227
+Darolfonoon | دارالفنون,historic site,پامنار,35.6840057,51.4225929,نزدیک رکورد OSM، نام متفاوت,0.674,meta;Overture,bc9e4e5f-db78-4af0-8c9d-217de885f7d3
+Didgah Store,camera and photography store,پامنار,35.6831923,51.420906,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,cef0f027-9fcb-45da-b330-3fc1b00ac5de
+FarsHotel,bed and breakfast,پامنار,35.684172,51.4241631,نزدیک رکورد OSM، نام متفاوت,0.318,meta;Overture,a0994370-d29c-490a-84f7-4b20572af2ec
+Hotel Olampic Tehran,hotel,پامنار,35.6835869,51.4237759,نزدیک رکورد OSM، نام متفاوت,0.966,meta;Overture,8e782d3e-68d6-4ed0-8b0a-bdd088264a59
+IRANomad Tours,tour operator,پامنار,35.6830053,51.4295308,نزدیک رکورد OSM، نام متفاوت,0.595,meta;Overture,1e7f63c1-b441-4ae9-8e39-aab86d473c62
+Naser Khosrow childhouse | خانه کودک ناصرخسرو,social or community service,پامنار,35.681192,51.425353,نزدیک رکورد OSM، نام متفاوت,0.35,meta;Overture,1ca68d94-c35d-4067-a540-016566bd6802
+Okhovat Hotel | هتل اخوت,hotel,پامنار,35.682565,51.4185195,نزدیک رکورد OSM، نام متفاوت,0.464,meta;Overture,668a6070-fa95-41ba-9f4b-7825e24b14b2
+Pamenar Mosque,muslim place of worship,پامنار,35.681188,51.42751,نزدیک رکورد OSM، نام متفاوت,0.53,meta;Overture,5fc4c4ed-2349-485d-b3ea-7cab22e77d01
+Sa'adi Parking Structure | پارکینگ طبقاتی سعدی,parking,پامنار,35.6826075,51.4234614,نزدیک رکورد OSM، نام متفاوت,0.542,meta;Overture,76ca4e47-f51c-4794-9851-a4218c010fae
+Salam Hookah Bar | قهوه خانه سلام,hookah bar,پامنار,35.681056,51.430858,نزدیک رکورد OSM، نام متفاوت,0.37,meta;Overture,6cd30ca0-95d5-4ae6-ba95-9d9755e53377
+Sarhang Iraj Mansion | عمارت سرهنگ ایرج,historic site,پامنار,35.682655,51.425976,جدید,0.375,meta;Overture,7f5ebe62-a41f-46ed-92ad-d8d895bdd152
+Shahriyar Hotel,hotel,پامنار,35.683681,51.42301,نزدیک رکورد OSM، نام متفاوت,0.643,meta;Overture,8ea555d7-ec33-4580-9368-2424939b603f
+Shahryar International Hotel Tabriz,hotel,پامنار,35.6833875,51.4232045,نزدیک رکورد OSM، نام متفاوت,0.908,meta;Overture,aa5ff5f5-9a85-4851-8c95-cfac9b3ee584
+Toyota MBN,,پامنار,35.6860514,51.42897,نزدیک رکورد OSM، نام متفاوت,0.545,meta;Overture,918dca0d-e65c-4667-bc78-ddb795c1b6d4
+Ziba Hotel,hotel,پامنار,35.6833037,51.4234419,نزدیک رکورد OSM، نام متفاوت,0.735,meta;Overture,6394d05d-e21e-4fac-848a-9fc6d86f021d
+Торгпредство России в Иране / Trade Mission of Russia in Iran,government office,پامنار,35.685121,51.428746,نزدیک رکورد OSM، نام متفاوت,0.375,meta;Overture,b57eb5c6-eca0-4af2-9c40-f6a63d8bc186
+ایستگاه تاکسی میدان امام خمینی,taxi service,پامنار,35.685833,51.419722,نزدیک رکورد OSM، نام متفاوت,0.67,meta;Overture,03319034-e0cb-44cc-8509-b36defecb1eb
+بانك صادرات شعبه پامنار,bank or credit union,پامنار,35.68352,51.428548,نزدیک رکورد OSM، نام متفاوت,0.309,meta;Overture,339fcb55-306a-4a6b-99b0-4a4226c98b79
+تهران هتل فارس,cultural center,پامنار,35.684221,51.423766,نزدیک رکورد OSM، نام متفاوت,0.566,meta;Overture,0d446522-3e73-4738-972c-646efbe64b15
+حمام پامنار,historic site,پامنار,35.681488,51.4278717,نزدیک رکورد OSM، نام متفاوت,0.466,meta;Overture,d40f2864-e2cb-4729-a329-17100b2c663b
+خانه امام جمعه,history museum,پامنار,35.6819929,51.4232916,نزدیک رکورد OSM، نام متفاوت,0.631,meta;Overture,b0e6be5f-7f4e-495a-ae9e-32de47772ee0
+خانه مؤتمن الاطباء,historic site,پامنار,35.682487,51.428806,نزدیک رکورد OSM، نام متفاوت,0.581,meta;Overture,512f37ef-5c4d-4961-baf4-73206474c83b
+خانه ناصرالدین میرزا,history museum,پامنار,35.6832697,51.419114,تکراری با OSM,0.325,meta;Overture,bbf7661c-d68a-435f-9713-cc9f0a84d9ee
+خانه کشتی شهدای هفت تیر,gym,پامنار,35.6824311,51.4267108,جدید,0.396,meta;Overture,92d1b9b5-163e-4ea5-8c7a-ffbbccb70389
+خیابان سعدی جنوبی,,پامنار,35.6838626,51.4238703,نزدیک رکورد OSM، نام متفاوت,0.861,meta;Overture,826a257a-5c6b-4929-87aa-6c881b7bf920
+خیابان سعدی جنوبی,,پامنار,35.68441,51.423817,نزدیک رکورد OSM، نام متفاوت,0.815,meta;Overture,934b2140-819e-4fc6-a80f-ac33fc9f534a
+درمانگاه ولیعصر | Valiasr Clinic,hospital,پامنار,35.68384,51.431048,نزدیک رکورد OSM، نام متفاوت,0.422,meta;Overture,6a9bafdf-226c-44da-b3ff-40f59396223f
+رستوران هتل شهریار,restaurant,پامنار,35.6833343,51.4231328,نزدیک رکورد OSM، نام متفاوت,0.467,meta;Overture,55323d15-c14b-4f90-b8a9-6beae759b6f8
+ساختمان مرکزی کل مخابرات کشور,community center,پامنار,35.68515,51.421486,نزدیک رکورد OSM، نام متفاوت,0.346,meta;Overture,afa924ce-e6f2-4e56-b89d-4b2d85c3d46d
+سفره خانه باغ شازده,doner kebab restaurant,پامنار,35.682201,51.428789,نزدیک رکورد OSM، نام متفاوت,0.369,meta;Overture,cc0b581e-62b3-45ca-95a2-0c21e13a6da2
+طهران ناصر خسرو,food and drink,پامنار,35.683713,51.4240053,نزدیک رکورد OSM، نام متفاوت,0.718,meta;Overture,8e1396f5-6117-4f29-9bd7-2ed5a67b7d7f
+لوازم برق و روشنایی اطلس,shopping,پامنار,35.6820352,51.4228922,نزدیک رکورد OSM، نام متفاوت,0.656,meta;Overture,928ea00c-2feb-4b45-80ec-403f2cef18ff
+منطقه ۱۱ پستی,post office,پامنار,35.684586,51.423708,نزدیک رکورد OSM، نام متفاوت,0.345,meta;Overture,f30662d6-bd54-4a7a-b4bd-21a76555643d
+هتل سبلان,historic site,پامنار,35.683098,51.42357,نزدیک رکورد OSM، نام متفاوت,0.606,meta;Overture,f37b9283-50ba-43a1-bd6d-662ba887d84a
+پارکینگ ناصرخسرو,parking,پامنار,35.6842488,51.4237431,نزدیک رکورد OSM، نام متفاوت,0.575,meta;Overture,2b44f95e-4edd-413c-8f90-7fec767dd691
+چايخانه و غذاخوري طهران قديم,doner kebab restaurant,پامنار,35.685022,51.420681,نزدیک رکورد OSM، نام متفاوت,0.47,meta;Overture,989e8c31-c640-4f65-88e9-c9219a77102b
+کنسولگری فدراسیون روسیه | Russia Federation Consulate,embassy,پامنار,35.6845234,51.4294535,نزدیک رکورد OSM، نام متفاوت,0.451,meta;Overture,231144db-94b1-405c-abb6-174ed448510a
+Ahangara Bazzarبازار آهنگرا,arts and entertainment,پانزده خرداد,35.6762677,51.4260598,نزدیک رکورد OSM، نام متفاوت,0.345,meta;Overture,33d1a180-4570-4375-a087-eb4d60c3c053
+Bein Al-Haramain Bazaar | بازار بین الحرمین,grocery store,پانزده خرداد,35.675989,51.422514,نزدیک رکورد OSM، نام متفاوت,0.555,meta;Overture,0a3214d4-c4d2-4b23-90f1-618cb1679922
+Coffe Berjin (Moak),coffee shop,پانزده خرداد,35.677086,51.424313,نزدیک رکورد OSM، نام متفاوت,0.36,meta;Overture,050c8a14-029d-45c1-9635-03ca436496db
+JGOLD,antique store,پانزده خرداد,35.676595,51.4257655,نزدیک رکورد OSM، نام متفاوت,0.585,meta;Overture,1e8ba852-69f1-4b4d-baaa-165ff6878a6b
+Liliome Perfume Online Store,beauty supply store,پانزده خرداد,35.6752311,51.42342,نزدیک رکورد OSM، نام متفاوت,0.856,meta;Overture,49779014-af88-420b-b0d7-9b31b47edb83
+Marvi Islamic School | مدرسه علمیه مروی,religious school,پانزده خرداد,35.6787596,51.4236197,نزدیک رکورد OSM، نام متفاوت,0.545,meta;Overture,8e3010bc-daee-4335-8477-51728ff96b8b
+Miss Smart,shopping,پانزده خرداد,35.6774016,51.4230464,نزدیک رکورد OSM، نام متفاوت,0.407,meta;Overture,c66aa839-8646-48b3-8bd3-aa015af4ea6e
+Morsalat Cosmetics Shop,cosmetics and fragrance store,پانزده خرداد,35.676285,51.42334,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,214996a9-d357-443c-828a-954de548d95b
+Reza Marvi Mall | بازار رضا مروی,shopping mall,پانزده خرداد,35.6787387,51.4240049,نزدیک رکورد OSM، نام متفاوت,0.903,meta;Overture,a0ad67c6-2e6b-4fa0-9aa1-31f8ec44422c
+Sheikh Ali Mosque,muslim place of worship,پانزده خرداد,35.6762,51.42609,نزدیک رکورد OSM، نام متفاوت,0.644,meta;Overture,75d3547f-f5d7-4dfa-8878-4808a20814a6
+Solarium_kia,spa,پانزده خرداد,35.6785812,51.4244485,نزدیک رکورد OSM، نام متفاوت,0.598,meta;Overture,1a210312-b97e-4a4e-bb70-92274b1f9772
+Soltani Bazzar | بازار سلطانی,shopping mall,پانزده خرداد,35.6755861,51.4239426,نزدیک رکورد OSM، نام متفاوت,0.442,meta;Overture,82d82182-4e0b-489e-a465-9982ab9b0f84
+Timerblue,jewelry store,پانزده خرداد,35.6771179,51.4227158,نزدیک رکورد OSM، نام متفاوت,0.523,meta;Overture,ea243c0a-41b6-4158-abc6-b170bbae1a3c
+Yaser Shop,fashion accessories store,پانزده خرداد,35.6786418,51.424101,نزدیک رکورد OSM، نام متفاوت,0.27,meta;Overture,46ef2282-8ac7-4a4e-9d58-67be1d497019
+lia.goldgallery,shopping,پانزده خرداد,35.6769155,51.422356,نزدیک رکورد OSM، نام متفاوت,0.555,meta;Overture,04706ad6-7222-43c8-b26a-c00c344d8e7b
+بازار آهنگران,clothing store,پانزده خرداد,35.6756235,51.425906,نزدیک رکورد OSM، نام متفاوت,0.584,meta;Overture,00869e9c-da29-44a3-be3c-d0fdb50f0720
+بازار جعفری Jafari Bazzar,cultural center,پانزده خرداد,35.6758946,51.4224971,نزدیک رکورد OSM، نام متفاوت,0.511,meta;Overture,16aa5888-56c8-41e2-86cf-2592f2cb449c
+راسته نوروزخان,public plaza,پانزده خرداد,35.675877,51.424488,نزدیک رکورد OSM، نام متفاوت,0.439,meta;Overture,1ae60568-7907-4067-bedb-2d1fd740e151
+فروشگاه اینترنتی پونز,shopping,پانزده خرداد,35.6750777,51.4266586,نزدیک رکورد OSM، نام متفاوت,0.354,meta;Overture,87ee86b9-46e3-40a0-ab7f-3ce8da289471
+قفل ايمني تهراني,key and locksmith,پانزده خرداد,35.67683,51.422363,نزدیک رکورد OSM، نام متفاوت,0.482,meta;Overture,2931fb21-7ef4-4482-bc82-da5511b7077d
+مسجد جامع تهران,muslim place of worship,پانزده خرداد,35.6752944,51.4241528,نزدیک رکورد OSM، نام متفاوت,0.34,meta;Overture,0306f005-6ce6-4ea8-bb86-f98429fa4283
+مسجد سپهسالار قدیم (شهید بهشتی),muslim place of worship,پانزده خرداد,35.67885,51.42467,نزدیک رکورد OSM، نام متفاوت,0.563,meta;Overture,52a035a0-e706-4b2b-8c26-40a70a5f12a3
+پخش عروسک پولیشی خارجی پاپو,toy store,پانزده خرداد,35.6767935,51.4234202,نزدیک رکورد OSM، نام متفاوت,0.287,meta;Overture,d8a7d52b-83a0-4329-bc7a-973fbaa8b81e
+Kowsar Park Playground,park,کوثر,35.6671648,51.4356041,نزدیک رکورد OSM، نام متفاوت,0.579,meta;Overture,2893e739-0916-467b-99af-1b6f3c50dd72
+Lorzadeh Mosque,muslim place of worship,کوثر,35.6650475,51.4398494,نزدیک رکورد OSM، نام متفاوت,0.331,meta;Overture,1790fbc6-1210-47a7-8a01-feab2f35e7b8
+MR Coffee,cafe,کوثر,35.661836,51.441284,نزدیک رکورد OSM، نام متفاوت,0.77,Foursquare;Overture,bbba2d69-a513-46e3-b601-353ca4bc937a
+Panaahi Cultural And Sports |مجموعه فرهنگی و ورزشی شهید پناهی,soccer field,کوثر,35.6640526,51.4440082,نزدیک رکورد OSM، نام متفاوت,0.413,meta;Overture,82aa4e50-cfb6-4cd4-ad2c-edc78c40a4c1
+Social Security Organization | سازمان تامین اجتماعی - شعبه ۳,government office,کوثر,35.666344,51.441956,نزدیک رکورد OSM، نام متفاوت,0.301,meta;Overture,e025da79-85dc-458f-80f6-3debc2dcb532
+تیردوقلو,bus station,کوثر,35.6607262,51.4443479,نزدیک رکورد OSM، نام متفاوت,0.422,meta;Overture,8940b48d-0d2a-4f80-8956-97ed61353995

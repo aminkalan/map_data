@@ -1,0 +1,175 @@
+{
+ "neighbourhoods": 13,
+ "median_service_per_km2": 144,
+ "q25_cell_per_km2": 75,
+ "cold_cells_count": 114,
+ "cold_cells_top10": [
+  {
+   "cell": "13_11",
+   "neighbourhood": "امام زاده یحیی",
+   "service_pois": 1,
+   "per_km2": 25
+  },
+  {
+   "cell": "16_22",
+   "neighbourhood": "دروازه شمیران",
+   "service_pois": 1,
+   "per_km2": 25
+  },
+  {
+   "cell": "16_13",
+   "neighbourhood": "آبشار",
+   "service_pois": 1,
+   "per_km2": 25
+  },
+  {
+   "cell": "17_12",
+   "neighbourhood": "آبشار",
+   "service_pois": 1,
+   "per_km2": 25
+  },
+  {
+   "cell": "11_8",
+   "neighbourhood": "بازار",
+   "service_pois": 1,
+   "per_km2": 25
+  },
+  {
+   "cell": "2_7",
+   "neighbourhood": "سنگلج",
+   "service_pois": 1,
+   "per_km2": 25
+  },
+  {
+   "cell": "4_10",
+   "neighbourhood": "سنگلج",
+   "service_pois": 1,
+   "per_km2": 25
+  },
+  {
+   "cell": "14_2",
+   "neighbourhood": "کوثر",
+   "service_pois": 1,
+   "per_km2": 25
+  },
+  {
+   "cell": "14_3",
+   "neighbourhood": "کوثر",
+   "service_pois": 1,
+   "per_km2": 25
+  },
+  {
+   "cell": "3_6",
+   "neighbourhood": "سنگلج",
+   "service_pois": 1,
+   "per_km2": 25
+  }
+ ],
+ "top_gap_neighbourhoods": [
+  {
+   "neighbourhood": "کوثر",
+   "area_km2": 0.82,
+   "service_pois": 82,
+   "service_per_km2": 100,
+   "school_count": 4,
+   "pharmacy_count": 2,
+   "park_count": 2,
+   "bakery_count": 6,
+   "school_pct_400": 93.0,
+   "pharmacy_pct_400": 62.8,
+   "park_pct_400": 51.3,
+   "bakery_pct_400": 83.0,
+   "any_pct_400": 99.9,
+   "zero_types": "-",
+   "zero_groups": "-",
+   "gap_score": 18.0
+  },
+  {
+   "neighbourhood": "تختی",
+   "area_km2": 0.86,
+   "service_pois": 89,
+   "service_per_km2": 103,
+   "school_count": 9,
+   "pharmacy_count": 1,
+   "park_count": 4,
+   "bakery_count": 3,
+   "school_pct_400": 99.2,
+   "pharmacy_pct_400": 30.2,
+   "park_pct_400": 79.8,
+   "bakery_pct_400": 73.7,
+   "any_pct_400": 100.0,
+   "zero_types": "-",
+   "zero_groups": "-",
+   "gap_score": 17.9
+  },
+  {
+   "neighbourhood": "بازار",
+   "area_km2": 1.55,
+   "service_pois": 397,
+   "service_per_km2": 256,
+   "school_count": 2,
+   "pharmacy_count": 1,
+   "park_count": 2,
+   "bakery_count": 5,
+   "school_pct_400": 54.7,
+   "pharmacy_pct_400": 49.3,
+   "park_pct_400": 37.5,
+   "bakery_pct_400": 67.7,
+   "any_pct_400": 88.9,
+   "zero_types": "-",
+   "zero_groups": "-",
+   "gap_score": 16.2
+  },
+  {
+   "neighbourhood": "هرندی",
+   "area_km2": 1.75,
+   "service_pois": 203,
+   "service_per_km2": 116,
+   "school_count": 9,
+   "pharmacy_count": 2,
+   "park_count": 8,
+   "bakery_count": 10,
+   "school_pct_400": 89.1,
+   "pharmacy_pct_400": 28.2,
+   "park_pct_400": 78.8,
+   "bakery_pct_400": 93.1,
+   "any_pct_400": 99.6,
+   "zero_types": "-",
+   "zero_groups": "-",
+   "gap_score": 14.8
+  },
+  {
+   "neighbourhood": "فردوسی",
+   "area_km2": 2.07,
+   "service_pois": 854,
+   "service_per_km2": 412,
+   "school_count": 8,
+   "pharmacy_count": 3,
+   "park_count": 3,
+   "bakery_count": 4,
+   "school_pct_400": 78.3,
+   "pharmacy_pct_400": 58.1,
+   "park_pct_400": 45.4,
+   "bakery_pct_400": 56.0,
+   "any_pct_400": 98.5,
+   "zero_types": "-",
+   "zero_groups": "-",
+   "gap_score": 13.1
+  }
+ ],
+ "service_groups": {
+  "خرید و تجارت": 1432,
+  "حمل‌ونقل": 357,
+  "خدمات شهری و مالی": 311,
+  "اداری و عمومی": 310,
+  "مذهبی": 224,
+  "فضای سبز و کاربری زمین": 148,
+  "خوراک و نوشیدنی": 145,
+  "ورزش، تفریح و فرهنگ": 127,
+  "آموزش": 126,
+  "سلامت و درمان": 105,
+  "گردشگری": 91,
+  "اقامت": 85,
+  "سایر خدمات": 6
+ }
+}

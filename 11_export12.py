@@ -1,18 +1,81 @@
 """Export District 12: Excel workbook, interactive map, Persian HTML/MD report."""
 import csv
 import json
+import os
 from collections import Counter, defaultdict
 from datetime import date
 
 from shapely import wkt
-from shapely.geometry import mapping
+from shapely.geometry import Point, mapping, shape as _shape
+from shapely.prepared import prep
 from openpyxl import Workbook
 from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.utils import get_column_letter
 
+import wikidata12
+
 SRC = "data/d12"
 OUT = "out"
 rows = list(csv.DictReader(open(f"{OUT}/region12_pois.csv", encoding="utf-8-sig")))
+
+# ------------------------------------------------------- Overture divisions (microhood/macrohood)
+_over_div_path = f"{SRC}/extra/overture_divisions.geojson"
+over_polys = []
+if os.path.exists(_over_div_path):
+    _gj = json.load(open(_over_div_path, encoding="utf-8"))
+    for _f in _gj.get("features", []):
+        try:
+            _g = _shape(_f["geometry"])
+        except Exception:
+            continue
+        if _g is None or _g.is_empty:
+            continue
+        _p = _f.get("properties", {}) or {}
+        over_polys.append({
+            "name": _p.get("name") or "",
+            "name_en": _p.get("name_en"),
+            "subtype": _p.get("subtype") or "",
+            "area_km2": _p.get("area_km2"),
+            "share": _p.get("share_in_district"),
+            "geom": _g,
+        })
+over_polys_sorted = sorted(over_polys, key=lambda x: (x["area_km2"] if isinstance(x["area_km2"], (int, float)) else 1e9))
+
+
+def over_hood(lon, lat):
+    try:
+        pt = Point(float(lon), float(lat))
+    except (TypeError, ValueError):
+        return ""
+    for p in over_polys_sorted:
+        if p["geom"].contains(pt):
+            return p["name"]
+    return ""
+
+
+for _r in rows:
+    try:
+        _r["overture_hood"] = over_hood(float(_r["lon"]), float(_r["lat"]))
+    except (TypeError, ValueError, KeyError):
+        _r["overture_hood"] = ""
+
+# ------------------------------------------- Wikidata: heritage, article, image
+WIKI_SRC = f"{SRC}/extra/wikidata_landmarks.jsonl"
+wm = wikidata12.load(WIKI_SRC) if os.path.exists(WIKI_SRC) else []
+if wm:
+    for r_ in rows:  # rebuild the columns on every run
+        for c_ in wikidata12.FIELDS:
+            r_[c_] = ""
+    wikidata12.enrich(rows, wm)
+    for r_ in rows:
+        for c_ in wikidata12.FIELDS:
+            r_.setdefault(c_, "")
+    with open(f"{OUT}/region12_pois.csv", "w", newline="", encoding="utf-8-sig") as f:
+        w_ = csv.DictWriter(f, fieldnames=list(rows[0].keys()), extrasaction="ignore")
+        w_.writeheader()
+        w_.writerows(rows)
+    print("wikidata joined to OSM rows:", sum(1 for m in wm if m["matched_row"] is not None),
+          "of", len(wm))
 streets = list(csv.DictReader(open(f"{OUT}/region12_streets.csv", encoding="utf-8-sig")))
 buildings = list(csv.DictReader(open(f"{OUT}/region12_buildings.csv", encoding="utf-8-sig")))
 addresses = list(csv.DictReader(open(f"{OUT}/region12_addresses.csv", encoding="utf-8-sig")))
@@ -23,6 +86,55 @@ boundary = json.load(open(f"{SRC}/boundary.geojson"))
 GROUPS = list(stats["groups"])
 OSTAS = stats["official_neighborhoods"]
 NCATS = [(n["name"], n["top_cats"]) for n in OSTAS]
+
+# ------------------------------------------------------- per-neighbourhood profile
+wm_nb = defaultdict(lambda: {"items": 0, "heritage": 0, "wiki": 0, "image": 0, "linked": 0})
+for m_ in wm:
+    d_ = wm_nb[m_.get("official") or "نامشخص"]
+    d_["items"] += 1
+    d_["heritage"] += 1 if m_.get("heritage") else 0
+    d_["wiki"] += 1 if m_.get("wikipedia") else 0
+    d_["image"] += 1 if m_.get("image") else 0
+    d_["linked"] += 1 if m_.get("matched_row") is not None else 0
+
+q_nb = defaultdict(Counter)
+for r_ in rows:
+    k_ = r_["neighborhood_official"]
+    q_nb[k_]["phone"] += 1 if (r_["phone"] or r_["mobile"] or r_["contact:phone"]) else 0
+    q_nb[k_]["web"] += 1 if (r_["website"] or r_["contact:website"]) else 0
+    q_nb[k_]["hours"] += 1 if r_["opening_hours"] else 0
+
+PROFILE_COLS = ["محله", "محدوده", "مساحت (km²)", "رکورد", "دارای نام",
+                "تراکم (رکورد/km²)", "خیابان", "طول معابر (km)", "ثبت ملی",
+                "اثر ویکی‌داده", "مقاله ویکی‌پدیا", "تصویر", "متصل به رکورد OSM",
+                "دارای تلفن", "سهم تلفن", "سهم وبگاه", "سهم ساعت کاری",
+                "پرتکرارترین انواع"]
+prof = []
+for o in OSTAS:
+    w_ = wm_nb.get(o["name"], {})
+    q_ = q_nb.get(o["name"], Counter())
+    prof.append({
+        "محله": o["name"],
+        "محدوده": o["kind"],
+        "مساحت (km²)": o["area_km2"] or "",
+        "رکورد": o["pois"], "دارای نام": o["named"],
+        "تراکم (رکورد/km²)": o["density"] or "",
+        "خیابان": o["streets"], "طول معابر (km)": o["street_km"],
+        "ثبت ملی": w_.get("heritage", 0), "اثر ویکی‌داده": w_.get("items", 0),
+        "مقاله ویکی‌پدیا": w_.get("wiki", 0), "تصویر": w_.get("image", 0),
+        "متصل به رکورد OSM": w_.get("linked", 0),
+        "دارای تلفن": q_["phone"],
+        "سهم تلفن": round(q_["phone"] / o["pois"] * 100, 1) if o["pois"] else "",
+        "سهم وبگاه": round(q_["web"] / o["pois"] * 100, 1) if o["pois"] else "",
+        "سهم ساعت کاری": round(q_["hours"] / o["pois"] * 100, 1) if o["pois"] else "",
+        "پرتکرارترین انواع": "، ".join(c for c, _ in o["top_cats"][:3]),
+    })
+with open(f"{OUT}/region12_neighborhood_profile.csv", "w", newline="",
+          encoding="utf-8-sig") as f:
+    w_ = csv.DictWriter(f, fieldnames=PROFILE_COLS)
+    w_.writeheader()
+    w_.writerows(prof)
+print("profile rows:", len(prof))
 
 HDR = {
     "name": "نام", "name_en": "نام لاتین", "group": "گروه", "category": "نوع",
@@ -37,19 +149,21 @@ HDR = {
     "wheelchair": "دسترسی ویلچر", "religion": "دین", "denomination": "شاخه",
     "healthcare:speciality": "تخصص", "beds": "تعداد تخت", "description": "توضیح",
     "wikipedia": "ویکی‌پدیا", "wikidata": "ویکی‌داده", "internet_access": "اینترنت",
+    "heritage": "ثبت ملی", "wiki_article": "مقاله ویکی‌پدیا", "wiki_image": "تصویر ویکی‌انبار",
     "outdoor_seating": "فضای باز", "takeaway": "بیرون‌بر", "delivery": "ارسال",
     "level": "طبقه", "building:levels": "تعداد طبقه", "area_m2": "مساحت (مترمربع)",
     "osm_id": "شناسه OSM", "other_tags": "سایر برچسب‌ها", "type": "نوع معبر",
+    "overture_hood": "محدوده Overture",
     "highway": "کد معبر", "length_m": "طول (متر)", "lanes": "تعداد خط",
     "surface": "روسازی", "oneway": "یک‌طرفه", "maxspeed": "سرعت مجاز", "bridge": "پل",
     "tunnel": "تونل", "building": "نوع ساختمان",
 }
 COLS = ["name", "name_en", "group", "category", "category_raw", "neighborhood",
-        "neighborhood_official", "zone",
+        "neighborhood_official", "overture_hood", "zone",
         "lat", "lon", "addr:street", "addr:housenumber", "addr:postcode", "phone",
         "mobile", "website", "email", "opening_hours", "operator", "brand", "cuisine",
-        "wheelchair", "area_m2", "description", "wikipedia", "wikidata", "osm_id",
-        "other_tags"]
+        "wheelchair", "area_m2", "description", "wikipedia", "wikidata",
+        "heritage", "wiki_article", "wiki_image", "osm_id", "other_tags"]
 SCOLS = ["name", "name_en", "type", "highway", "neighborhood", "neighborhood_official",
          "zone", "length_m",
          "lanes", "surface", "oneway", "maxspeed", "bridge", "tunnel", "lat", "lon", "osm_id"]
@@ -174,6 +288,20 @@ sheet("همه رکوردها", COLS, rows)
 sheet("خیابان‌ها", SCOLS, streets)
 sheet("ساختمان‌ها", BCOLS, buildings)
 sheet("آدرس‌ها", ACOLS, addresses)
+sheet("پروفایل محله‌ها", PROFILE_COLS, prof,
+      widths={"محله": 26, "پرتکرارترین انواع": 40})
+
+WCOLS = ["نام", "نوع", "ثبت ملی", "مقاله ویکی‌پدیا", "تصویر", "محله رسمی",
+         "محدوده OSM", "عرض جغرافیایی", "طول جغرافیایی", "شناسه ویکی‌داده", "وضعیت"]
+wdata = [{"نام": m_["name"], "نوع": m_.get("types", ""), "ثبت ملی": m_.get("heritage", ""),
+          "مقاله ویکی‌پدیا": m_.get("wikipedia", ""), "تصویر": m_.get("image", ""),
+          "محله رسمی": m_.get("official", ""), "محدوده OSM": m_.get("neighborhood", ""),
+          "عرض جغرافیایی": m_["lat"], "طول جغرافیایی": m_["lon"],
+          "شناسه ویکی‌داده": m_["qid"],
+          "وضعیت": "متصل به رکورد OSM" if m_.get("matched_row") is not None else "اثر مستقل"}
+         for m_ in wm]
+sheet("ویکی‌داده", WCOLS, wdata,
+      widths={"نام": 36, "مقاله ویکی‌پدیا": 42, "تصویر": 42})
 
 ncols = ["name", "area_km2", "pois", "named", "density", "streets", "street_km"]
 wsn = wb.create_sheet("جدول محله‌ها")
@@ -211,23 +339,133 @@ for ri, o in enumerate(OSTAS, 2):
         wso.cell(row=ri, column=ci, value=v)
 wso.auto_filter.ref = f"A1:{get_column_letter(len(oheads))}{len(OSTAS) + 1}"
 
+# sheet: Overture divisions (microhood/macrohood)
+wsd = wb.create_sheet("محدوده‌های Overture")
+wsd.sheet_view.rightToLeft = True
+wsd.freeze_panes = "A2"
+dheads = ["نام", "نام لاتین", "نوع", "مساحت (km²)", "سهم در منطقه"]
+for i, h in enumerate(dheads, 1):
+    c = wsd.cell(row=1, column=i, value=h)
+    c.fill = HEAD_FILL
+    c.font = HEAD_FONT
+    wsd.column_dimensions[get_column_letter(i)].width = 26 if i <= 2 else 16
+for ri, p in enumerate(sorted(over_polys, key=lambda x: (x["subtype"], x["name"])), 2):
+    vals = [p["name"], p.get("name_en") or "", p["subtype"],
+            p.get("area_km2") if p.get("area_km2") is not None else "",
+            p.get("share") if p.get("share") is not None else ""]
+    for ci, v in enumerate(vals, 1):
+        wsd.cell(row=ri, column=ci, value=v)
+wsd.auto_filter.ref = f"A1:E{len(over_polys) + 1}"
+
 wb.save(f"{OUT}/region12_data.xlsx")
 print("xlsx:", len(wb.sheetnames), "sheets")
 
 # ---------------------------------------------------------------- map
+zone_geom = [{"name": z["name"], "prep": prep(wkt.loads(z["wkt"]))}
+             for z in json.load(open(f"{SRC}/zones.json"))]
+
+
+def zone_of(lon, lat):
+    p = Point(lon, lat)
+    for z in zone_geom:
+        if z["prep"].contains(p):
+            return z["name"]
+    return ""
+
+
+# OSM records: source "OpenStreetMap" (last two fields: source, extra note)
 pts = [[float(r["lat"]), float(r["lon"]), r["name"] or "(بدون نام)", r["category"],
         r["group"], r["neighborhood_official"], r["zone"],
         r["phone"] or r["mobile"] or r["contact:phone"],
         r["website"] or r["contact:website"], r["opening_hours"],
         (r["addr:street"] + (" پلاک " + r["addr:housenumber"] if r["addr:housenumber"] else ""))
-        if r["addr:street"] else "", r["osm_id"], r["neighborhood"]] for r in rows]
+        if r["addr:street"] else "", r["osm_id"], r["neighborhood"],
+        "OpenStreetMap", "", r.get("heritage", ""), r.get("wiki_article", ""),
+        r.get("wiki_image", ""), r.get("overture_hood", "")] for r in rows]
+
+# Overture places: separate group "Overture", own colour, own source label
+extra_rows = []
+EXTRA_PLACES = f"{SRC}/extra/overture_places.jsonl"
+if os.path.exists(EXTRA_PLACES):
+    for line in open(EXTRA_PLACES, encoding="utf-8"):
+        if line.strip():
+            extra_rows.append(json.loads(line))
+ours = [[p["lat"], p["lon"], p["name"] or "(بدون نام)",
+         (p["category"] or "این دسته بدون نام").replace("_", " "), "Overture",
+         p["official"], zone_of(p["lon"], p["lat"]), "", "", "", "",
+         p["id"], p["neighborhood"], "Overture Maps",
+         {"name": "هم‌نام با رکورد OSM در ۸۰ متر",
+          "near": "نزدیک رکورد OSM با نام دیگر"}.get(p["duplicate"], ""),
+         over_hood(p["lon"], p["lat"])]
+        for p in extra_rows]
+pts += ours
+
+# Wikidata landmarks without an OSM twin: own layer, own colour
+free_wm = [m for m in wm if m.get("matched_row") is None]
+wm_pts = [[m["lat"], m["lon"], m["name"], m.get("types") or "", "ویکی‌داده",
+           m.get("official") or "", zone_of(m["lon"], m["lat"]), "", "", "", "",
+           m["qid"], m.get("neighborhood") or "", "Wikidata",
+           "اثر ثبت‌شده در ویکی‌داده" if m.get("heritage") else "",
+           m.get("heritage") or "", m.get("wikipedia") or "", m.get("image") or "",
+           over_hood(m["lon"], m["lat"])]
+          for m in free_wm]
+pts += wm_pts
 colors = ["#e6194b", "#3cb44b", "#f5a623", "#4363d8", "#f58231", "#911eb4", "#46a5f0",
           "#f032e6", "#8bc34a", "#fabebe", "#008080", "#c9a227", "#9a6324", "#800000",
           "#808000", "#aaffc3", "#000075", "#808080", "#e6beff", "#ffd8b1"]
 cmap = {g: colors[i % len(colors)] for i, g in enumerate(GROUPS)}
+cmap["Overture"] = "#111111"  # separate colour for the non-OSM source
+cmap["ویکی‌داده"] = "#6a1b9a"  # third source: Wikidata landmarks
 ndata = [{"name": n["name"], "name_en": n["name_en"], "area": n["area_km2"],
           "pois": next(s["pois"] for s in stats["neighborhoods"] if s["name"] == n["name"]),
           "geojson": mapping(wkt.loads(n["wkt"]))} for n in neigh]
+
+# Overture polygons (filtered to district 12) for the map layer
+_district_geom = _shape(boundary["geometry"])
+over_geojson = []
+for p in over_polys:
+    if p["geom"].is_empty:
+        continue
+    try:
+        if not _district_geom.intersects(p["geom"]):
+            continue
+        if not _district_geom.contains(p["geom"].centroid):
+            # keep if mostly inside (share >= 0.5)
+            if not (isinstance(p["share"], (int, float)) and p["share"] >= 0.5):
+                continue
+    except Exception:
+        continue
+    over_geojson.append({
+        "name": p["name"], "name_en": p["name_en"], "subtype": p["subtype"],
+        "area_km2": p["area_km2"], "share": p["share"],
+        "geojson": mapping(p["geom"].intersection(_district_geom)),
+    })
+
+# ---------------------------------------------------------------- heat layer (200 m grid)
+heat_geojson = []
+heat_stats = {}
+_heat_gj_path = f"{OUT}/region12_heat.geojson"
+_heat_stats_path = f"{OUT}/heat_stats.json"
+if os.path.exists(_heat_gj_path):
+    try:
+        _hg = json.load(open(_heat_gj_path, encoding="utf-8"))
+        heat_geojson = _hg.get("features", [])
+    except Exception:
+        heat_geojson = []
+if os.path.exists(_heat_stats_path):
+    try:
+        heat_stats = json.load(open(_heat_stats_path, encoding="utf-8"))
+    except Exception:
+        heat_stats = {}
+
+# ---------------------------------------------------------------- gap stats (cold cells)
+gap_stats = {}
+_gap_stats_path = f"{OUT}/gap_stats.json"
+if os.path.exists(_gap_stats_path):
+    try:
+        gap_stats = json.load(open(_gap_stats_path, encoding="utf-8"))
+    except Exception:
+        gap_stats = {}
 
 map_html = """<!DOCTYPE html>
 <html lang="fa" dir="rtl"><head><meta charset="utf-8">
@@ -252,19 +490,23 @@ body{margin:0;font-family:Tahoma,sans-serif;background:#f5f6f8;font-size:13px}
 .lbl{background:rgba(255,255,255,.85);border:0;font-size:11px;padding:0 3px;box-shadow:none}
 </style></head><body>
 <div id="head"><b>داده‌های منطقه ۱۲ شهرداری تهران</b>
-<span>__N__ رکورد</span><span>__NN__ محله</span><span>منبع: OpenStreetMap</span></div>
+<span>__N__ رکورد</span><span>__NO__ مکان Overture</span><span>__NOP__ محدوده Overture</span><span>__NW__ اثر ویکی‌داده</span><span>__NN__ محله</span>
+<span>منبع: OpenStreetMap + Overture Maps + Wikidata</span></div>
 <div id="bar">
 <strong>محله:</strong><select id="nb"><option value="">همه محله‌ها</option>__NOPT__</select>
 <strong>ناحیه:</strong><select id="zn"><option value="">همه نواحی</option>__ZOPT__</select>
 <strong>جستجو:</strong><input id="q" placeholder="نام مکان..." size="18">
 <span id="cnt" style="color:#1f4e78"></span>
 <div id="groups"></div>
+<label><input type="checkbox" id="ovtToggle" checked><span class="dot" style="background:#ff7f0e"></span>محدوده‌های Overture</label>
+<label><input type="checkbox" id="heatToggle"><span class="dot" style="background:#cc4c02"></span>حرارت خدمات (۲۰۰ م)</label>
+<label><input type="checkbox" id="coldToggle"><span class="dot" style="background:#1f78b4"></span>سلول‌های سرد (شکاف)</label>
 </div>
 <div id="map"></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
 <script>
-var DATA=__DATA__, ND=__ND__, BD=__BD__, COL=__COL__;
+var DATA=__DATA__, ND=__ND__, BD=__BD__, COL=__COL__, OVER=__OP__, HEAT=__HEAT__, HSTATS=__HSTATS__, GSTATS=__GSTATS__;
 var map=L.map('map').setView([35.6797,51.4295],14);
 L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; OpenStreetMap'}).addTo(map);
 var bd=L.geoJSON(BD,{style:{color:'#c0392b',weight:3,fill:false,dashArray:'6 4'}}).addTo(map);
@@ -274,6 +516,36 @@ var nlayer=L.geoJSON(null,{style:function(f){return {color:'#1f4e78',weight:1.4,
     l.bindPopup('<div class="pop"><b>محله '+p.name+'</b><br>مساحت: '+p.area+' کیلومترمربع<br>رکورد: '+p.pois+'</div>');}}).addTo(map);
 ND.forEach(function(n){ nlayer.addData({type:'Feature',properties:{name:n.name,area:n.area,pois:n.pois},
   geometry:n.geojson}); });
+var ovLayer=L.geoJSON(null,{style:function(f){return {color:'#ff7f0e',weight:1.2,fillColor:'#ff7f0e',fillOpacity:.06,dashArray:'4 3'}},
+  onEachFeature:function(f,l){l.bindTooltip((f.properties.name||'')+' — '+(f.properties.subtype||''),{className:'lbl',direction:'center'});}}).addTo(map);
+OVER.forEach(function(o){ if(o.geojson) ovLayer.addData({type:'Feature',properties:{name:o.name,subtype:o.subtype,area:o.area_km2},geometry:o.geojson}); });
+document.getElementById('ovtToggle').onchange=function(e){ if(e.target.checked) map.addLayer(ovLayer); else map.removeLayer(ovLayer); };
+// heat layer
+var heatLayer=L.geoJSON(null,{style:function(f){
+  var v=f.properties.per_km2||0, bins=(HSTATS.bins||[]), cols=(HSTATS.colors||[]);
+  var ci=0; for(var i=0;i<bins.length;i++){ if(v<=bins[i]){ ci=i; break; } if(i===bins.length-1) ci=bins.length-1; }
+  if(bins.length===0) ci=0;
+  var c=cols[ci]||'#fee391';
+  return {color:'#555',weight:.4,fillColor:c,fillOpacity:.55};
+}, onEachFeature:function(f,l){
+  var p=f.properties;
+  l.bindTooltip((p.neighbourhood||'')+' — '+p.service_pois+' خدمت، '+p.per_km2+'/km²',{className:'lbl',direction:'center'});
+  l.bindPopup('<div class="pop"><b>سلول '+p.cell+'</b><br>محله: '+p.neighbourhood+'<br>خدمات: '+p.service_pois+'<br>کل POI: '+p.all_pois+'<br>در km²: '+p.per_km2+'<br>گروه برتر: '+p.top_group+'</div>');
+}});
+if(HEAT && HEAT.length){ HEAT.forEach(function(f){ heatLayer.addData(f); }); }
+var heatToggle=document.getElementById('heatToggle');
+if(heatToggle){ heatToggle.onchange=function(e){ if(e.target.checked) map.addLayer(heatLayer); else map.removeLayer(heatLayer); }; }
+// cold cells layer (gap)
+var coldLayer=L.geoJSON(null,{style:function(f){ return {color:'#1f78b4',weight:1.2,fillColor:'#1f78b4',fillOpacity:.35}; },
+  onEachFeature:function(f,l){ var p=f.properties;
+    l.bindTooltip((p.neighbourhood||'')+' — '+p.service_pois+' خدمت، '+p.per_km2+'/km²',{className:'lbl',direction:'center'});
+    l.bindPopup('<div class="pop"><b>سلول سرد '+p.cell+'</b><br>محله: '+p.neighbourhood+'<br>خدمات: '+p.service_pois+'<br>در km²: '+p.per_km2+'</div>');}});
+if(HEAT && HEAT.length && GSTATS && GSTATS.q25_cell_per_km2!=null){
+  var q25=GSTATS.q25_cell_per_km2;
+  HEAT.forEach(function(f){ if((f.properties.per_km2||0)<=q25) coldLayer.addData(f); });
+}
+var coldToggle=document.getElementById('coldToggle');
+if(coldToggle){ coldToggle.onchange=function(e){ if(e.target.checked) map.addLayer(coldLayer); else map.removeLayer(coldLayer); }; }
 map.fitBounds(bd.getBounds());
 var cluster=L.markerClusterGroup({chunkedLoading:true,maxClusterRadius:46,disableClusteringAtZoom:18});
 map.addLayer(cluster);
@@ -287,15 +559,26 @@ Object.keys(COL).forEach(function(g){
   gbox.appendChild(l);
 });
 DATA.forEach(function(d,i){
-  var m=L.circleMarker([d[0],d[1]],{radius:4,color:COL[d[4]],weight:1,fillColor:COL[d[4]],fillOpacity:.85});
+  var ov=(d[4]==='Overture');
+  var m=L.circleMarker([d[0],d[1]], ov
+    ? {radius:5,color:COL[d[4]],weight:2,fillColor:'#ffffff',fillOpacity:.9,dashArray:'2 2'}
+    : (d[4]==='ویکی‌داده'
+      ? {radius:5,color:COL[d[4]],weight:2,fillColor:'#f3e5f5',fillOpacity:.95}
+      : {radius:4,color:COL[d[4]],weight:1,fillColor:COL[d[4]],fillOpacity:.85}));
   m._g=d[4]; m._nb=d[5]; m._zn=d[6]; m._s=(d[2]+' '+(d[3]||'')).toLowerCase();
   var h='<div class="pop"><b>'+(d[2]||'(بدون نام)')+'</b><br>'+(d[3]||'')+' — '+d[4];
+  h+='<br>منبع: <b>'+d[13]+'</b>';
+  if(d[14]) h+=' <span class="muted">('+d[14]+')</span>';
   h+='<br><span class="muted">محله: '+(d[5]||'—')+' | ناحیه: '+(d[6]||'—')+' | محدوده OSM: '+(d[12]||'—')+'</span>';
+  if(d[18]) h+='<br><span class="muted">محدوده Overture: '+d[18]+'</span>';
   if(d[7]) h+='<br>تلفن: <span dir="ltr">'+d[7]+'</span>';
   if(d[8]) h+='<br>وبگاه: <span dir="ltr">'+d[8]+'</span>';
   if(d[9]) h+='<br>ساعت کاری: '+d[9];
   if(d[10]) h+='<br>آدرس: '+d[10];
-  h+='<br><span class="muted">'+d[11]+'</span></div>';
+  if(d[15]) h+='<br>ثبت ملی: <b>'+d[15]+'</b>';
+  if(d[16]) h+='<br><a href="'+d[16]+'" target="_blank">مقاله ویکی‌پدیا</a>';
+  if(d[17]) h+='<br><a href="'+d[17]+'" target="_blank">تصویر</a>';
+  h+='<br><span class="muted">شناسه: '+d[11]+'</span></div>';
   m.bindPopup(h);
   markers.push(m);
 });
@@ -327,11 +610,18 @@ map_html = (map_html.replace("__DATA__", json.dumps(pts, ensure_ascii=False))
             .replace("__COL__", json.dumps(cmap, ensure_ascii=False))
             .replace("__BD__", json.dumps(boundary, ensure_ascii=False))
             .replace("__ND__", json.dumps(ndata, ensure_ascii=False))
+            .replace("__OP__", json.dumps(over_geojson, ensure_ascii=False))
+            .replace("__HEAT__", json.dumps(heat_geojson, ensure_ascii=False))
+            .replace("__HSTATS__", json.dumps(heat_stats, ensure_ascii=False))
+            .replace("__GSTATS__", json.dumps(gap_stats, ensure_ascii=False))
             .replace("__NOPT__", nopt).replace("__ZOPT__", zopt)
-            .replace("__N__", format(len(pts), ","))
+            .replace("__N__", format(len(rows), ","))
+            .replace("__NO__", format(len(ours), ","))
+            .replace("__NOP__", format(len(over_geojson), ","))
+            .replace("__NW__", format(len(wm), ","))
             .replace("__NN__", str(len(OSTAS))))
 open(f"{OUT}/region12_map.html", "w", encoding="utf-8").write(map_html)
-print("map written:", len(pts), "points")
+print("map written:", len(rows), "OSM +", len(ours), "Overture points")
 
 # ---------------------------------------------------------------- report
 def esc(s):
@@ -376,11 +666,23 @@ mrows = "".join(
     f"<td>{o['radius_m']}</td><td>{esc(o['source'])}</td></tr>"
     for o in OSTAS if o["anchor"])
 
+prof_rows = "".join(
+    f"<tr><td><b>{esc(p['محله'])}</b></td><td>{esc(p['محدوده'])}</td>"
+    f"<td>{fmt(p['مساحت (km²)'])}</td><td>{p['رکورد']:,}</td>"
+    f"<td>{fmt(p['تراکم (رکورد/km²)'], 0)}</td><td>{p['ثبت ملی']:,}</td>"
+    f"<td>{p['اثر ویکی‌داده']:,}</td><td>{p['مقاله ویکی‌پدیا']:,}</td>"
+    f"<td>{p['تصویر']:,}</td><td>{p['متصل به رکورد OSM']:,}</td>"
+    f"<td>{str(p['سهم تلفن']) + '٪' if p['سهم تلفن'] != '' else '—'}</td>"
+    f"<td>{esc(p['پرتکرارترین انواع'])}</td></tr>" for p in prof)
+
 zrows = "".join(
     f"<tr><td>{esc(z['name'])}</td><td>{z['area_km2']:.2f}</td><td>{z['pois']:,}</td>"
     f"<td>{z['streets']:,}</td><td>{z['street_km']:.1f}</td>"
     f"<td>{esc('، '.join(c for c, _ in z['top_cats']))}</td></tr>"
     for z in stats["zones"])
+
+over_counts = Counter(p["subtype"] for p in over_polys)
+over_rows = "".join(f"<tr><td>{esc(k or '—')}</td><td>{v}</td></tr>" for k, v in over_counts.items())
 
 # per-neighbourhood detail
 cats_by_nb = defaultdict(Counter)
@@ -442,6 +744,8 @@ code{{background:#eef1f5;padding:1px 5px;border-radius:3px;direction:ltr;display
 <div><b>{stats['streets']:,}</b>قطعه خیابان</div>
 <div><b>{stats['street_names']:,}</b>نام خیابان یکتا</div>
 <div><b>{stats['street_km']:,.1f}</b>کیلومتر معبر</div>
+<div><b>{len(wm):,}</b>اثر و نقطه ویکی‌داده</div>
+<div><b>{sum(1 for m in wm if m.get('heritage')):,}</b>اثر ثبت ملی</div>
 <div><b>{stats['district_area_km2']:.2f}</b>کیلومترمربع</div>
 </div>
 
@@ -473,6 +777,20 @@ code{{background:#eef1f5;padding:1px 5px;border-radius:3px;direction:ltr;display
 
 <h2>۳. نواحی شهرداری</h2>
 <table><tr><th>ناحیه</th><th>مساحت (km²)</th><th>رکورد</th><th>قطعه خیابان</th><th>طول معابر (km)</th><th>پرتکرارترین انواع</th></tr>{zrows}</table>
+
+<h3>محدوده‌های Overture (microhood/macrohood)</h3>
+<p>پلیگون‌های Overture برای خوشه‌بندی زیرمحله‌ای و مرزهای غیررسمی به نقشه اضافه شدند (لایهٔ نارنجی). هر رکورد یک برچسب «محدوده Overture» از کوچک‌ترین پلیگون شامل آن نقطه گرفته است. برگه «محدوده‌های Overture» در اکسل فهرست کامل ۶۱ پلیگون را دارد.</p>
+<table><tr><th>نوع</th><th>تعداد</th></tr>{over_rows}</table>
+
+<h2>۳٫۱. پروفایل محله‌به‌محله</h2>
+<p>این جدول برای هر یک از ۲۰ محله رسمی، حجم داده، کیفیت داده و شمار آثار ثبت‌شده را کنار هم می‌گذارد.
+ستون‌های «ثبت ملی»، «مقاله» و «تصویر» از ویکی‌داده می‌آیند (CC0).
+ستون «متصل به رکورد OSM» می‌گوید چند اثر ویکی‌داده به یک رکورد OSM وصل شده و اطلاعاتش را روی همان رکورد گذاشته است.
+اثرهایی که رکورد OSM ندارند، لایه جداگانه «ویکی‌داده» روی نقشه دارند.</p>
+<table><tr><th>محله</th><th>محدوده</th><th>مساحت (km²)</th><th>رکورد</th><th>تراکم</th>
+<th>ثبت ملی</th><th>اثر ویکی‌داده</th><th>مقاله</th><th>تصویر</th><th>متصل به OSM</th>
+<th>سهم تلفن</th><th>پرتکرارترین انواع</th></tr>{prof_rows}</table>
+<p class="small">فایل این جدول: <code>region12_neighborhood_profile.csv</code> و برگه «پروفایل محله‌ها» در اکسل.</p>
 
 <h2>۴. توزیع گروه‌ها</h2>
 <table><tr><th>گروه</th><th>تعداد</th><th>سهم</th><th></th></tr>{grows}</table>
@@ -526,6 +844,7 @@ code{{background:#eef1f5;padding:1px 5px;border-radius:3px;direction:ltr;display
 <tr><td><code>region12_streets.csv</code></td><td>قطعات خیابان با طول، خط عبور، روسازی، سرعت مجاز و محله</td></tr>
 <tr><td><code>region12_neighborhoods.csv</code></td><td>جدول محله‌ها با مساحت، تراکم و تعداد هر گروه</td></tr>
 <tr><td><code>region12_official_neighborhoods.csv</code></td><td>جدول ۲۰ محله رسمی با نوع، محدوده OSM، رکورد و خیابان</td></tr>
+<tr><td><code>region12_neighborhood_profile.csv</code></td><td>پروفایل ۲۰ محله رسمی: حجم، کیفیت، ثبت ملی، مقاله و تصویر</td></tr>
 <tr><td><code>region12_neighborhood_mapping.csv</code></td><td>نقشه تناظر نام رسمی با محدوده OSM، نقطه شاخص و شعاع پوشش</td></tr>
 <tr><td><code>region12_buildings.csv</code></td><td>ساختمان‌ها با پلاک، تعداد طبقه و مساحت</td></tr>
 <tr><td><code>region12_addresses.csv</code></td><td>نقاط آدرس بدون نام مکان</td></tr>
@@ -562,6 +881,12 @@ for c in stats["cats"][:10]:
 md += ["\n## ۱۰ خیابان اصلی\n", "| خیابان | طول (km) |", "|---|---|"]
 for n, l in stats["top_streets"][:10]:
     md.append(f"| {n} | {l / 1000:.2f} |")
+md += ["\n## پروفایل محله‌ها و آثار ویکی‌داده\n",
+       "| محله | رکورد | ثبت ملی | اثر ویکی‌داده | مقاله | تصویر |",
+       "|---|---|---|---|---|---|"]
+for p in prof:
+    md.append(f"| {p['محله']} | {p['رکورد']:,} | {p['ثبت ملی']} | {p['اثر ویکی‌داده']} | "
+              f"{p['مقاله ویکی‌پدیا']} | {p['تصویر']} |")
 md += ["\n> این داده از OpenStreetMap است، نه گوگل مپ. استخراج انبوه از گوگل مپ مجاز نیست.\n"]
 open(f"{OUT}/region12_summary.md", "w", encoding="utf-8").write("\n".join(md))
 print("report + md written")

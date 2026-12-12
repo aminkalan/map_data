@@ -1,0 +1,304 @@
+{
+ "overture_release": "2026-11-18.0",
+ "sources": {
+  "overture_divisions": {
+   "polygons_intersecting": 61,
+   "official_matched": 13,
+   "official_missing": [
+    "عودلاجان",
+    "ارگ",
+    "سعدی",
+    "لاله‌زار",
+    "مولوی",
+    "امین‌حضور",
+    "پانزده خرداد"
+   ],
+   "microhood": 20,
+   "macrohood": [
+    "منطقه ۱۲ شهر تهران",
+    "منطقه ۱۴ شهر تهران",
+    "منطقه ۱۳ شهر تهران",
+    "منطقه ۷ شهر تهران"
+   ],
+   "neighborhood_area_km2_sum": 16.059,
+   "area_diff_vs_osm": {
+    "فردوسی": 0.014,
+    "هرندی": 0.012,
+    "سنگلج": 0.011,
+    "بازار": 0.01,
+    "بهارستان": 0.01,
+    "دروازه شمیران": 0.008,
+    "ایران": 0.008,
+    "پامنار": 0.008,
+    "تختی": 0.006,
+    "کوثر": 0.006,
+    "آبشار": 0.005,
+    "قیام": 0.005,
+    "امامزاده یحیی": 0.005
+   },
+   "iou_vs_osm": {
+    "فردوسی": 1.0,
+    "هرندی": 1.0,
+    "سنگلج": 1.0,
+    "بازار": 1.0,
+    "بهارستان": 1.0,
+    "دروازه شمیران": 1.0,
+    "ایران": 1.0,
+    "پامنار": 1.0,
+    "تختی": 1.0,
+    "کوثر": 1.0,
+    "آبشار": 1.0,
+    "قیام": 1.0,
+    "امامزاده یحیی": 1.0
+   },
+   "license": "ODbL (OSM-derived)"
+  },
+  "overture_places": {
+   "total": 980,
+   "new_vs_osm": 17,
+   "duplicate_name": 16,
+   "near_other_name": 947,
+   "new_top_categories": [
+    [
+     "park",
+     2
+    ],
+    [
+     "professional_service",
+     1
+    ],
+    [
+     "charity_organization",
+     1
+    ],
+    [
+     "abuse_and_addiction_treatment_center",
+     1
+    ],
+    [
+     "carpet_store",
+     1
+    ],
+    [
+     "manufacturer",
+     1
+    ],
+    [
+     "cosmetics_and_fragrance_store",
+     1
+    ],
+    [
+     "party_and_event_planning",
+     1
+    ],
+    [
+     "gym",
+     1
+    ],
+    [
+     "historic_site",
+     1
+    ]
+   ],
+   "top_categories": [
+    [
+     "cafe",
+     47
+    ],
+    [
+     "historic_site",
+     27
+    ],
+    [
+     "shopping",
+     27
+    ],
+    [
+     "",
+     26
+    ],
+    [
+     "persian_restaurant",
+     25
+    ],
+    [
+     "hotel",
+     24
+    ],
+    [
+     "government_office",
+     20
+    ],
+    [
+     "shopping_mall",
+     18
+    ],
+    [
+     "hospital",
+     18
+    ],
+    [
+     "history_museum",
+     18
+    ]
+   ],
+   "per_official_new": [
+    [
+     "هرندی",
+     5
+    ],
+    [
+     "سنگلج",
+     2
+    ],
+    [
+     "پامنار",
+     2
+    ],
+    [
+     "بازار",
+     2
+    ],
+    [
+     "قیام",
+     1
+    ],
+    [
+     "تختی",
+     1
+    ],
+    [
+     "ایران",
+     1
+    ],
+    [
+     "آبشار",
+     1
+    ],
+    [
+     "دروازه شمیران",
+     1
+    ],
+    [
+     "فردوسی",
+     1
+    ]
+   ],
+   "dataset_mix": [
+    [
+     "Overture",
+     980
+    ],
+    [
+     "meta",
+     923
+    ],
+    [
+     "Foursquare",
+     56
+    ],
+    [
+     "Microsoft",
+     1
+    ]
+   ],
+   "license": "source-dependent (CDLA-Permissive-2.0 / Apache-2.0); Divisions ODbL"
+  },
+  "wikidata": {
+   "items_in_bbox": 1043,
+   "items_in_district": 554,
+   "with_heritage": 173,
+   "with_wikipedia": 280,
+   "with_image": 378,
+   "in_osm": 0,
+   "new_vs_osm": 554,
+   "per_official": [
+    [
+     "فردوسی",
+     144
+    ],
+    [
+     "بهارستان",
+     52
+    ],
+    [
+     "سنگلج",
+     52
+    ],
+    [
+     "بازار",
+     39
+    ],
+    [
+     "پامنار",
+     39
+    ],
+    [
+     "ارگ",
+     36
+    ],
+    [
+     "امامزاده یحیی",
+     34
+    ],
+    [
+     "دروازه شمیران",
+     26
+    ],
+    [
+     "ایران",
+     25
+    ],
+    [
+     "هرندی",
+     17
+    ],
+    [
+     "لاله‌زار",
+     16
+    ],
+    [
+     "پانزده خرداد",
+     15
+    ],
+    [
+     "عودلاجان",
+     13
+    ],
+    [
+     "مولوی",
+     11
+    ],
+    [
+     "سعدی",
+     9
+    ],
+    [
+     "امین‌حضور",
+     8
+    ],
+    [
+     "قیام",
+     8
+    ],
+    [
+     "آبشار",
+     4
+    ],
+    [
+     "تختی",
+     3
+    ],
+    [
+     "کوثر",
+     3
+    ]
+   ],
+   "license": "CC0"
+  }
+ },
+ "baseline_osm": {
+  "records": 3880,
+  "named": 3185
+ }
+}
