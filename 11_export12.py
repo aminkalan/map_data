@@ -508,7 +508,7 @@ body{margin:0;font-family:Tahoma,sans-serif;background:#f5f6f8;font-size:13px}
 <script>
 var DATA=__DATA__, ND=__ND__, BD=__BD__, COL=__COL__, OVER=__OP__, HEAT=__HEAT__, HSTATS=__HSTATS__, GSTATS=__GSTATS__;
 var map=L.map('map').setView([35.6797,51.4295],14);
-L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; OpenStreetMap'}).addTo(map);
+L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,attribution:'Tiles &copy; Esri'}).addTo(map);
 var bd=L.geoJSON(BD,{style:{color:'#c0392b',weight:3,fill:false,dashArray:'6 4'}}).addTo(map);
 var nlayer=L.geoJSON(null,{style:function(f){return {color:'#1f4e78',weight:1.4,fillColor:'#1f4e78',fillOpacity:.05,dashArray:'4 3'}},
   onEachFeature:function(f,l){var p=f.properties;
