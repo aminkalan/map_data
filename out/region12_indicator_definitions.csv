@@ -1,0 +1,37 @@
+﻿id,dimension,indicator,definition,source,current_column_or_needed_dataset,direction,weight,available_now,mahalle_coverage
+c1,cultural,Heritage sites per km2,National-register and Wikidata heritage places per km2,Wikidata / national register (out/region12_neighborhood_profile.csv),profile: 'ثبت ملی' / area_km2,+,0.14,yes,20/20
+c2,cultural,Wikipedia-notable places per km2,Places with a Wikipedia article per km2,Wikipedia / Wikidata (out/region12_neighborhood_profile.csv),profile: 'مقاله ویکی‌پدیا' / area_km2,+,0.10,yes,20/20
+c3,cultural,Cultural venues per km2,"Cinema, theatre, culture house, art centre, event hall, library, artwork per km2",OpenStreetMap (out/region12_pois.csv),pois.category in cultural set / area_km2,+,0.14,yes,20/20
+c4,cultural,Museums and attractions per km2,"Museum, visitor attraction, monument, tomb, castle, zoo, aquarium per km2",OpenStreetMap (out/region12_pois.csv),pois.category in attraction set / area_km2,+,0.10,yes,20/20
+c5,cultural,Cultural POI share (%),Share of all POIs that are cultural venues or attractions,OpenStreetMap (out/region12_pois.csv),pois.group / pois,+,0.08,yes,20/20
+c6,cultural,Places of worship per km2,"Mosques, churches and other places of worship per km2 (community anchor)",OpenStreetMap (out/region12_pois.csv),pois.group = 'مذهبی' / area_km2,+,0.09,yes,20/20
+c7,cultural,Tourism and accommodation share (%),Share of POIs in tourism or accommodation groups,OpenStreetMap (out/region12_pois.csv),"pois.group in ('گردشگری','اقامت') / pois",+,0.05,yes,20/20
+c8,cultural,Heritage sites with photo (%),Share of heritage sites that have a Wikimedia image (documentation level),Wikimedia Commons / Wikidata (out/region12_extra_landmarks.csv),landmarks.image not empty / landmarks.heritage not empty,+,0.05,yes,20/20
+c9,cultural,"Cultural participation per 1,000 residents","Yearly visits to cultural venues per 1,000 residents",Ministry of Culture and Islamic Guidance / city survey,NEEDED: participation counts per mahalle,+,0.10,no,0/20
+c10,cultural,"Libraries and bookshops per 10,000 residents","Public libraries plus bookshops per 10,000 residents",OSM + population register,NEEDED: population by mahalle,+,0.05,no,0/20
+c11,cultural,Cultural budget per capita,Municipal culture and heritage budget per resident,District 12 municipality budget,NEEDED: budget lines per mahalle,+,0.05,no,0/20
+c12,cultural,Heritage buildings in good condition (%),Share of registered heritage buildings rated sound,Cultural Heritage Directorate inspection,NEEDED: condition survey per building,+,0.05,no,0/20
+s1,social,Education facilities per km2,"Schools, colleges and universities per km2",OpenStreetMap (out/region12_pois.csv),pois.group = 'آموزش' / area_km2,+,0.14,yes,20/20
+s2,social,Health facilities per km2,"Hospitals, clinics, pharmacies and labs per km2",OpenStreetMap (out/region12_pois.csv),pois.group = 'سلامت و درمان' / area_km2,+,0.14,yes,20/20
+s3,social,400 m access to key services (%),"Share of area within 400 m of school, pharmacy, park and bakery",OSM (out/region12_access.csv),access.any_pct_400,+,0.14,yes,13/20
+s4,social,Walkability index,"Combined walk network, intersection and service proximity score",OSM (out/region12_walkability.csv),walkability.walkability_index,+,0.10,yes,13/20
+s5,social,Service density per km2,All service POIs per km2,OSM (out/region12_gap.csv),gap.service_per_km2,+,0.10,yes,13/20
+s6,social,Public and financial services per km2,"Public administration, bank, post, police, utilities per km2",OpenStreetMap (out/region12_pois.csv),"pois.group in ('اداری و عمومی','خدمات شهری و مالی') / area_km2",+,0.08,yes,20/20
+s7,social,"Social facilities per 10,000 residents","Kindergartens, elderly care and social facilities per 10,000 residents",OSM + population register,NEEDED: population by mahalle,+,0.05,no,0/20
+s8,social,Residential density (residents/km2),Residents per km2 (urban social density),Population register / census,NEEDED: population by mahalle,+,0.05,no,0/20
+s9,social,Working-age share (%),Share of residents aged 15-64,"Census 1395, Statistics Centre of Iran",NEEDED: age structure by mahalle,+,0.05,no,0/20
+s10,social,Social trust index,Survey score of trust in neighbours and local institutions,City social survey / university panel,NEEDED: survey sample by mahalle,+,0.05,no,0/20
+s11,social,Volunteer participation (%),Share of residents in local associations or volunteer work,City social survey / NGO registry,NEEDED: survey or registry by mahalle,+,0.05,no,0/20
+s12,social,Voter turnout (%),Turnout in the last local or national election,"Ministry of Interior, per polling station",NEEDED: polling-station results mapped to mahalle,+,0.05,no,0/20
+d1,deprivation,Service gap score,Composite service gap score (higher = fewer services nearby),OSM (out/region12_gap.csv),gap.gap_score,+,0.13,yes,13/20
+d2,deprivation,Low service density,"All service POIs per km2, reversed (low density = deprived)",OSM (out/region12_gap.csv),gap.service_per_km2 (sign -),-,0.09,yes,13/20
+d3,deprivation,Low walkability,"Walkability index, reversed (low walkability = deprived)",OSM (out/region12_walkability.csv),walkability.walkability_index (sign -),-,0.08,yes,13/20
+d4,deprivation,Dead-end street length (%),Share of street length that ends in a dead end,OSM (out/region12_network_quality.csv),network_quality.dead_end_length_pct,+,0.07,yes,13/20
+d5,deprivation,Unemployment rate (%),Share of the active population without work,"Census 1395, Statistics Centre of Iran",NEEDED: employment by mahalle,+,0.12,no,0/20
+d6,deprivation,Illiteracy rate (%),Share of residents aged 6+ who cannot read and write,"Census 1395, Statistics Centre of Iran",NEEDED: literacy by mahalle,+,0.10,no,0/20
+d7,deprivation,Adults without a diploma (%),Share of residents aged 20+ without a high-school diploma,"Census 1395, Statistics Centre of Iran",NEEDED: education by mahalle,+,0.08,no,0/20
+d8,deprivation,Overcrowding (persons per room),Mean number of residents per habitable room,"Census 1395, Statistics Centre of Iran",NEEDED: housing by mahalle,+,0.08,no,0/20
+d9,deprivation,Households without a car (%),Share of households that own no private car,"Census 1395, Statistics Centre of Iran",NEEDED: household assets by mahalle,+,0.06,no,0/20
+d10,deprivation,Old or deteriorated fabric (%),Share of built area inside the deteriorated-fabric boundary,Urban Renewal Company / District 12 municipality,NEEDED: فرسوده polygon layer,+,0.10,no,0/20
+d11,deprivation,Dependency ratio,Residents under 15 and over 64 per 100 residents aged 15-64,"Census 1395, Statistics Centre of Iran",NEEDED: age structure by mahalle,+,0.05,no,0/20
+d12,deprivation,Homes without piped water (%),Share of dwellings without piped water,"Census 1395, Statistics Centre of Iran",NEEDED: housing by mahalle,+,0.04,no,0/20

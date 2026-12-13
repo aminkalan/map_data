@@ -291,6 +291,54 @@ sheet("آدرس‌ها", ACOLS, addresses)
 sheet("پروفایل محله‌ها", PROFILE_COLS, prof,
       widths={"محله": 26, "پرتکرارترین انواع": 40})
 
+# ------------------------------- indicator indices + 36-indicator matrix (18_indicator_matrix_12.py)
+IDX_SUM = f"{OUT}/region12_indices_summary.csv"
+IDX_MAT = f"{OUT}/region12_indicator_matrix.csv"
+idx_summary, idx_matrix, MAT_IDS = [], [], []
+if os.path.exists(IDX_SUM) and os.path.exists(IDX_MAT):
+    idx_summary = list(csv.DictReader(open(IDX_SUM, encoding="utf-8-sig")))
+    idx_matrix = list(csv.DictReader(open(IDX_MAT, encoding="utf-8-sig")))
+    MAT_IDS = [c for c in idx_matrix[0].keys()
+               if c not in ("mahalle", "name_en", "area_km2", "area_basis", "pois")]
+
+
+def num(v):
+    try:
+        return float(v)
+    except (TypeError, ValueError):
+        return ""
+
+
+if idx_summary:
+    idx_cols = ["محله", "نام لاتین", "امتیاز فرهنگی", "پوشش وزن فرهنگی", "رتبه فرهنگی",
+                "امتیاز اجتماعی", "پوشش وزن اجتماعی", "رتبه اجتماعی",
+                "امتیاز محرومیت", "پوشش وزن محرومیت", "رتبه محرومیت",
+                "مبنای محدوده", "تعداد محله در گروه"]
+    def rank(v):
+        return int(float(v)) if v not in ("", None) else ""
+
+    idx_data = [{"محله": s["mahalle"], "نام لاتین": s["name_en"],
+                 "امتیاز فرهنگی": num(s["cultural_score_0_100"]),
+                 "پوشش وزن فرهنگی": num(s["cultural_weight_covered"]),
+                 "رتبه فرهنگی": rank(s["cultural_rank_in_group"]),
+                 "امتیاز اجتماعی": num(s["social_score_0_100"]),
+                 "پوشش وزن اجتماعی": num(s["social_weight_covered"]),
+                 "رتبه اجتماعی": rank(s["social_rank_in_group"]),
+                 "امتیاز محرومیت": num(s["deprivation_score_0_100"]),
+                 "پوشش وزن محرومیت": num(s["deprivation_weight_covered"]),
+                 "رتبه محرومیت": rank(s["deprivation_rank_in_group"]),
+                 "مبنای محدوده": s["area_basis"],
+                 "تعداد محله در گروه": rank(s["group_n"])} for s in idx_summary]
+    sheet("شاخص‌های محله", idx_cols, idx_data,
+          widths={"محله": 26, "نام لاتین": 26, "مبنای محدوده": 18})
+    mat_cols = ["محله", "نام لاتین", "مساحت (km²)", "مبنای محدوده", "رکورد"] + MAT_IDS
+    mat_data = [{"محله": m["mahalle"], "نام لاتین": m["name_en"],
+                 "مساحت (km²)": num(m["area_km2"]), "مبنای محدوده": m["area_basis"],
+                 "رکورد": m["pois"],
+                 **{i: num(m[i]) for i in MAT_IDS}} for m in idx_matrix]
+    sheet("ماتریس ۳۶ شاخص", mat_cols, mat_data, widths={"محله": 26, "نام لاتین": 26})
+    print("indicator sheets:", len(idx_summary), "x", len(MAT_IDS))
+
 WCOLS = ["نام", "نوع", "ثبت ملی", "مقاله ویکی‌پدیا", "تصویر", "محله رسمی",
          "محدوده OSM", "عرض جغرافیایی", "طول جغرافیایی", "شناسه ویکی‌داده", "وضعیت"]
 wdata = [{"نام": m_["name"], "نوع": m_.get("types", ""), "ثبت ملی": m_.get("heritage", ""),
@@ -710,6 +758,50 @@ places_rows = "".join(
     f"<td><span dir='ltr'>{p['lat']:.5f}, {p['lon']:.5f}</span></td></tr>"
     for p in stats["place_nodes"] if p["place"] == "neighbourhood")
 
+# ------------------------------------------- indicator section for the report
+def _sc(v, nd=1):
+    try:
+        return f"{float(v):,.{nd}f}"
+    except (TypeError, ValueError):
+        return "—"
+
+
+idx_section = ""
+if idx_summary:
+    def _asp(v):
+        return "چندضلعی رسمی" if v == "polygon_exact" else (
+            "دایره شاخص (تقریبی)" if v == "anchor_approx" else str(v))
+
+    _r = "".join(
+        f"<tr><td><b>{esc(s['mahalle'])}</b></td>"
+        f"<td>{_sc(s['cultural_score_0_100'])}</td><td class='small'>{_sc(s['cultural_weight_covered'], 2)}</td>"
+        f"<td>{s['cultural_rank_in_group'] or '—'}</td>"
+        f"<td>{_sc(s['social_score_0_100'])}</td><td class='small'>{_sc(s['social_weight_covered'], 2)}</td>"
+        f"<td>{s['social_rank_in_group'] or '—'}</td>"
+        f"<td>{_sc(s['deprivation_score_0_100'])}</td><td class='small'>{_sc(s['deprivation_weight_covered'], 2)}</td>"
+        f"<td>{s['deprivation_rank_in_group'] or '—'}</td>"
+        f"<td>{_asp(s['area_basis'])}</td></tr>" for s in idx_summary)
+    idx_section = f"""
+<h2>۳٫۲. شاخص‌های وضعیت اجتماعی، فرهنگی و محرومیت</h2>
+<p>این شاخص‌ها از ۳۶ نماگر ساخته شده‌اند: ۱۲ نماگر فرهنگی، ۱۲ نماگر اجتماعی و ۱۲ نماگر محرومیت.
+هر نماگر یک وزن دارد و وزن‌های هر بُعد جمعاً ۱٫۰۰ است.
+امتیاز هر محله از میانگین وزنی z مقاوم (میانه و MAD، بریده در بازه ±۳) می‌آید و سپس برای خوانایی به بازه ۰ تا ۱۰۰ برده می‌شود.
+ستون «پوشش وزن» کنار هر امتیاز می‌گوید چه سهمی از وزن آن بُعد واقعاً محاسبه شده است.
+امتیاز با وزن‌های موجود باز نرمال می‌شود، پس امتیاز با پوشش ۰٫۳۷ را نباید با امتیاز پوشش ۰٫۷۵ هم‌تراز خواند.</p>
+<div class="scrollx"><table><tr><th>محله</th><th>فرهنگی</th><th>پوشش وزن</th><th>رتبه</th>
+<th>اجتماعی</th><th>پوشش وزن</th><th>رتبه</th>
+<th>محرومیت</th><th>پوشش وزن</th><th>رتبه</th><th>مبنای محدوده</th></tr>{_r}</table></div>
+<p class="small">فایل‌ها: <code>region12_indices_summary.csv</code> و <code>region12_indicator_matrix.csv</code>؛
+برگه‌های «شاخص‌های محله» و «ماتریس ۳۶ شاخص» در اکسل. تعریف کامل ۳۶ نماگر، منبع، جهت و وزن در
+<code>region12_indicator_definitions.csv</code> و <code>region12_indicator_matrix.md</code> است.</p>
+<div class="note">
+<p><b>سه محدودیت را در خواندن این جدول در نظر بگیرید.</b></p>
+<p>۱) رتبه‌ها فقط داخل هر گروه معنا دارند. ۱۳ محله چندضلعی رسمی دارند و ۷ محله تاریخی (سعدی، ارگ، لاله‌زار، پانزده خرداد، مولوی، امین‌حضور، عودلاجان) فقط یک دایره حول نقطه شاخص دارند؛ تراکم آن‌ها سقف است، نه مقدار دقیق.</p>
+<p>۲) پوشش داده یکسان نیست: فرهنگی ۰٫۷۰ تا ۰٫۷۵، اجتماعی ۰٫۷۰ برای ۱۳ محله و ۰٫۳۶ برای ۷ محله، محرومیت ۰٫۳۷ و فقط برای ۱۳ محله.</p>
+<p>۳) شمارش‌های OSM «خدمات نقشه‌شده» را می‌سنجند، نه کیفیت یا میزان استفاده را. جمعیت محله، بیکاری، سواد و مسکن هنوز در پروژه نیست؛ تا آن زمان این امتیازها شاخص دسترسی به خدمات هستند، نه سنجه مستقیم پایگاه اجتماعی.</p>
+</div>
+"""
+
 report = f"""<!DOCTYPE html><html lang="fa" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>گزارش داده‌های منطقه ۱۲ تهران</title>
@@ -731,6 +823,7 @@ summary{{cursor:pointer;color:#1f4e78;padding:4px 0}}
 .two{{display:flex;gap:16px;flex-wrap:wrap}} .two table{{flex:1;min-width:280px}}
 code{{background:#eef1f5;padding:1px 5px;border-radius:3px;direction:ltr;display:inline-block}}
 .small{{font-size:12px;color:#555}}
+.scrollx{{overflow-x:auto}}
 </style></head><body>
 <h1>داده‌های منطقه ۱۲ شهرداری تهران</h1>
 <p>تاریخ تهیه: {stats['generated']} — منبع: OpenStreetMap (استخراج تهران، ۵ دسامبر ۲۰۲۶) — مجوز داده: ODbL</p>
@@ -792,6 +885,7 @@ code{{background:#eef1f5;padding:1px 5px;border-radius:3px;direction:ltr;display
 <th>سهم تلفن</th><th>پرتکرارترین انواع</th></tr>{prof_rows}</table>
 <p class="small">فایل این جدول: <code>region12_neighborhood_profile.csv</code> و برگه «پروفایل محله‌ها» در اکسل.</p>
 
+{idx_section}
 <h2>۴. توزیع گروه‌ها</h2>
 <table><tr><th>گروه</th><th>تعداد</th><th>سهم</th><th></th></tr>{grows}</table>
 
@@ -851,6 +945,9 @@ code{{background:#eef1f5;padding:1px 5px;border-radius:3px;direction:ltr;display
 <tr><td><code>region12_pois.geojson</code></td><td>لایه مکانی نقاط و مرز منطقه برای GIS</td></tr>
 <tr><td><code>region12_neighborhoods.geojson</code></td><td>چندضلعی محله‌ها با تعداد رکورد</td></tr>
 <tr><td><code>region12_map.html</code></td><td>نقشه تعاملی با فیلتر گروه، محله، ناحیه و جستجوی نام</td></tr>
+<tr><td><code>region12_indices_summary.csv</code></td><td>امتیاز فرهنگی، اجتماعی و محرومیت ۲۰ محله با پوشش وزن و رتبه</td></tr>
+<tr><td><code>region12_indicator_matrix.csv</code></td><td>مقدار خام ۳۶ نماگر برای ۲۰ محله</td></tr>
+<tr><td><code>region12_indicator_definitions.csv</code></td><td>تعریف، منبع، جهت و وزن ۳۶ نماگر</td></tr>
 </table>
 <p class="small">تولید‌شده در {date.today().isoformat()} — داده © OpenStreetMap contributors، مجوز ODbL.</p>
 </body></html>"""
