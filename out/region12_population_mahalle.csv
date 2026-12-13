@@ -1,0 +1,21 @@
+﻿mahalle,area_km2,census_zones,POPULATION,NO_FAMILY,POP_MEN,POP_WOMEN,POP_LITRAC,POP_WORKER,POP_NOWORK,SUM_VAHED,POP_OVER6,POP_OVER10,POP_UNDER5,population_api_data_tehran_ir,source_note
+فردوسی,2.0797,15,22382,5464,12225,10157,19548,6174,412,5360,20836,19246,1546,7637,census zones of the GIS repository
+بهارستان,1.5267,12,22645,5897,11314,11331,19462,6254,345,5728,20917,19163,1728,15128,census zones of the GIS repository
+سنگلج,1.6067,12,23341,6280,11846,11495,18516,6526,367,5406,21231,19306,2110,25040,census zones of the GIS repository
+سعدی,0.4529,0,0,0,0,0,0,0,0,0,0,0,0,,"no polygon, so no census zone falls inside the circle"
+پامنار,1.1995,5,7591,1931,3956,3635,5609,2128,92,1176,6842,6151,749,,census zones of the GIS repository
+بازار,1.5588,13,12658,3325,6658,6000,9291,3742,123,2171,11374,10214,1284,4273,census zones of the GIS repository
+ارگ,0.4529,0,0,0,0,0,0,0,0,0,0,0,0,,"no polygon, so no census zone falls inside the circle"
+دروازه شمیران,1.2311,15,29569,8001,15129,14440,25126,8319,425,7605,27148,24818,2421,33637,census zones of the GIS repository
+لاله‌زار,0.2823,0,0,0,0,0,0,0,0,0,0,0,0,,"no polygon, so no census zone falls inside the circle"
+هرندی,1.7615,19,37063,9176,19368,17695,25760,9826,664,5605,33051,29543,4012,24479,census zones of the GIS repository
+ایران,1.2264,12,23681,6295,11889,11792,20164,6242,381,6110,21740,19804,1941,22600,census zones of the GIS repository
+قیام,0.6928,10,19251,5068,9798,9453,15864,5198,291,3995,17589,16001,1662,19355,census zones of the GIS repository
+تختی,0.8643,9,21110,4972,10835,10275,16269,5698,521,3850,19093,17130,2017,24584,census zones of the GIS repository
+پانزده خرداد,0.2823,0,0,0,0,0,0,0,0,0,0,0,0,,"no polygon, so no census zone falls inside the circle"
+مولوی,0.3842,0,0,0,0,0,0,0,0,0,0,0,0,,"no polygon, so no census zone falls inside the circle"
+آبشار,0.7544,13,26587,7059,13395,13192,21941,7146,203,6272,24259,22025,2328,24186,census zones of the GIS repository
+امامزاده یحیی,0.6868,0,0,0,0,0,0,0,0,0,0,0,0,11318,"no polygon, so no census zone falls inside the circle"
+کوثر,0.8231,16,32798,8340,16770,16028,24748,8999,500,6331,29444,26491,3354,26623,census zones of the GIS repository
+امین‌حضور,0.1807,0,0,0,0,0,0,0,0,0,0,0,0,,"no polygon, so no census zone falls inside the circle"
+عودلاجان,0.3212,0,0,0,0,0,0,0,0,0,0,0,0,,"no polygon, so no census zone falls inside the circle"

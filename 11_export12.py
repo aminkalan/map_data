@@ -339,6 +339,78 @@ if idx_summary:
     sheet("ماتریس ۳۶ شاخص", mat_cols, mat_data, widths={"محله": 26, "نام لاتین": 26})
     print("indicator sheets:", len(idx_summary), "x", len(MAT_IDS))
 
+# ------------------------------- GIS repository: population, land use, layers (19_gis_repo_12.py)
+def _load(name):
+    p = os.path.join(OUT, name)
+    return list(csv.DictReader(open(p, encoding="utf-8-sig"))) if os.path.exists(p) else []
+
+# population sheet
+pop_rows = _load("region12_population_mahalle.csv")
+if pop_rows:
+    pop_cols = ["محله", "مساحت (km²)", "نواحی سرشماری", "جمعیت (سرشماری)",
+                "خانوار", "مرد", "زن", "باسواد", "شاغل", "بیکار", "واحد مسکونی",
+                "۶ سال به بالا", "۱۰ سال به بالا", "زیر ۵ سال",
+                "جمعیت (data.tehran.ir)", "منبع"]
+    pop_data = [{"محله": r["mahalle"], "مساحت (km²)": num(r["area_km2"]),
+                 " zones سرشماری": num(r["census_zones"]),
+                 "جمعیت (سرشماری)": num(r["POPULATION"]),
+                 "خانوار": num(r["NO_FAMILY"]), "مرد": num(r["POP_MEN"]),
+                 "زن": num(r["POP_WOMEN"]), "باسواد": num(r["POP_LITRAC"]),
+                 "شاغل": num(r["POP_WORKER"]), "بیکار": num(r["POP_NOWORK"]),
+                 "واحد مسکونی": num(r["SUM_VAHED"]),
+                 "۶ سال به بالا": num(r["POP_OVER6"]),
+                 "۱۰ سال به بالا": num(r["POP_OVER10"]),
+                 "زیر ۵ سال": num(r["POP_UNDER5"]),
+                 "جمعیت (data.tehran.ir)": r["population_api_data_tehran_ir"],
+                 "منبع": r["source_note"]} for r in pop_rows]
+    sheet("جمعیت محله", pop_cols, pop_data, widths={"محله": 26, "منبع": 52})
+
+# land use sheet
+lu_rows = _load("region12_landuse_mahalle.csv")
+if lu_rows:
+    lu_codes = [c for c in lu_rows[0].keys() if c.startswith("code")]
+    lu_cols = ["محله", "مساحت (km²)", "پوشش کاربری (m²)"] + lu_codes
+    lu_data = [{"محله": r["mahalle"], "مساحت (km²)": num(r["area_km2"]),
+                "پوشش کاربری (m²)": num(r["land_use_total_m2"])}
+               for r in lu_rows]
+    for d, r in zip(lu_data, lu_rows):
+        for c in lu_codes:
+            d[c] = num(r[c])
+    sheet("کاربری زمین", lu_cols, lu_data, widths={"محله": 26})
+
+# gis coverage sheet (selected metrics)
+gis_rows = _load("region12_gis_repo_mahalle.csv")
+if gis_rows:
+    pick = ["farsude__area_m2", "green__area_m2", "metro_station__count",
+            "metro_line__length_m", "tarikhi__length_m", "tehran_park__count",
+            "tehran_park__area_m2", "education_center__count", "library__count",
+            "medical_center__count", "worship_area__count", "cemetery__count",
+            "shrine__count", "monument__count", "sport_area__count",
+            "stadium__count", "commercial_area__count", "factory__count",
+            "industrial_complex__count", "police_station__count",
+            "pool__count", "parking__count", "museum__count", "hotel__count",
+            "service_area__count", "all_roads__length_m", "major_roads__length_m",
+            "street__length_m", "canal__length_m", "qanat__length_m",
+            "embankment__length_m", "river_line__length_m", "bridge__length_m",
+            "fence__length_m"]
+    present = [k for k in pick if k in gis_rows[0]]
+    gis_cols = ["محله", "مساحت (km²)"] + present
+    gis_data = [{"محله": r["mahalle"], "مساحت (km²)": num(r["area_km2"])}
+                for r in gis_rows]
+    for d, r in zip(gis_data, gis_rows):
+        for k in present:
+            d[k] = num(r[k])
+    sheet("پوشش GIS محله", gis_cols, gis_data, widths={"محله": 26})
+
+# inventory sheet
+inv_rows = _load("region12_gis_repo_inventory.csv")
+if inv_rows:
+    inv_cols = ["لایه", "فایل", "رکورد", "در منطقه ۱۲", "نوع", "وضعیت"]
+    inv_data = [{"لایه": r["لایه"], "فایل": r["فایل"], "رکورد": num(r["رکورد"]),
+                 "در منطقه ۱۲": num(r["در منطقه ۱۲"]), "نوع": r["نوع"],
+                 "وضعیت": r["وضعیت"]} for r in inv_rows]
+    sheet("لایههای GIS", inv_cols, inv_data, widths={"لایه": 22, "فایل": 40, "وضعیت": 28})
+
 WCOLS = ["نام", "نوع", "ثبت ملی", "مقاله ویکی‌پدیا", "تصویر", "محله رسمی",
          "محدوده OSM", "عرض جغرافیایی", "طول جغرافیایی", "شناسه ویکی‌داده", "وضعیت"]
 wdata = [{"نام": m_["name"], "نوع": m_.get("types", ""), "ثبت ملی": m_.get("heritage", ""),
@@ -515,6 +587,110 @@ if os.path.exists(_gap_stats_path):
     except Exception:
         gap_stats = {}
 
+# ---------------------------------------------------------------- walk layer (pedestrian lines)
+walk_geojson = []
+_walk_gj_path = f"{OUT}/region12_walk.geojson"
+if os.path.exists(_walk_gj_path):
+    try:
+        _wg = json.load(open(_walk_gj_path, encoding="utf-8"))
+        walk_geojson = _wg.get("features", [])
+    except Exception:
+        walk_geojson = []
+
+# ---------------------------------------------------------------- walkability layer
+walkability_geojson = []
+walkability_stats = {}
+_wk_csv_path = f"{OUT}/region12_walkability.csv"
+_wk_stats_path = f"{OUT}/walkability_stats.json"
+if os.path.exists(_wk_stats_path):
+    try:
+        walkability_stats = json.load(open(_wk_stats_path, encoding="utf-8"))
+    except Exception:
+        walkability_stats = {}
+_nb_geom = {n["name"]: mapping(wkt.loads(n["wkt"])) for n in neigh}
+if os.path.exists(_wk_csv_path):
+    _wk_rows = list(csv.DictReader(open(_wk_csv_path, encoding="utf-8-sig")))
+    _wk = []
+    for _r in _wk_rows:
+        if _r["neighbourhood"] not in _nb_geom:
+            continue
+        try:
+            _v = float(_r["walkability_index"])
+        except (TypeError, ValueError):
+            continue
+        _wk.append((_v, _r))
+    _WKC = ["#edf8e9", "#c7e9c0", "#a1d99b", "#74c476", "#31a354", "#006d2c"]
+    for _v, _r in _wk:
+        _ci = min(len(_WKC) - 1, max(0, int(_v * len(_WKC))))
+        walkability_geojson.append({
+            "type": "Feature",
+            "geometry": _nb_geom[_r["neighbourhood"]],
+            "properties": {
+                "neighbourhood": _r["neighbourhood"],
+                "walkability_index": _v,
+                "walk_km_per_km2": float(_r["walk_km_per_km2"]),
+                "intersections_per_km2": float(_r["intersections_per_km2"]),
+                "service_proximity_pct_400": float(_r["service_proximity_pct_400"]),
+                "color": _WKC[_ci],
+            },
+        })
+
+# ---------------------------------------------------------------- walk centrality layer
+centrality_geojson = []
+_cent_path = f"{OUT}/region12_walk_centrality.geojson"
+if os.path.exists(_cent_path):
+    try:
+        _cg = json.load(open(_cent_path, encoding="utf-8"))
+        _cf = _cg.get("features", [])
+    except Exception:
+        _cf = []
+    if _cf:
+        _vals = sorted(f["properties"]["betweenness"] for f in _cf)
+        _qs = [_vals[min(len(_vals) - 1, int(q * len(_vals)))] for q in (0.5, 0.75, 0.9, 0.97, 0.995)]
+        _CRC = ["#fee5d9", "#fcbba1", "#fc9272", "#fb6a4a", "#de2d26", "#a50f15"]
+        centrality_geojson = []
+        for _f in _cf:
+            _v = _f["properties"]["betweenness"]
+            _ci = sum(1 for _b in _qs if _v > _b)
+            _f["properties"]["color"] = _CRC[_ci]
+            centrality_geojson.append(_f)
+
+# ---------------------------------------------------------------- network quality layer
+network_quality_geojson = []
+_netq_path = f"{OUT}/region12_network_quality.csv"
+if os.path.exists(_netq_path):
+    _nq_rows = list(csv.DictReader(open(_netq_path, encoding="utf-8-sig")))
+    _nq_vals = sorted(float(r["dead_end_length_pct"]) for r in _nq_rows)
+    _nq_qs = [_nq_vals[min(len(_nq_vals) - 1, int(q * len(_nq_vals)))] for q in (0.2, 0.4, 0.6, 0.8)]
+    _NQC = ["#fee6ce", "#fdd0a2", "#fdae6b", "#e6550d", "#a63603"]
+    for _r in _nq_rows:
+        if _r["neighbourhood"] not in _nb_geom:
+            continue
+        _v = float(_r["dead_end_length_pct"])
+        _ci = sum(1 for _b in _nq_qs if _v > _b)
+        network_quality_geojson.append({
+            "type": "Feature",
+            "geometry": _nb_geom[_r["neighbourhood"]],
+            "properties": {
+                "neighbourhood": _r["neighbourhood"],
+                "dead_end_length_pct": _v,
+                "dead_end_per_km2": float(_r["dead_end_per_km2"]),
+                "street_km": float(_r["street_km"]),
+                "unnamed_edges_pct": float(_r["unnamed_edges_pct"]),
+                "mean_degree": float(_r["mean_degree"]),
+                "color": _NQC[_ci],
+            },
+        })
+
+# ---------------------------------------------------------------- commercial corridors layer
+corridors_geojson = []
+_corr_path = f"{OUT}/region12_corridors.geojson"
+if os.path.exists(_corr_path):
+    try:
+        corridors_geojson = json.load(open(_corr_path, encoding="utf-8")).get("features", [])
+    except Exception:
+        corridors_geojson = []
+
 map_html = """<!DOCTYPE html>
 <html lang="fa" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -549,12 +725,17 @@ body{margin:0;font-family:Tahoma,sans-serif;background:#f5f6f8;font-size:13px}
 <label><input type="checkbox" id="ovtToggle" checked><span class="dot" style="background:#ff7f0e"></span>محدوده‌های Overture</label>
 <label><input type="checkbox" id="heatToggle"><span class="dot" style="background:#cc4c02"></span>حرارت خدمات (۲۰۰ م)</label>
 <label><input type="checkbox" id="coldToggle"><span class="dot" style="background:#1f78b4"></span>سلول‌های سرد (شکاف)</label>
+<label><input type="checkbox" id="walkToggle"><span class="dot" style="background:#2ca02c"></span>پیاده‌روها</label>
+<label><input type="checkbox" id="walkabilityToggle"><span class="dot" style="background:#31a354"></span>قابلیت پیاده‌روی</label>
+<label><input type="checkbox" id="centToggle"><span class="dot" style="background:#a50f15"></span>گلوگاه‌های پیاده (مرکزیت)</label>
+<label><input type="checkbox" id="netqToggle"><span class="dot" style="background:#e6550d"></span>کیفیت شبکه معابر (بن‌بست)</label>
+<label><input type="checkbox" id="corrToggle"><span class="dot" style="background:#d94801"></span>کریدورهای تجاری</label>
 </div>
 <div id="map"></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
 <script>
-var DATA=__DATA__, ND=__ND__, BD=__BD__, COL=__COL__, OVER=__OP__, HEAT=__HEAT__, HSTATS=__HSTATS__, GSTATS=__GSTATS__;
+var DATA=__DATA__, ND=__ND__, BD=__BD__, COL=__COL__, OVER=__OP__, HEAT=__HEAT__, HSTATS=__HSTATS__, GSTATS=__GSTATS__, WALK=__WALK__, WK=__WALKABILITY__, WKSTATS=__WKSTATS__, CENT=__CENT__, NETQ=__NETQ__, CORR=__CORR__;
 var map=L.map('map').setView([35.6797,51.4295],14);
 L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,attribution:'Tiles &copy; Esri'}).addTo(map);
 var bd=L.geoJSON(BD,{style:{color:'#c0392b',weight:3,fill:false,dashArray:'6 4'}}).addTo(map);
@@ -594,6 +775,50 @@ if(HEAT && HEAT.length && GSTATS && GSTATS.q25_cell_per_km2!=null){
 }
 var coldToggle=document.getElementById('coldToggle');
 if(coldToggle){ coldToggle.onchange=function(e){ if(e.target.checked) map.addLayer(coldLayer); else map.removeLayer(coldLayer); }; }
+// walk layer (pedestrian lines)
+var walkLayer=L.geoJSON(null,{style:function(f){return {color:'#2ca02c',weight:2,opacity:.75};},
+  onEachFeature:function(f,l){var p=f.properties;
+    l.bindTooltip((p.name||'')+' — '+(p.highway||'')+' — '+(p.length_m||0)+' م',{className:'lbl',direction:'center'});
+    l.bindPopup('<div class="pop"><b>'+(p.name||'(بدون نام)')+'</b><br>نوع: '+(p.highway||'')+'<br>طول: '+(p.length_m||0)+' م<br>محله: '+(p.neighbourhood||'—')+'</div>');}});
+if(WALK && WALK.length){ WALK.forEach(function(f){ walkLayer.addData(f); }); }
+var walkToggle=document.getElementById('walkToggle');
+if(walkToggle){ walkToggle.onchange=function(e){ if(e.target.checked) map.addLayer(walkLayer); else map.removeLayer(walkLayer); }; }
+// walkability layer (neighbourhood choropleth)
+var wkLayer=L.geoJSON(null,{style:function(f){ var p=f.properties;
+  return {color:'#2f6b3a',weight:1,fillColor:p.color||'#edf8e9',fillOpacity:.55};},
+  onEachFeature:function(f,l){var p=f.properties;
+    l.bindTooltip(p.neighbourhood+' — شاخص '+p.walkability_index,{className:'lbl',direction:'center'});
+    l.bindPopup('<div class="pop"><b>'+p.neighbourhood+'</b><br>شاخص قابلیت پیاده‌روی: <b>'+p.walkability_index+'</b><br>پیاده‌رو: '+p.walk_km_per_km2+' km/km²<br>تقاطع: '+p.intersections_per_km2+'/km²<br>نزدیکی خدمات (۴۰۰ م): '+p.service_proximity_pct_400+'٪</div>');}});
+if(WK && WK.length){ WK.forEach(function(f){ wkLayer.addData(f); }); }
+var walkabilityToggle=document.getElementById('walkabilityToggle');
+if(walkabilityToggle){ walkabilityToggle.onchange=function(e){ if(e.target.checked) map.addLayer(wkLayer); else map.removeLayer(wkLayer); }; }
+// walk centrality layer (bottleneck segments)
+var centLayer=L.geoJSON(null,{style:function(f){ var p=f.properties;
+  return {color:p.color||'#a50f15',weight:1.5+4*(p.betweenness||0)/0.05,opacity:.9};},
+  onEachFeature:function(f,l){var p=f.properties;
+    l.bindTooltip((p.name||'(بدون نام)')+' — '+p.betweenness,{className:'lbl',direction:'center'});
+    l.bindPopup('<div class="pop"><b>'+(p.name||'(بدون نام)')+'</b><br>مرکزیت (betweenness): '+p.betweenness+'<br>نوع: '+p.highway+'<br>طول: '+p.length_m+' م<br>محله: '+(p.neighbourhood||'—')+'</div>');}});
+if(CENT && CENT.length){ CENT.forEach(function(f){ centLayer.addData(f); }); }
+var centToggle=document.getElementById('centToggle');
+if(centToggle){ centToggle.onchange=function(e){ if(e.target.checked) map.addLayer(centLayer); else map.removeLayer(centLayer); }; }
+// network quality layer (neighbourhood choropleth, dead-end share)
+var netqLayer=L.geoJSON(null,{style:function(f){ var p=f.properties;
+  return {color:'#7f2704',weight:1,fillColor:p.color||'#fee6ce',fillOpacity:.55};},
+  onEachFeature:function(f,l){var p=f.properties;
+    l.bindTooltip(p.neighbourhood+' — بن‌بست '+p.dead_end_length_pct+'٪ طول',{className:'lbl',direction:'center'});
+    l.bindPopup('<div class="pop"><b>'+p.neighbourhood+'</b><br>سهم طول بن‌بست: '+p.dead_end_length_pct+'٪<br>بن‌بست در km²: '+p.dead_end_per_km2+'<br>طول معابر: '+p.street_km+' km<br>معابر بی‌نام: '+p.unnamed_edges_pct+'٪<br>میانگین درجه: '+p.mean_degree+'</div>');}});
+if(NETQ && NETQ.length){ NETQ.forEach(function(f){ netqLayer.addData(f); }); }
+var netqToggle=document.getElementById('netqToggle');
+if(netqToggle){ netqToggle.onchange=function(e){ if(e.target.checked) map.addLayer(netqLayer); else map.removeLayer(netqLayer); }; }
+// commercial corridors layer
+var corrLayer=L.geoJSON(null,{style:function(f){ var s=f.properties.services||0;
+  return {color:'#d94801',weight:1.5+4.5*Math.min(1,s/180),opacity:.9};},
+  onEachFeature:function(f,l){var p=f.properties;
+    l.bindTooltip(p.name+' — '+p.services+' خدمت',{className:'lbl',direction:'center'});
+    l.bindPopup('<div class="pop"><b>'+p.name+'</b><br>خدمات: '+p.services+'<br>طول: '+p.length_m+' م<br>خدمت در ۱۰۰ متر: '+p.services_per_100m+'<br>نوع: '+p.highway+'<br>محله: '+(p.neighbourhood||'—')+'</div>');}});
+if(CORR && CORR.length){ CORR.forEach(function(f){ corrLayer.addData(f); }); }
+var corrToggle=document.getElementById('corrToggle');
+if(corrToggle){ corrToggle.onchange=function(e){ if(e.target.checked) map.addLayer(corrLayer); else map.removeLayer(corrLayer); }; }
 map.fitBounds(bd.getBounds());
 var cluster=L.markerClusterGroup({chunkedLoading:true,maxClusterRadius:46,disableClusteringAtZoom:18});
 map.addLayer(cluster);
@@ -662,6 +887,12 @@ map_html = (map_html.replace("__DATA__", json.dumps(pts, ensure_ascii=False))
             .replace("__HEAT__", json.dumps(heat_geojson, ensure_ascii=False))
             .replace("__HSTATS__", json.dumps(heat_stats, ensure_ascii=False))
             .replace("__GSTATS__", json.dumps(gap_stats, ensure_ascii=False))
+            .replace("__WALK__", json.dumps(walk_geojson, ensure_ascii=False))
+            .replace("__WALKABILITY__", json.dumps(walkability_geojson, ensure_ascii=False))
+            .replace("__WKSTATS__", json.dumps(walkability_stats, ensure_ascii=False))
+            .replace("__CENT__", json.dumps(centrality_geojson, ensure_ascii=False))
+            .replace("__NETQ__", json.dumps(network_quality_geojson, ensure_ascii=False))
+            .replace("__CORR__", json.dumps(corridors_geojson, ensure_ascii=False))
             .replace("__NOPT__", nopt).replace("__ZOPT__", zopt)
             .replace("__N__", format(len(rows), ","))
             .replace("__NO__", format(len(ours), ","))
@@ -798,8 +1029,39 @@ if idx_summary:
 <p><b>سه محدودیت را در خواندن این جدول در نظر بگیرید.</b></p>
 <p>۱) رتبه‌ها فقط داخل هر گروه معنا دارند. ۱۳ محله چندضلعی رسمی دارند و ۷ محله تاریخی (سعدی، ارگ، لاله‌زار، پانزده خرداد، مولوی، امین‌حضور، عودلاجان) فقط یک دایره حول نقطه شاخص دارند؛ تراکم آن‌ها سقف است، نه مقدار دقیق.</p>
 <p>۲) پوشش داده یکسان نیست: فرهنگی ۰٫۷۰ تا ۰٫۷۵، اجتماعی ۰٫۷۰ برای ۱۳ محله و ۰٫۳۶ برای ۷ محله، محرومیت ۰٫۳۷ و فقط برای ۱۳ محله.</p>
-<p>۳) شمارش‌های OSM «خدمات نقشه‌شده» را می‌سنجند، نه کیفیت یا میزان استفاده را. جمعیت محله، بیکاری، سواد و مسکن هنوز در پروژه نیست؛ تا آن زمان این امتیازها شاخص دسترسی به خدمات هستند، نه سنجه مستقیم پایگاه اجتماعی.</p>
+<p>۳) شمارش‌های OSM «خدمات نقشه‌شده» را می‌سنجند، نه کیفیت یا میزان استفاده را. جمعیت، بیکاری و سواد از نواحی سرشماری مخزن GIS اضافه شدند (بخش ۳٫۳)؛ مسکن، آموزش، مالکیت خودرو و ساختار سنی هنوز نیست. بنابراین امتیاز محرومیت هنوز بیشتر شاخص دسترسی به خدمات است، نه سنجه مستقیم پایگاه اجتماعی.</p>
 </div>
+"""
+
+# ---- 3.3 population + environment (from the GIS repository) ----
+_pop_rows = _load("region12_population_mahalle.csv")
+_gis_rows = _load("region12_gis_repo_mahalle.csv")
+if _pop_rows and _gis_rows:
+    _pm = {r["mahalle"]: r for r in _pop_rows}
+    _gm = {r["mahalle"]: r for r in _gis_rows}
+    _rows33 = []
+    for r in _pop_rows:
+        n = r["mahalle"]
+        g = _gm.get(n, {})
+        pop = num(r["POPULATION"])
+        far = num(g.get("farsude__area_m2"))
+        green = num(g.get("green__area_m2"))
+        area = num(r["area_km2"])
+        _rows33.append((n, pop, (pop / area if pop and area else None),
+                        (100.0 * far / (area * 1e6) if far is not None and area else None),
+                        (green / pop if green and pop else None)))
+    _r33 = "".join(
+        f"<tr><td>{n}</td><td>{'' if p is None else f'{p:,.0f}'}</td>"
+        f"<td>{'' if d is None else f'{d:,.0f}'}</td>"
+        f"<td>{'' if f is None else f'{f:.1f}'}</td>"
+        f"<td>{'' if g is None else f'{g:.1f}'}</td></tr>"
+        for n, p, d, f, g in _rows33)
+    report_extra = f"""<h2>۳٫۳. جمعیت و کیفیت محیط (داده‌های مخزن GIS)</h2>
+<p>جمعیت از نواحی سرشماری مخزن GIS (Population/population.shp) برای ۱۳ محله چندضلعی جمع‌شده است؛
+۷ محله تاریخی دایره‌ای جمعیت جداگانه ندارند. بافت فرسوده از پلیگون‌های فرسوده مخزن GIS (منطقه ۱۲/Farsude.shp)
+و فضای سبز از پلیگون‌های Green.shp استخراج شده است. برگه‌های «جمعیت محله»، «کاربری زمین» و
+«پوشش GIS محله» در اکسل همین داده‌ها را به‌صورت کامل دارند.</p>
+<div class="scrollx"><table><tr><th>محله</th><th>جمعیت (سرشماری)</th><th>تراکم (نفر/km²)</th><th>بافت فرسوده (%)</th><th>فضای سبز (m²/نفر)</th></tr>{_r33}</table></div>
 """
 
 report = f"""<!DOCTYPE html><html lang="fa" dir="rtl"><head><meta charset="utf-8">
@@ -948,9 +1210,15 @@ code{{background:#eef1f5;padding:1px 5px;border-radius:3px;direction:ltr;display
 <tr><td><code>region12_indices_summary.csv</code></td><td>امتیاز فرهنگی، اجتماعی و محرومیت ۲۰ محله با پوشش وزن و رتبه</td></tr>
 <tr><td><code>region12_indicator_matrix.csv</code></td><td>مقدار خام ۳۶ نماگر برای ۲۰ محله</td></tr>
 <tr><td><code>region12_indicator_definitions.csv</code></td><td>تعریف، منبع، جهت و وزن ۳۶ نماگر</td></tr>
+<tr><td><code>region12_population_mahalle.csv</code></td><td>جمعیت ۲۰ محله: سرشماری (GIS) و data.tehran.ir، بیکاری و سواد</td></tr>
+<tr><td><code>region12_landuse_mahalle.csv</code></td><td>مساحت کاربری زمین به کد در هر محله (منطقه ۱۲/Land_use.shp)</td></tr>
+<tr><td><code>region12_gis_repo_mahalle.csv</code></td><td>پوشش ۳۳ لایه GIS برای هر محله (شمار، مساحت، طول)</td></tr>
+<tr><td><code>region12_gis_repo_inventory.csv</code></td><td>فهرست ۶۲ لایه مخزن GIS با رکورد و پوشش در منطقه ۱۲</td></tr>
 </table>
 <p class="small">تولید‌شده در {date.today().isoformat()} — داده © OpenStreetMap contributors، مجوز ODbL.</p>
 </body></html>"""
+if 'report_extra' in globals():
+    report = report + report_extra
 open(f"{OUT}/region12_report.html", "w", encoding="utf-8").write(report)
 
 # ---------------------------------------------------------------- markdown

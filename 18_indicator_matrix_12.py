@@ -59,8 +59,8 @@ DEFS = [
      "NEEDED: participation counts per mahalle", "+", 0.10, "no"),
     ("c10", "cultural", "Libraries and bookshops per 10,000 residents",
      "Public libraries plus bookshops per 10,000 residents",
-     "OSM + population register",
-     "NEEDED: population by mahalle", "+", 0.05, "no"),
+     "GIS repo library layer + OSM bookshops + population",
+     "(libraries + bookshops) / population * 10,000", "+", 0.05, "yes"),
     ("c11", "cultural", "Cultural budget per capita",
      "Municipal culture and heritage budget per resident",
      "District 12 municipality budget",
@@ -97,12 +97,12 @@ DEFS = [
      "pois.group in ('اداری و عمومی','خدمات شهری و مالی') / area_km2", "+", 0.08, "yes"),
     ("s7", "social", "Social facilities per 10,000 residents",
      "Kindergartens, elderly care and social facilities per 10,000 residents",
-     "OSM + population register",
-     "NEEDED: population by mahalle", "+", 0.05, "no"),
+     "OSM social POIs + population",
+     "social POIs / population * 10,000", "+", 0.05, "yes"),
     ("s8", "social", "Residential density (residents/km2)",
      "Residents per km2 (urban social density)",
-     "Population register / census",
-     "NEEDED: population by mahalle", "+", 0.05, "no"),
+     "Census zones in the GIS repository (Population/population.shp)",
+     "population / area_km2", "+", 0.05, "yes"),
     ("s9", "social", "Working-age share (%)",
      "Share of residents aged 15-64",
      "Census 1395, Statistics Centre of Iran",
@@ -138,13 +138,13 @@ DEFS = [
      "OSM (out/region12_network_quality.csv)",
      "network_quality.dead_end_length_pct", "+", 0.07, "yes"),
     ("d5", "deprivation", "Unemployment rate (%)",
-     "Share of the active population without work",
-     "Census 1395, Statistics Centre of Iran",
-     "NEEDED: employment by mahalle", "+", 0.12, "no"),
+     "Share of the census population recorded as without work",
+     "Census zones in the GIS repository (Population/population.shp)",
+     "POP_NOWORK / (POP_WORKER + POP_NOWORK) * 100", "+", 0.12, "yes"),
     ("d6", "deprivation", "Illiteracy rate (%)",
      "Share of residents aged 6+ who cannot read and write",
-     "Census 1395, Statistics Centre of Iran",
-     "NEEDED: literacy by mahalle", "+", 0.10, "no"),
+     "Census zones in the GIS repository (Population/population.shp)",
+     "1 - POP_LITRAC / POP_OVER6", "+", 0.10, "yes"),
     ("d7", "deprivation", "Adults without a diploma (%)",
      "Share of residents aged 20+ without a high-school diploma",
      "Census 1395, Statistics Centre of Iran",
@@ -158,9 +158,9 @@ DEFS = [
      "Census 1395, Statistics Centre of Iran",
      "NEEDED: household assets by mahalle", "+", 0.06, "no"),
     ("d10", "deprivation", "Old or deteriorated fabric (%)",
-     "Share of built area inside the deteriorated-fabric boundary",
-     "Urban Renewal Company / District 12 municipality",
-     "NEEDED: فرسوده polygon layer", "+", 0.10, "no"),
+     "Share of the mahalle area inside the deteriorated-fabric boundary",
+     "GIS repository (منطقه 12/Farsude.shp)",
+     "farsude area / mahalle area * 100", "+", 0.10, "yes"),
     ("d11", "deprivation", "Dependency ratio",
      "Residents under 15 and over 64 per 100 residents aged 15-64",
      "Census 1395, Statistics Centre of Iran",
@@ -214,6 +214,20 @@ pois = read_csv("region12_pois.csv")
 landmarks = read_csv("region12_extra_landmarks.csv")
 mapping = {norm(r["محله رسمی"]): fnum(r["شعاع (متر)"]) for r in read_csv("region12_neighborhood_mapping.csv")}
 
+
+def opt_csv(name):
+    path = os.path.join(OUT, name)
+    return read_csv(name) if os.path.exists(path) else []
+
+
+pop = {norm(r["mahalle"]): r for r in opt_csv("region12_population_mahalle.csv")}
+gis = {norm(r["mahalle"]): r for r in opt_csv("region12_gis_repo_mahalle.csv")}
+
+
+def gnum(nm, key):
+    row = gis.get(nm, {})
+    return fnum(row.get(key, ""))
+
 CULT_VENUE = {"سینما", "تئاتر", "فرهنگسرا", "مرکز هنری", "سالن رویداد", "کتابخانه", "اثر هنری"}
 CULT_ATTRACT = {"موزه", "جاذبه گردشگری", "یادمان", "یادبود", "چشم‌انداز", "tomb", "castle",
                 "manor", "باغ‌وحش", "آکواریوم"}
@@ -223,7 +237,10 @@ by_norm = {norm(r["name"]): r for r in official}
 
 # per-mahalle counts from POIs
 cnt = {n: {"pois": 0, "venue": 0, "attract": 0, "worship": 0, "edu": 0,
-           "health": 0, "pubfin": 0, "tour": 0} for n in names}
+           "health": 0, "pubfin": 0, "tour": 0, "book": 0, "library": 0,
+           "social": 0} for n in names}
+SOCIAL_CATS = {"مهدکودک", "خانه سالمندان", "social_facility", "childcare",
+               "nursing_home", "مرکز اجتماعی"}
 for p in pois:
     n = by_norm.get(norm(p["neighborhood_official"]))
     if not n:
@@ -245,6 +262,12 @@ for p in pois:
         c["pubfin"] += 1
     if p["group"] in ("گردشگری", "اقامت"):
         c["tour"] += 1
+    if norm(p["category"]) == "کتابفروشی":
+        c["book"] += 1
+    if p["category"] == "کتابخانه":
+        c["library"] += 1
+    if p["category"] in SOCIAL_CATS:
+        c["social"] += 1
 
 # heritage photo coverage per mahalle
 photo = {n: [0, 0] for n in names}
@@ -305,6 +328,31 @@ for n in official:
     for i in ("c9", "c10", "c11", "c12", "s7", "s8", "s9", "s10", "s11", "s12",
               "d5", "d6", "d7", "d8", "d9", "d10", "d11", "d12"):
         v[i] = None
+
+    # ---- data added from the GIS repository (population, fabric, libraries)
+    pr_pop = pop.get(nm, {})
+    population = fnum(pr_pop.get("POPULATION", ""))
+    if not population:
+        population = None
+
+    def per_10k(x):
+        return None if (not population or x is None) else round(10000.0 * x / population, 2)
+
+    if population:
+        v["c10"] = per_10k(c["book"] + c["library"] + gnum(nm, "library__count"))
+        v["s7"] = per_10k(c["social"])
+        v["s8"] = round(population / a, 1) if a else None
+    worker = fnum(pr_pop.get("POP_WORKER", ""))
+    nowork = fnum(pr_pop.get("POP_NOWORK", ""))
+    if worker is not None and nowork is not None and (worker + nowork) > 0:
+        v["d5"] = round(100.0 * nowork / (worker + nowork), 2)
+    over6 = fnum(pr_pop.get("POP_OVER6", ""))
+    litr = fnum(pr_pop.get("POP_LITRAC", ""))
+    if over6 and litr is not None:
+        v["d6"] = round(100.0 * max(0.0, (over6 - litr) / over6), 2)
+    far = gnum(nm, "farsude__area_m2")
+    if far is not None and a:
+        v["d10"] = round(100.0 * min(far, a * 1e6) / (a * 1e6), 2)
     vals[k] = v
 
 # ---------------------------------------------------------------- scores
@@ -368,8 +416,10 @@ with open(os.path.join(OUT, "region12_indicator_definitions.csv"), "w",
     w.writerow(["id", "dimension", "indicator", "definition", "source",
                 "current_column_or_needed_dataset", "direction", "weight",
                 "available_now", "mahalle_coverage"])
+    POLY_ONLY = {"s3", "s4", "s5", "d1", "d2", "d3", "d4", "c10", "s7", "s8",
+                 "d5", "d6"}
     for d in DEFS:
-        cov = "20/20" if d[8] == "yes" and d[0] not in ("s3", "s4", "s5", "d1", "d2", "d3", "d4") else (
+        cov = "20/20" if d[8] == "yes" and d[0] not in POLY_ONLY else (
             "13/20" if d[8] == "yes" else "0/20")
         w.writerow([d[0], d[1], d[2], d[3], d[4], d[5], d[6], f"{d[7]:.2f}",
                     "yes" if d[8] == "yes" else "no", cov])
@@ -451,8 +501,10 @@ with open(os.path.join(OUT, "region12_indicator_matrix.md"), "w", encoding="utf-
     f.write("A dash means the data cannot support that score yet.\n\n")
     f.write("Raw values for all 36 indicators are in `region12_indicator_matrix.csv`.\n")
     f.write("\n## Limits\n\n")
-    f.write("1. Deprivation is 37% covered and only for the 13 polygon mahalles.\n")
-    f.write("   Unemployment, literacy, housing and old fabric are the missing 63%.\n")
+    f.write("1. Deprivation is now 47% covered for the 13 polygon mahalles and 10% for\n")
+    f.write("   the 7 anchor mahalles (old fabric). Unemployment and literacy are now\n")
+    f.write("   available; housing, education, car ownership and age structure remain\n")
+    f.write("   missing (53% / 90%).\n")
     f.write("2. The 7 anchor mahalles have no polygon and no population. Their scores\n")
     f.write("   are partial and not comparable with the 13 polygon mahalles.\n")
     f.write("3. OSM counts measure mapped services, not service quality or use.\n")

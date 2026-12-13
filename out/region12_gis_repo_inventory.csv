@@ -1,0 +1,76 @@
+﻿لایه,فایل,رکورد,در منطقه ۱۲,نوع,وضعیت
+farsude,منطقه 12/Farsude.shp,1366,1366,poly,خوانده شد
+green,منطقه 12/Green.shp,54,54,poly,خوانده شد
+land_use,منطقه 12/Land_use.shp,60863,60847,poly,خوانده شد
+metro_station,منطقه 12/Metro_Station.shp,27,25,point,خوانده شد
+metro_line,منطقه 12/Metro_line.shp,8,8,line,خوانده شد
+tarikhi,منطقه 12/Tarikhi.shp,8,8,line,خوانده شد
+road,منطقه 12/Road.shp,1139,1081,line,خوانده شد
+population,Population/population.shp,3164,151,poly,خوانده شد
+tehran_park,Tehran_park/Tehran_park.shp,491,15,poly,خوانده شد
+zoning,Zoning/teh_zonning.shp,3505,272,poly,خوانده شد
+park_museum,hotel camp muzeh/park-shape.shp,491,15,poly,خوانده شد
+parking,hotel camp muzeh/parking-shape.shp,55,0,poly,خوانده شد
+hotel,hotel camp muzeh/hotel-shape.shp,6,0,poly,خوانده شد
+museum,hotel camp muzeh/museum-shape.shp,4,0,poly,خوانده شد
+camping,hotel camp muzeh/camping-shape.shp,17,0,poly,خوانده شد
+pool,hotel camp muzeh/pool-shape.shp,402,1,poly,خوانده شد
+service_area,hotel camp muzeh/service-area-shape.shp,127,0,poly,خوانده شد
+tribe_camp,hotel camp muzeh/tribe-camp-shape.shp,19,0,poly,خوانده شد
+sport_area,sport/sport-area-shape.shp,170,1,poly,خوانده شد
+stadium,sport/stadium-shape.shp,65,3,poly,خوانده شد
+education_center,elmi/education-center-shape.shp,615,1,poly,خوانده شد (1 رد شد)
+education_area,elmi/education-area-shape.shp,67,0,poly,خوانده شد
+library,elmi/library-shape.shp,12,1,poly,خوانده شد
+administrative_area,elmi/administrativ-area-shape.shp,164,3,poly,خوانده شد (1 رد شد)
+medical_center,medical/medical-center-shape.shp,99,0,poly,خوانده شد
+medical_area,medical/medical-area-shape.shp,32,1,poly,خوانده شد
+cemetery,history shrin/cemetery-shape.shp,316,0,poly,خوانده شد
+historical_site,history shrin/historical-site-shape.shp,8,0,poly,خوانده شد
+monument,history shrin/monum-histor-shape.shp,12,0,poly,خوانده شد
+worship_area,history shrin/place-of-worship-shape.shp,60,0,poly,خوانده شد
+ruins,history shrin/ruins-shape.shp,234,0,poly,خوانده شد
+shrine,history shrin/shrine-shape.shp,31,0,poly,خوانده شد
+tomb,history shrin/tomb-shape.shp,3,0,poly,خوانده شد
+commercial_area,economic/commercial-area-shape.shp,54,0,poly,خوانده شد
+factory,economic/factory-shape.shp,1214,0,poly,خوانده شد
+industrial_complex,economic/indust-complex-shape.shp,192,0,poly,خوانده شد
+customs,economic/customs-shape.shp,3,0,poly,خوانده شد
+exhibition,economic/exhibition-grounds-shape.shp,2,0,poly,خوانده شد
+police_station,police militari/police-station-shape.shp,36,0,poly,خوانده شد
+military_area,police militari/military-area-shape.shp,141,0,poly,خوانده شد
+bus_terminal,air-metro/bus-terminal-shape.shp,22,1,poly,خوانده شد
+metro_station_city,air-metro/rail-metro-station-shape.shp,7,0,poly,خوانده شد
+forest,vegetation/forest-shape.shp,56,0,poly,خوانده شد
+grass,vegetation/grass-shape.shp,353,2,poly,خوانده شد
+orchard,vegetation/orchard-shape.shp,3659,3,poly,خوانده شد
+woods,vegetation/woods-shape.shp,3556,19,poly,خوانده شد
+bush,vegetation/bush-shape.shp,149,0,poly,خوانده شد
+cultivation,vegetation/cultivation-shape.shp,1387,0,poly,خوانده شد
+vineyard,vegetation/vine-yard-shape.shp,177,0,poly,خوانده شد
+river_area,water/river-shape.shp,45,0,poly,خوانده شد
+pond,water/pond-shape.shp,58,0,poly,خوانده شد
+lake,water/lake-shape.shp,29,1,poly,خوانده شد
+flood_way,water/flood-way-shape.shp,225,0,poly,خوانده شد
+water_reservoir,water/water-reservoir-shape.shp,7,0,poly,خوانده شد
+canal,canal/canal-line.shp,681,0,line,خوانده شد (2 رد شد)
+drainage,canal/drainage-line.shp,216,0,line,خوانده شد
+embankment,canal/embankment-line.shp,349,0,line,خوانده شد
+qanat,river gant/qanat-line.shp,1337,0,line,خوانده شد (1 رد شد)
+river_line,river gant/river-line.shp,268,0,line,خوانده شد (2 رد شد)
+stream_ditch,river gant/stream-and-ditch-line.shp,2361,0,line,خوانده شد (6 رد شد)
+dam,river gant/dam-line.shp,11,0,line,خوانده شد
+freeway,road 1/freeway-line.shp,367,0,line,خوانده شد
+highway,road 1/highway-line.shp,2158,3,line,خوانده شد
+asphalt_road,road 1/asphalt-road1-line.shp,1510,0,line,خوانده شد (3 رد شد)
+path,road 1/path-line.shp,965,0,line,خوانده شد
+railway,road 1/single-railway-line.shp,135,0,line,خوانده شد (1 رد شد)
+all_roads,road/roads-line.shp,30974,349,line,خوانده شد (5 رد شد)
+major_roads,GIS - معابر تهران/major_roads.shp,7024,557,line,خوانده شد
+street,squar stree brigh/street-line.shp,8637,339,line,خوانده شد
+bridge,squar stree brigh/bridge-line-line.shp,300,1,line,خوانده شد
+power_line,hesar/power-line-line.shp,432,0,line,خوانده شد
+fence,hesar/fence-line.shp,446,12,line,خوانده شد
+mine,oil snad rec/mine-shape.shp,104,0,poly,خوانده شد
+rock,oil snad rec/rock-shape.shp,297,0,poly,خوانده شد
+sand_shur,oil snad rec/sand-shur-shape.shp,182,0,poly,خوانده شد

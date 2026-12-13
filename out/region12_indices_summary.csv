@@ -1,21 +1,21 @@
 ﻿mahalle,name_en,cultural_score_0_100,cultural_weight_covered,cultural_rank_in_group,social_score_0_100,social_weight_covered,social_rank_in_group,deprivation_score_0_100,deprivation_weight_covered,deprivation_rank_in_group,area_basis,group_n
-فردوسی,Ferdowsi,76.2,0.75,1,54.2,0.7,6,38.3,0.37,5,polygon_exact,13
-بهارستان,Baharestan,40.1,0.75,5,76.6,0.7,2,7.1,0.37,2,polygon_exact,13
-سنگلج,Sanglaj,40.2,0.75,4,61.6,0.7,5,40.2,0.37,7,polygon_exact,13
-سعدی,Saadi,8.8,0.7,7,25.3,0.36,6,,0.0,,anchor_approx,7
-پامنار,Pamenar,38.1,0.75,6,73.3,0.7,3,0.0,0.37,1,polygon_exact,13
-بازار,Bazaar,42.6,0.75,3,41.1,0.7,9,11.9,0.37,3,polygon_exact,13
-ارگ,Arg,100.0,0.75,1,52.2,0.36,2,,0.0,,anchor_approx,7
-دروازه شمیران,Darvazeh Shemiran,11.9,0.75,11,89.3,0.7,1,43.9,0.37,8,polygon_exact,13
-لاله‌زار,Lalehzar,78.8,0.75,2,47.9,0.36,3,,0.0,,anchor_approx,7
-هرندی,Herandi,22.1,0.7,7,25.4,0.7,13,68.9,0.37,10,polygon_exact,13
-ایران,Iran,17.0,0.75,8,65.1,0.7,4,64.1,0.37,9,polygon_exact,13
-قیام,Ghiam,0.0,0.7,13,48.8,0.7,7,37.8,0.37,4,polygon_exact,13
-تختی,Takhti,11.2,0.7,12,34.3,0.7,12,100.0,0.37,13,polygon_exact,13
-پانزده خرداد,Panzdah Khordad,48.9,0.75,3,47.9,0.36,4,,0.0,,anchor_approx,7
-مولوی,Mowlavi,19.7,0.7,6,39.0,0.36,5,,0.0,,anchor_approx,7
-آبشار,Abshar,12.9,0.7,10,42.7,0.7,8,39.2,0.37,6,polygon_exact,13
-امامزاده یحیی,Emamzadeh Yahya,70.2,0.75,2,36.4,0.7,11,81.1,0.37,11,polygon_exact,13
-کوثر,Kosar,15.3,0.7,9,38.2,0.7,10,85.4,0.37,12,polygon_exact,13
-امین‌حضور,Amin Hozour,38.2,0.75,4,100.0,0.36,1,,0.0,,anchor_approx,7
-عودلاجان,Oudlajan,23.4,0.7,5,0.0,0.36,7,,0.0,,anchor_approx,7
+فردوسی,Ferdowsi,75.1,0.8,1,50.0,0.8,8,64.4,0.69,5,polygon_exact,13
+بهارستان,Baharestan,36.3,0.8,5,75.6,0.8,2,50.1,0.69,2,polygon_exact,13
+سنگلج,Sanglaj,42.5,0.8,3,66.3,0.8,3,68.7,0.69,8,polygon_exact,13
+سعدی,Saadi,12.5,0.7,7,25.3,0.36,6,70.2,0.1,7,anchor_approx,7
+پامنار,Pamenar,34.5,0.8,6,65.5,0.8,4,46.3,0.69,1,polygon_exact,13
+بازار,Bazaar,38.5,0.8,4,37.8,0.8,10,54.5,0.69,3,polygon_exact,13
+ارگ,Arg,100.0,0.75,1,52.2,0.36,2,10.6,0.1,6,anchor_approx,7
+دروازه شمیران,Darvazeh Shemiran,20.6,0.8,9,84.6,0.8,1,65.1,0.69,6,polygon_exact,13
+لاله‌زار,Lalehzar,79.6,0.75,2,47.9,0.36,3,0.0,0.1,1,anchor_approx,7
+هرندی,Herandi,27.9,0.75,7,27.8,0.8,13,86.4,0.69,12,polygon_exact,13
+ایران,Iran,21.5,0.8,8,62.1,0.8,5,72.4,0.69,9,polygon_exact,13
+قیام,Ghiam,0.0,0.75,13,50.4,0.8,7,66.1,0.69,7,polygon_exact,13
+تختی,Takhti,17.1,0.75,12,36.6,0.8,11,100.0,0.69,13,polygon_exact,13
+پانزده خرداد,Panzdah Khordad,51.0,0.75,3,47.9,0.36,4,0.0,0.1,2,anchor_approx,7
+مولوی,Mowlavi,23.0,0.7,6,39.0,0.36,5,0.0,0.1,3,anchor_approx,7
+آبشار,Abshar,17.3,0.75,11,51.3,0.8,6,56.9,0.69,4,polygon_exact,13
+امامزاده یحیی,Emamzadeh Yahya,71.4,0.75,2,36.4,0.7,12,84.6,0.47,11,polygon_exact,13
+کوثر,Kosar,18.2,0.75,10,44.6,0.8,9,84.3,0.69,10,polygon_exact,13
+امین‌حضور,Amin Hozour,40.7,0.75,4,100.0,0.36,1,0.0,0.1,4,anchor_approx,7
+عودلاجان,Oudlajan,26.6,0.7,5,0.0,0.36,7,0.0,0.1,5,anchor_approx,7
